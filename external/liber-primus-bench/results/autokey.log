@@ -1,0 +1,20 @@
+2a fini 92 s
+p0-2 z29 z_max 5.28 nul max 4.6 meilleur quad -1.546
+p0-2 chain z_max 2.87 nul max 3.88 meilleur quad -1.503
+p3-7 z29 z_max 4.41 nul max 4.58 meilleur quad -1.531
+p3-7 chain z_max 2.97 nul max 4.24 meilleur quad -1.523
+p8-14 z29 z_max 3.9 nul max 5.06 meilleur quad -1.506
+p8-14 chain z_max 3.07 nul max 4.31 meilleur quad -1.512
+p15-22 z29 z_max 3.88 nul max 4.56 meilleur quad -1.508
+p15-22 chain z_max 3.98 nul max 4.05 meilleur quad -1.509
+p23-26 z29 z_max 4.26 nul max 4.73 meilleur quad -1.498
+p23-26 chain z_max 3.27 nul max 3.8 meilleur quad -1.505
+p27-32 z29 z_max 4.18 nul max 4.65 meilleur quad -1.518
+p27-32 chain z_max 2.6 nul max 4.44 meilleur quad -1.516
+p33-39 z29 z_max 4.64 nul max 5.19 meilleur quad -1.516
+p33-39 chain z_max 3.35 nul max 4.17 meilleur quad -1.51
+p40-53 z29 z_max 4.08 nul max 4.83 meilleur quad -1.537
+p40-53 chain z_max 3.96 nul max 4.3 meilleur quad -1.531
+p54-55 z29 z_max 3.87 nul max 5.84 meilleur quad -1.5
+p54-55 chain z_max 3.34 nul max 3.72 meilleur quad -1.505
+fini 350 s

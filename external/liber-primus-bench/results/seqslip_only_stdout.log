@@ -1,0 +1,8 @@
+2026-11-22 14:11:54 départ : 1 suites, 1000000 décalages, préfixe 256, dérive ±4
+2026-11-22 14:17:54 premiers_d_indice_premier  fait | 27 lancements, 360 s
+2026-11-22 14:31:07 fini : z max 7.00 | meilleur quad -1.630 (anglais ≈ -0.8, hasard ≈ -1.5)
+2026-11-22 14:31:07 {'z': 4.77, 'suite': 'premiers_d_indice_premier', 'section': 'p54-55', 'forme': 'chain_skip', 'decalage': 428445, 'var': 26, 'modele': 'L', 'quad': -1.63, 'interruptions': 22, 'debut': 'IHHHGHUCEDSLCIDAHERAODHATHYGSIATRHYDIPGUHIHCGIDDNHI'}
+2026-11-22 14:31:07 {'z': 4.86, 'suite': 'premiers_d_indice_premier', 'section': 'p54-55', 'forme': 'chain_skip', 'decalage': 428447, 'var': 26, 'modele': 'L', 'quad': -1.631, 'interruptions': 20, 'debut': 'GHGOEGHUCEDSLCIDAHERAODHATHYGSIATRHYDIPGUHIHCGIDDNHI'}
+2026-11-22 14:31:07 {'z': 5.12, 'suite': 'premiers_d_indice_premier', 'section': 'p54-55', 'forme': 'z29', 'decalage': 794789, 'var': 79, 'modele': 'R', 'quad': -1.635, 'interruptions': 16, 'debut': 'UFWLHPOTHFWEANSHUARLINSTTEISISYRRULEAISENANHCTOMYDBFA'}
+2026-11-22 14:31:07 {'z': 4.87, 'suite': 'premiers_d_indice_premier', 'section': 'p54-55', 'forme': 'chain_skip', 'decalage': 88100, 'var': 52, 'modele': 'R', 'quad': -1.641, 'interruptions': 14, 'debut': 'ALEAAEPWFSDGWECFLTHEIOUAGRFHDYATHTEORPTHBHJTHIGCYRUNDEG'}
+2026-11-22 14:31:07 {'z': 4.96, 'suite': 'premiers_d_indice_premier', 'section': 'p54-55', 'forme': 'chain_skip', 'decalage': 88099, 'var': 52, 'modele': 'R', 'quad': -1.643, 'interruptions': 13, 'debut': 'YTHLLAEPWFSDGWECFLTHEIOUAGRFHDYATHTEORPTHBHJTHIGCYRUNDEG'}

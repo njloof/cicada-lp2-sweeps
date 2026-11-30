@@ -1,0 +1,74 @@
+[
+ {
+  "modele": "R",
+  "variante": "chaînée doublon-sauté add a=1 b=-1 s=25",
+  "z_vraie": 11.19996166229248,
+  "rang": 0,
+  "z_max_autres": 5.382460117340088,
+  "debut_ok": true,
+  "variante_ok": true
+ },
+ {
+  "modele": "L",
+  "variante": "z29 add a=1 b=1 s=6",
+  "z_vraie": 10.377960205078125,
+  "rang": 0,
+  "z_max_autres": 4.863491058349609,
+  "debut_ok": true,
+  "variante_ok": true
+ },
+ {
+  "modele": "T",
+  "variante": "chaînée doublon-sauté add a=-1 b=-1 s=7",
+  "z_vraie": 11.722118377685547,
+  "rang": 0,
+  "z_max_autres": 5.005448818206787,
+  "debut_ok": true,
+  "variante_ok": false
+ },
+ {
+  "modele": "A",
+  "variante": "z29 F-en-clair mult k^-1 s=18",
+  "z_vraie": 7.810461521148682,
+  "rang": 163,
+  "z_max_autres": 10.040542602539062,
+  "debut_ok": true,
+  "variante_ok": true
+ },
+ {
+  "modele": "R",
+  "variante": "z29 mult k^-1 s=22",
+  "z_vraie": 8.835603713989258,
+  "rang": 299,
+  "z_max_autres": 14.026161193847656,
+  "debut_ok": true,
+  "variante_ok": true
+ },
+ {
+  "modele": "L",
+  "variante": "chaînée doublon-consommé add a=1 b=1 s=18",
+  "z_vraie": 10.9404296875,
+  "rang": 0,
+  "z_max_autres": 4.858145236968994,
+  "debut_ok": true,
+  "variante_ok": false
+ },
+ {
+  "modele": "T",
+  "variante": "z29 mult k^+1 s=11",
+  "z_vraie": 9.223075866699219,
+  "rang": 1,
+  "z_max_autres": 9.359318733215332,
+  "debut_ok": true,
+  "variante_ok": true
+ },
+ {
+  "modele": "A",
+  "variante": "chaînée doublon-sauté mult k^-1 s=27",
+  "z_vraie": 10.519758224487305,
+  "rang": 0,
+  "z_max_autres": 4.789313793182373,
+  "debut_ok": true,
+  "variante_ok": true
+ }
+]

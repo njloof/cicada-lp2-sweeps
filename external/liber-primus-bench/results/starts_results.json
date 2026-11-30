@@ -1,0 +1,1244 @@
+{
+ "n_suites": 278448,
+ "n_distinctes": 277556,
+ "debuts": 55,
+ "modeles": [
+  "R",
+  "L",
+  "T",
+  "A"
+ ],
+ "top": {
+  "R": [
+   {
+    "z": 5.864620208740234,
+    "suites": [
+     "A189737"
+    ],
+    "debut": 4029,
+    "t0": 0,
+    "variante": "z29 mult k^+1 s=5",
+    "quad": -1.081076741218567,
+    "clair": "AEFAEOETMTWOYOUSHISSUMHAEMJUST",
+    "rang_dans_nul": 0
+   },
+   {
+    "z": 5.720446586608887,
+    "suites": [
+     "A338310"
+    ],
+    "debut": 4833,
+    "t0": 0,
+    "variante": "chaînée doublon-sauté add a=-1 b=-1 s=1",
+    "quad": -1.134621500968933,
+    "clair": "AEDBITIHBPTHTHCMPHANDMESSUMOREDIN",
+    "rang_dans_nul": 0
+   },
+   {
+    "z": 5.499344825744629,
+    "suites": [
+     "A212659"
+    ],
+    "debut": 3603,
+    "t0": 2,
+    "variante": "z29 F-en-clair add a=-1 b=-1 s=25",
+    "quad": -1.1145168542861938,
+    "clair": "FEONYLERIOUSIUEWOFFTFOREUERS",
+    "rang_dans_nul": 1
+   },
+   {
+    "z": 5.382460117340088,
+    "suites": [
+     "A207769"
+    ],
+    "debut": 12114,
+    "t0": 0,
+    "variante": "chaînée doublon-sauté add a=1 b=1 s=7",
+    "quad": -1.1453380584716797,
+    "clair": "IOEAEHDEODIOMJABTUADDONTIMETHINGOF",
+    "rang_dans_nul": 3
+   },
+   {
+    "z": 5.3801140785217285,
+    "suites": [
+     "A382428"
+    ],
+    "debut": 4029,
+    "t0": 2,
+    "variante": "chaînée doublon-sauté mult k^+1 s=15",
+    "quad": -1.1025111675262451,
+    "clair": "YLPXFXNIEOETTHEMARCSTIONFOR",
+    "rang_dans_nul": 3
+   },
+   {
+    "z": 5.32839298248291,
+    "suites": [
+     "A000524"
+    ],
+    "debut": 1207,
+    "t0": 0,
+    "variante": "z29 mult k^-1 s=23",
+    "quad": -1.107466697692871,
+    "clair": "WJTHIOYTHTHMCLEANIFASHANDEXPL",
+    "rang_dans_nul": 4
+   },
+   {
+    "z": 5.207884311676025,
+    "suites": [
+     "A289786"
+    ],
+    "debut": 528,
+    "t0": 0,
+    "variante": "z29 add a=-1 b=1 s=27",
+    "quad": -1.1411991119384766,
+    "clair": "GPBNEOGBWTHSRNGLTATIONEDOCTURE",
+    "rang_dans_nul": 6
+   },
+   {
+    "z": 5.177098751068115,
+    "suites": [
+     "A255456"
+    ],
+    "debut": 12469,
+    "t0": 0,
+    "variante": "chaînée doublon-sauté add a=1 b=1 s=2",
+    "quad": -1.3169032335281372,
+    "clair": "FCDFNGRLJNGAELTHAEPRFNHAENGJFOECBNPNWWPMTHMUJFBNGCERMASTHENOTRICTSYOUHA",
+    "rang_dans_nul": 9
+   },
+   {
+    "z": 5.137084484100342,
+    "suites": [
+     "A022015"
+    ],
+    "debut": 9871,
+    "t0": 2,
+    "variante": "z29 add a=1 b=-1 s=24",
+    "quad": -1.1005395650863647,
+    "clair": "DEDSHEGARDERSTAOAEFOGTEA",
+    "rang_dans_nul": 11
+   },
+   {
+    "z": 5.119794845581055,
+    "suites": [
+     "A317793"
+    ],
+    "debut": 11777,
+    "t0": 0,
+    "variante": "z29 F-en-clair add a=-1 b=-1 s=6",
+    "quad": -1.1387295722961426,
+    "clair": "YSOUALSOFEUOWOFLFEAFROMTHES",
+    "rang_dans_nul": 11
+   },
+   {
+    "z": 5.1000776290893555,
+    "suites": [
+     "A086115"
+    ],
+    "debut": 3466,
+    "t0": 2,
+    "variante": "z29 F-en-clair add a=1 b=-1 s=25",
+    "quad": -1.1701337099075317,
+    "clair": "ROEFEOTRYATTHEYWITHABOOCFXPEOFHDM",
+    "rang_dans_nul": 12
+   },
+   {
+    "z": 5.09044075012207,
+    "suites": [
+     "A061318"
+    ],
+    "debut": 10963,
+    "t0": 1,
+    "variante": "chaînée doublon-sauté mult k^-1 s=10",
+    "quad": -1.1796603202819824,
+    "clair": "UOEJSRWCTSXNOINTROOMTWOHADIERA",
+    "rang_dans_nul": 12
+   },
+   {
+    "z": 5.090086460113525,
+    "suites": [
+     "A080053"
+    ],
+    "debut": 4833,
+    "t0": 2,
+    "variante": "chaînée doublon-sauté mult k^-1 s=9",
+    "quad": -1.1519832611083984,
+    "clair": "EOWYNTHREECHINGFLIOIDNGGASENUIC",
+    "rang_dans_nul": 12
+   },
+   {
+    "z": 5.071149826049805,
+    "suites": [
+     "A283848"
+    ],
+    "debut": 262,
+    "t0": 2,
+    "variante": "z29 F-en-clair add a=1 b=1 s=10",
+    "quad": -1.2114719152450562,
+    "clair": "JUYXNWDOGXWWAEAEBXDOORAPHYSHEAUINGFRO",
+    "rang_dans_nul": 14
+   },
+   {
+    "z": 5.03737735748291,
+    "suites": [
+     "A351049"
+    ],
+    "debut": 7030,
+    "t0": 2,
+    "variante": "chaînée doublon-sauté mult k^+1 s=14",
+    "quad": -1.1105824708938599,
+    "clair": "FJOYHOMHERWITHGEYIOMYOUW",
+    "rang_dans_nul": 17
+   },
+   {
+    "z": 5.030202388763428,
+    "suites": [
+     "A238072"
+    ],
+    "debut": 7570,
+    "t0": 0,
+    "variante": "z29 add a=-1 b=-1 s=28",
+    "quad": -1.1574653387069702,
+    "clair": "THOLHLSOEPNGOEIONALWITHHERTACRIF",
+    "rang_dans_nul": 19
+   },
+   {
+    "z": 4.977919578552246,
+    "suites": [
+     "A056387"
+    ],
+    "debut": 3603,
+    "t0": 0,
+    "variante": "z29 F-en-clair add a=-1 b=-1 s=7",
+    "quad": -1.1520096063613892,
+    "clair": "FGTXLIOSAIOLLYOFTHEEFFORPDMO",
+    "rang_dans_nul": 22
+   },
+   {
+    "z": 4.938210487365723,
+    "suites": [
+     "A027233"
+    ],
+    "debut": 1207,
+    "t0": 1,
+    "variante": "chaînée doublon-sauté add a=1 b=1 s=7",
+    "quad": -1.144849181175232,
+    "clair": "TWOEXRAXPOURGNEGROANNAMIC",
+    "rang_dans_nul": 22
+   },
+   {
+    "z": 4.935382843017578,
+    "suites": [
+     "A002288"
+    ],
+    "debut": 3466,
+    "t0": 0,
+    "variante": "chaînée doublon-sauté add a=1 b=1 s=19",
+    "quad": -1.256824016571045,
+    "clair": "OOGIOBAEWYTOEDNGCUTUSOUANICYMOUIHTJEAEGLPHAD",
+    "rang_dans_nul": 23
+   },
+   {
+    "z": 4.924576759338379,
+    "suites": [
+     "A296769"
+    ],
+    "debut": 4029,
+    "t0": 1,
+    "variante": "z29 mult k^-1 s=12",
+    "quad": -1.1345036029815674,
+    "clair": "DPBFEOLCEOGIOOENWEARINGHIMESC",
+    "rang_dans_nul": 23
+   },
+   {
+    "z": 4.911062717437744,
+    "suites": [
+     "A027224"
+    ],
+    "debut": 9172,
+    "t0": 2,
+    "variante": "chaînée doublon-sauté add a=1 b=-1 s=22",
+    "quad": -1.1358306407928467,
+    "clair": "YNGIAMCNOWBUTHISCGRDIOLJG",
+    "rang_dans_nul": 25
+   },
+   {
+    "z": 4.9091925621032715,
+    "suites": [
+     "A092165"
+    ],
+    "debut": 946,
+    "t0": 0,
+    "variante": "chaînée doublon-sauté mult k^-1 s=2",
+    "quad": -1.1476290225982666,
+    "clair": "NSDUUFGNRJNAWASSARSESWITH",
+    "rang_dans_nul": 25
+   },
+   {
+    "z": 4.892582893371582,
+    "suites": [
+     "A392161"
+    ],
+    "debut": 11503,
+    "t0": 0,
+    "variante": "z29 add a=-1 b=1 s=10",
+    "quad": -1.1700642108917236,
+    "clair": "NUTEUERYSGEAGNGEASLEOTONGUEEAEAWIO",
+    "rang_dans_nul": 26
+   },
+   {
+    "z": 4.881011962890625,
+    "suites": [
+     "A333579"
+    ],
+    "debut": 262,
+    "t0": 2,
+    "variante": "z29 add a=1 b=-1 s=26",
+    "quad": -1.1387808322906494,
+    "clair": "GTCIOTHWSAIDANXIOUSOUXFGIOY",
+    "rang_dans_nul": 27
+   },
+   {
+    "z": 4.864123821258545,
+    "suites": [
+     "A125565"
+    ],
+    "debut": 9172,
+    "t0": 0,
+    "variante": "z29 F-en-clair add a=1 b=1 s=3",
+    "quad": -1.151947259902954,
+    "clair": "BNWBEESINDOFTHEENSUNOLDNT",
+    "rang_dans_nul": 27
+   }
+  ],
+  "L": [
+   {
+    "z": 5.716124534606934,
+    "suites": [
+     "A189737"
+    ],
+    "debut": 4029,
+    "t0": 0,
+    "variante": "z29 mult k^+1 s=5",
+    "quad": -1.0848515033721924,
+    "clair": "AEFAEOETMTWOYOUSHISSUMHAEMJUST",
+    "rang_dans_nul": 0
+   },
+   {
+    "z": 5.498056888580322,
+    "suites": [
+     "A338310"
+    ],
+    "debut": 4833,
+    "t0": 0,
+    "variante": "chaînée doublon-sauté add a=-1 b=-1 s=1",
+    "quad": -1.1425302028656006,
+    "clair": "AEDBITIHBPTHTHCMPHANDMESSUMOREDIN",
+    "rang_dans_nul": 0
+   },
+   {
+    "z": 5.4660325050354,
+    "suites": [
+     "A244973"
+    ],
+    "debut": 7570,
+    "t0": 0,
+    "variante": "z29 add a=1 b=-1 s=3",
+    "quad": -1.0962895154953003,
+    "clair": "FUPGGTHGEOYCEARRYADMANDREALL",
+    "rang_dans_nul": 0
+   },
+   {
+    "z": 5.28794527053833,
+    "suites": [
+     "A218264"
+    ],
+    "debut": 7030,
+    "t0": 1,
+    "variante": "chaînée doublon-sauté mult k^-1 s=12",
+    "quad": -1.1012203693389893,
+    "clair": "EBWMAEMMGMGPWPIERLIFEATIO",
+    "rang_dans_nul": 0
+   },
+   {
+    "z": 5.269148826599121,
+    "suites": [
+     "A049175"
+    ],
+    "debut": 9172,
+    "t0": 2,
+    "variante": "chaînée doublon-sauté mult k^-1 s=23",
+    "quad": -1.0775521993637085,
+    "clair": "OEOESCNETHHPIERIENNATACHI",
+    "rang_dans_nul": 0
+   },
+   {
+    "z": 5.03801965713501,
+    "suites": [
+     "A303725"
+    ],
+    "debut": 8706,
+    "t0": 2,
+    "variante": "z29 add a=1 b=1 s=2",
+    "quad": -1.1727354526519775,
+    "clair": "EETHTAAEEOEANGNGEOBPUGNAPARAWASREALH",
+    "rang_dans_nul": 3
+   },
+   {
+    "z": 5.034891128540039,
+    "suites": [
+     "A370548"
+    ],
+    "debut": 3466,
+    "t0": 0,
+    "variante": "z29 mult k^-1 s=6",
+    "quad": -1.146088719367981,
+    "clair": "NPOESXCNGCWNGDPAUSTRIATHISLON",
+    "rang_dans_nul": 4
+   },
+   {
+    "z": 4.991673946380615,
+    "suites": [
+     "A360994"
+    ],
+    "debut": 2129,
+    "t0": 2,
+    "variante": "chaînée doublon-sauté add a=-1 b=1 s=16",
+    "quad": -1.1049953699111938,
+    "clair": "CJRPAENGHJLFPOINGOFORMTH",
+    "rang_dans_nul": 4
+   },
+   {
+    "z": 4.988858699798584,
+    "suites": [
+     "A119042"
+    ],
+    "debut": 9172,
+    "t0": 1,
+    "variante": "chaînée doublon-sauté add a=1 b=1 s=21",
+    "quad": -1.1685389280319214,
+    "clair": "FYRCIOTHTHCSOEPWNNFHISOWNOTLING",
+    "rang_dans_nul": 4
+   },
+   {
+    "z": 4.977410316467285,
+    "suites": [
+     "A331041"
+    ],
+    "debut": 0,
+    "t0": 1,
+    "variante": "z29 add a=1 b=-1 s=15",
+    "quad": -1.1304340362548828,
+    "clair": "DYWEACTERSWILLFNGXEFJEALA",
+    "rang_dans_nul": 5
+   },
+   {
+    "z": 4.965287685394287,
+    "suites": [
+     "A022015"
+    ],
+    "debut": 9871,
+    "t0": 2,
+    "variante": "z29 add a=1 b=-1 s=24",
+    "quad": -1.107604742050171,
+    "clair": "DEDSHEGARDERSTAOAEFOGTEA",
+    "rang_dans_nul": 5
+   },
+   {
+    "z": 4.963202953338623,
+    "suites": [
+     "A073630"
+    ],
+    "debut": 6761,
+    "t0": 0,
+    "variante": "chaînée doublon-sauté mult k^-1 s=24",
+    "quad": -1.1317706108093262,
+    "clair": "TFJAEAETHOENGTFOEETALISETHIMSE",
+    "rang_dans_nul": 5
+   },
+   {
+    "z": 4.9556498527526855,
+    "suites": [
+     "A030517"
+    ],
+    "debut": 10144,
+    "t0": 1,
+    "variante": "z29 add a=1 b=-1 s=22",
+    "quad": -1.1209683418273926,
+    "clair": "OCINGWOBANDONANYODEANIRE",
+    "rang_dans_nul": 5
+   },
+   {
+    "z": 4.912901401519775,
+    "suites": [
+     "A148036"
+    ],
+    "debut": 3762,
+    "t0": 1,
+    "variante": "chaînée doublon-sauté add a=1 b=1 s=5",
+    "quad": -1.1984235048294067,
+    "clair": "YAELSAEJOEXJXCFMGWGUHEARIANSONEOFW",
+    "rang_dans_nul": 9
+   },
+   {
+    "z": 4.892208576202393,
+    "suites": [
+     "A085139"
+    ],
+    "debut": 8435,
+    "t0": 1,
+    "variante": "chaînée doublon-sauté add a=-1 b=1 s=6",
+    "quad": -1.149031162261963,
+    "clair": "FPDGCGAAESPUTHEMCSARMYTOHI",
+    "rang_dans_nul": 9
+   },
+   {
+    "z": 4.886014461517334,
+    "suites": [
+     "A093953"
+    ],
+    "debut": 7960,
+    "t0": 2,
+    "variante": "chaînée doublon-sauté mult k^+1 s=18",
+    "quad": -1.127681016921997,
+    "clair": "EAEOTHBEOSXRHNGJGECONSTRETHA",
+    "rang_dans_nul": 9
+   },
+   {
+    "z": 4.878924369812012,
+    "suites": [
+     "A368969"
+    ],
+    "debut": 12048,
+    "t0": 1,
+    "variante": "chaînée doublon-sauté mult k^-1 s=1",
+    "quad": -1.150251865386963,
+    "clair": "YTHAEOEHPOEAJEODSDISHATTHATLI",
+    "rang_dans_nul": 10
+   },
+   {
+    "z": 4.863491058349609,
+    "suites": [
+     "A304990"
+    ],
+    "debut": 7307,
+    "t0": 1,
+    "variante": "chaînée doublon-sauté mult k^+1 s=7",
+    "quad": -1.258557915687561,
+    "clair": "ANGGEOUIOGOELRWOEUXLCDREWITHSRDTHAOSEOPSFROMNNMT",
+    "rang_dans_nul": 11
+   },
+   {
+    "z": 4.858145236968994,
+    "suites": [
+     "A106271"
+    ],
+    "debut": 10416,
+    "t0": 2,
+    "variante": "z29 mult k^+1 s=12",
+    "quad": -1.152161717414856,
+    "clair": "FYNPEABBNGBNGENGRSYOUICEWHATM",
+    "rang_dans_nul": 12
+   },
+   {
+    "z": 4.846500396728516,
+    "suites": [
+     "A020130"
+    ],
+    "debut": 12880,
+    "t0": 2,
+    "variante": "z29 add a=1 b=1 s=16",
+    "quad": -1.1314899921417236,
+    "clair": "RHUSEOTHGREABRPLEANOTDRINC",
+    "rang_dans_nul": 13
+   },
+   {
+    "z": 4.819119453430176,
+    "suites": [
+     "A049495"
+    ],
+    "debut": 262,
+    "t0": 2,
+    "variante": "z29 mult k^+1 s=22",
+    "quad": -1.1831737756729126,
+    "clair": "ODWASEASTRIEDOCTHOEIOXIOENFOEEOEOU",
+    "rang_dans_nul": 16
+   },
+   {
+    "z": 4.787951946258545,
+    "suites": [
+     "A030051"
+    ],
+    "debut": 7839,
+    "t0": 2,
+    "variante": "z29 mult k^-1 s=21",
+    "quad": -1.177348256111145,
+    "clair": "RMTHATIONSHIUJYOEEEAEAXTHXBAEACJ",
+    "rang_dans_nul": 18
+   },
+   {
+    "z": 4.778741359710693,
+    "suites": [
+     "A206771"
+    ],
+    "debut": 9400,
+    "t0": 2,
+    "variante": "z29 add a=1 b=1 s=14",
+    "quad": -1.1491239070892334,
+    "clair": "FPEODSOFUNSHRISHTATBECIAN",
+    "rang_dans_nul": 19
+   },
+   {
+    "z": 4.75258207321167,
+    "suites": [
+     "A044049"
+    ],
+    "debut": 262,
+    "t0": 1,
+    "variante": "chaînée doublon-sauté mult k^-1 s=22",
+    "quad": -1.1405439376831055,
+    "clair": "OELIORGJNYWASNOROTARYAROS",
+    "rang_dans_nul": 19
+   },
+   {
+    "z": 4.737978458404541,
+    "suites": [
+     "A271217"
+    ],
+    "debut": 2660,
+    "t0": 1,
+    "variante": "z29 add a=-1 b=-1 s=28",
+    "quad": -1.1727787256240845,
+    "clair": "EAJBBFIOUBWIONGJBASHISINTHATSU",
+    "rang_dans_nul": 20
+   }
+  ],
+  "T": [
+   {
+    "z": 5.821383476257324,
+    "suites": [
+     "A189737"
+    ],
+    "debut": 4029,
+    "t0": 0,
+    "variante": "z29 mult k^+1 s=5",
+    "quad": -1.0818275213241577,
+    "clair": "AEFAEOETMTWOYOUSHISSUMHAEMJUST",
+    "rang_dans_nul": 0
+   },
+   {
+    "z": 5.613228797912598,
+    "suites": [
+     "A338310"
+    ],
+    "debut": 4833,
+    "t0": 0,
+    "variante": "chaînée doublon-sauté add a=-1 b=-1 s=1",
+    "quad": -1.1400933265686035,
+    "clair": "AEDBITIHBPTHTHCMPHANDMESSUMOREDIN",
+    "rang_dans_nul": 0
+   },
+   {
+    "z": 5.477138519287109,
+    "suites": [
+     "A212659"
+    ],
+    "debut": 3603,
+    "t0": 2,
+    "variante": "z29 F-en-clair add a=-1 b=-1 s=25",
+    "quad": -1.1131380796432495,
+    "clair": "FEONYLERIOUSIUEWOFFTFOREUERS",
+    "rang_dans_nul": 0
+   },
+   {
+    "z": 5.358832359313965,
+    "suites": [
+     "A049175"
+    ],
+    "debut": 9172,
+    "t0": 2,
+    "variante": "chaînée doublon-sauté mult k^-1 s=23",
+    "quad": -1.0750410556793213,
+    "clair": "OEOESCNETHHPIERIENNATACHI",
+    "rang_dans_nul": 1
+   },
+   {
+    "z": 5.219258785247803,
+    "suites": [
+     "A000524"
+    ],
+    "debut": 1207,
+    "t0": 0,
+    "variante": "z29 mult k^-1 s=23",
+    "quad": -1.1145018339157104,
+    "clair": "WJTHIOYTHTHMCLEANIFASHANDEXPL",
+    "rang_dans_nul": 2
+   },
+   {
+    "z": 5.162689685821533,
+    "suites": [
+     "A022015"
+    ],
+    "debut": 9871,
+    "t0": 2,
+    "variante": "z29 add a=1 b=-1 s=24",
+    "quad": -1.094669222831726,
+    "clair": "DEDSHEGARDERSTAOAEFOGTEA",
+    "rang_dans_nul": 3
+   },
+   {
+    "z": 5.106652736663818,
+    "suites": [
+     "A289786"
+    ],
+    "debut": 528,
+    "t0": 0,
+    "variante": "z29 add a=-1 b=1 s=27",
+    "quad": -1.146835207939148,
+    "clair": "GPBNEOGBWTHSRNGLTATIONEDOCTURE",
+    "rang_dans_nul": 3
+   },
+   {
+    "z": 5.005448818206787,
+    "suites": [
+     "A283848"
+    ],
+    "debut": 262,
+    "t0": 2,
+    "variante": "z29 F-en-clair add a=1 b=1 s=10",
+    "quad": -1.2126773595809937,
+    "clair": "JUYXNWDOGXWWAEAEBXDOORAPHYSHEAUINGFRO",
+    "rang_dans_nul": 7
+   },
+   {
+    "z": 4.976123332977295,
+    "suites": [
+     "A085139"
+    ],
+    "debut": 8435,
+    "t0": 1,
+    "variante": "chaînée doublon-sauté add a=-1 b=1 s=6",
+    "quad": -1.1485352516174316,
+    "clair": "FPDGCGAAESPUTHEMCSARMYTOHI",
+    "rang_dans_nul": 7
+   },
+   {
+    "z": 4.973397254943848,
+    "suites": [
+     "A093953"
+    ],
+    "debut": 7960,
+    "t0": 2,
+    "variante": "chaînée doublon-sauté mult k^+1 s=18",
+    "quad": -1.126213788986206,
+    "clair": "EAEOTHBEOSXRHNGJGECONSTRETHA",
+    "rang_dans_nul": 7
+   },
+   {
+    "z": 4.971391201019287,
+    "suites": [
+     "A368969"
+    ],
+    "debut": 12048,
+    "t0": 1,
+    "variante": "chaînée doublon-sauté mult k^-1 s=1",
+    "quad": -1.1489752531051636,
+    "clair": "YTHAEOEHPOEAJEODSDISHATTHATLI",
+    "rang_dans_nul": 7
+   },
+   {
+    "z": 4.900440216064453,
+    "suites": [
+     "A027233"
+    ],
+    "debut": 1207,
+    "t0": 1,
+    "variante": "chaînée doublon-sauté add a=1 b=1 s=7",
+    "quad": -1.144849181175232,
+    "clair": "TWOEXRAXPOURGNEGROANNAMIC",
+    "rang_dans_nul": 8
+   },
+   {
+    "z": 4.887977600097656,
+    "suites": [
+     "A296769"
+    ],
+    "debut": 4029,
+    "t0": 1,
+    "variante": "z29 mult k^-1 s=12",
+    "quad": -1.1345454454421997,
+    "clair": "DPBFEOLCEOGIOOENWEARINGHIMESC",
+    "rang_dans_nul": 8
+   },
+   {
+    "z": 4.867640018463135,
+    "suites": [
+     "A155023"
+    ],
+    "debut": 7570,
+    "t0": 1,
+    "variante": "chaînée doublon-sauté add a=1 b=-1 s=2",
+    "quad": -1.1586240530014038,
+    "clair": "OEECDNGAFTENTOTHGROUHITHCMAET",
+    "rang_dans_nul": 10
+   },
+   {
+    "z": 4.8558125495910645,
+    "suites": [
+     "A002288"
+    ],
+    "debut": 3466,
+    "t0": 0,
+    "variante": "chaînée doublon-sauté add a=1 b=1 s=19",
+    "quad": -1.2582881450653076,
+    "clair": "OOGIOBAEWYTOEDNGCUTUSOUANICYMOUIHTJEAEGLPHAD",
+    "rang_dans_nul": 11
+   },
+   {
+    "z": 4.851261138916016,
+    "suites": [
+     "A392161"
+    ],
+    "debut": 11503,
+    "t0": 0,
+    "variante": "z29 add a=-1 b=1 s=10",
+    "quad": -1.1700642108917236,
+    "clair": "NUTEUERYSGEAGNGEASLEOTONGUEEAEAWIO",
+    "rang_dans_nul": 11
+   },
+   {
+    "z": 4.84455680847168,
+    "suites": [
+     "A333579"
+    ],
+    "debut": 262,
+    "t0": 2,
+    "variante": "z29 add a=1 b=-1 s=26",
+    "quad": -1.1387808322906494,
+    "clair": "GTCIOTHWSAIDANXIOUSOUXFGIOY",
+    "rang_dans_nul": 12
+   },
+   {
+    "z": 4.831353664398193,
+    "suites": [
+     "A304990"
+    ],
+    "debut": 7307,
+    "t0": 1,
+    "variante": "chaînée doublon-sauté mult k^+1 s=7",
+    "quad": -1.2694342136383057,
+    "clair": "ANGGEOUIOGOELRWOEUXLCDREWITHSRDTHAOSEOPSFROMNNMT",
+    "rang_dans_nul": 14
+   },
+   {
+    "z": 4.780590534210205,
+    "suites": [
+     "A047857"
+    ],
+    "debut": 2397,
+    "t0": 2,
+    "variante": "chaînée doublon-sauté add a=1 b=1 s=24",
+    "quad": -1.156257152557373,
+    "clair": "YBTHTIXDNLNIOXOERUICTORTOTH",
+    "rang_dans_nul": 17
+   },
+   {
+    "z": 4.770158767700195,
+    "suites": [
+     "A062107"
+    ],
+    "debut": 2129,
+    "t0": 1,
+    "variante": "z29 F-en-clair mult k^-1 s=3",
+    "quad": -1.2108663320541382,
+    "clair": "OEHPTHMHUNGDNGIONGPTNGEAFTHHJOSEFFORCOM",
+    "rang_dans_nul": 18
+   },
+   {
+    "z": 4.768364429473877,
+    "suites": [
+     "A361535"
+    ],
+    "debut": 8944,
+    "t0": 1,
+    "variante": "chaînée doublon-sauté add a=1 b=-1 s=4",
+    "quad": -1.1867355108261108,
+    "clair": "MBYTOBEPELPMBSENSISTENSIEOTHU",
+    "rang_dans_nul": 19
+   },
+   {
+    "z": 4.764256477355957,
+    "suites": [
+     "A000597"
+    ],
+    "debut": 0,
+    "t0": 1,
+    "variante": "chaînée doublon-sauté mult k^+1 s=22",
+    "quad": -1.1578118801116943,
+    "clair": "EAWJYIOUSTBUTHEONLYPUJNGHTHM",
+    "rang_dans_nul": 19
+   },
+   {
+    "z": 4.7628493309021,
+    "suites": [
+     "A271217"
+    ],
+    "debut": 2660,
+    "t0": 1,
+    "variante": "z29 add a=-1 b=-1 s=28",
+    "quad": -1.1781054735183716,
+    "clair": "EAJBBFIOUBWIONGJBASHISINTHATSU",
+    "rang_dans_nul": 19
+   },
+   {
+    "z": 4.7586350440979,
+    "suites": [
+     "A027224"
+    ],
+    "debut": 9172,
+    "t0": 2,
+    "variante": "chaînée doublon-sauté add a=1 b=-1 s=22",
+    "quad": -1.1471612453460693,
+    "clair": "YNGIAMCNOWBUTHISCGRDIOLJG",
+    "rang_dans_nul": 20
+   },
+   {
+    "z": 4.7583794593811035,
+    "suites": [
+     "A216078"
+    ],
+    "debut": 12048,
+    "t0": 1,
+    "variante": "z29 mult k^-1 s=16",
+    "quad": -1.1583714485168457,
+    "clair": "IEYEOOFFINGLACERNSBURDWHAT",
+    "rang_dans_nul": 20
+   }
+  ],
+  "A": [
+   {
+    "z": 5.25993537902832,
+    "suites": [
+     "A321839"
+    ],
+    "debut": 12880,
+    "t0": 1,
+    "variante": "z29 F-en-clair add a=-1 b=1 s=23",
+    "quad": -1.144274353981018,
+    "clair": "OEENGEDTHESTNSMALLAGEHABKAK",
+    "rang_dans_nul": 6
+   },
+   {
+    "z": 5.25031852722168,
+    "suites": [
+     "A211248"
+    ],
+    "debut": 2660,
+    "t0": 0,
+    "variante": "chaînée doublon-sauté add a=1 b=1 s=6",
+    "quad": -1.1129759550094604,
+    "clair": "JJIOJANYNLISTHATSFATESSM",
+    "rang_dans_nul": 6
+   },
+   {
+    "z": 5.135581970214844,
+    "suites": [
+     "A102000"
+    ],
+    "debut": 10144,
+    "t0": 2,
+    "variante": "z29 F-en-clair add a=1 b=1 s=0",
+    "quad": -1.1455069780349731,
+    "clair": "TGG??BZH?RJ?VLADYANDCALLCL",
+    "rang_dans_nul": 6
+   },
+   {
+    "z": 5.133249282836914,
+    "suites": [
+     "A024997"
+    ],
+    "debut": 8174,
+    "t0": 2,
+    "variante": "chaînée doublon-sauté add a=1 b=1 s=0",
+    "quad": -1.1352661848068237,
+    "clair": "JY?NBITSMITRIEDTOEXQMJ?RJ",
+    "rang_dans_nul": 7
+   },
+   {
+    "z": 5.108142375946045,
+    "suites": [
+     "A249629"
+    ],
+    "debut": 8435,
+    "t0": 1,
+    "variante": "chaînée doublon-sauté mult k^+1 s=13",
+    "quad": -1.157737135887146,
+    "clair": "WXZVZIXXKJZKFB?VAHELEFTFLAN",
+    "rang_dans_nul": 8
+   },
+   {
+    "z": 5.089844226837158,
+    "suites": [
+     "A381099"
+    ],
+    "debut": 1666,
+    "t0": 0,
+    "variante": "z29 F-en-clair add a=-1 b=-1 s=0",
+    "quad": -1.231512427330017,
+    "clair": "H??ZJJ?PQ?ZH?RQXFPNGQWSFAVORWASTERIFI",
+    "rang_dans_nul": 8
+   },
+   {
+    "z": 5.078500270843506,
+    "suites": [
+     "A287253"
+    ],
+    "debut": 729,
+    "t0": 2,
+    "variante": "chaînée doublon-sauté mult k^+1 s=10",
+    "quad": -1.1292667388916016,
+    "clair": "?AWQOH?JMYYJATFORTAINDER",
+    "rang_dans_nul": 10
+   },
+   {
+    "z": 5.048621654510498,
+    "suites": [
+     "A015630"
+    ],
+    "debut": 10144,
+    "t0": 2,
+    "variante": "z29 F-en-clair add a=1 b=-1 s=18",
+    "quad": -1.1320998668670654,
+    "clair": "JAXFDQBHHYMANDAFEATDONET",
+    "rang_dans_nul": 13
+   },
+   {
+    "z": 5.02976131439209,
+    "suites": [
+     "A065646"
+    ],
+    "debut": 12048,
+    "t0": 1,
+    "variante": "z29 F-en-clair mult k^+1 s=0",
+    "quad": -1.144853115081787,
+    "clair": "?GDANDHALLYDOOFTHEHYXCQZU",
+    "rang_dans_nul": 15
+   },
+   {
+    "z": 4.977644920349121,
+    "suites": [
+     "A249995"
+    ],
+    "debut": 10416,
+    "t0": 2,
+    "variante": "z29 F-en-clair add a=1 b=1 s=0",
+    "quad": -1.138829231262207,
+    "clair": "KGWUZU?GV?YTLWDRAGINGTHA",
+    "rang_dans_nul": 15
+   },
+   {
+    "z": 4.953634262084961,
+    "suites": [
+     "A105350"
+    ],
+    "debut": 1874,
+    "t0": 0,
+    "variante": "z29 mult k^-1 s=14",
+    "quad": -1.1619914770126343,
+    "clair": "?Y?EHDZX?SGRATISYPIERTIMEH",
+    "rang_dans_nul": 17
+   },
+   {
+    "z": 4.9302449226379395,
+    "suites": [
+     "A127533"
+    ],
+    "debut": 0,
+    "t0": 1,
+    "variante": "chaînée doublon-sauté add a=-1 b=-1 s=22",
+    "quad": -1.1433237791061401,
+    "clair": "?BNHDWNHIMSELFANEDYUHRBQ",
+    "rang_dans_nul": 17
+   },
+   {
+    "z": 4.906919479370117,
+    "suites": [
+     "A045936"
+    ],
+    "debut": 9640,
+    "t0": 2,
+    "variante": "z29 F-en-clair mult k^+1 s=4",
+    "quad": -1.214875340461731,
+    "clair": "AKIWANDTHAFLW?SWBMWCUEIDADVANTSI",
+    "rang_dans_nul": 19
+   },
+   {
+    "z": 4.903632164001465,
+    "suites": [
+     "A352012"
+    ],
+    "debut": 2129,
+    "t0": 2,
+    "variante": "z29 add a=-1 b=-1 s=15",
+    "quad": -1.134365439414978,
+    "clair": "RCSDDAUGHATKOZQNZNUPAND",
+    "rang_dans_nul": 20
+   },
+   {
+    "z": 4.898834705352783,
+    "suites": [
+     "A132220"
+    ],
+    "debut": 946,
+    "t0": 0,
+    "variante": "z29 F-en-clair add a=1 b=1 s=27",
+    "quad": -1.2085312604904175,
+    "clair": "V?YFVHROUNGPASTANDSIFPJ?KRMBCBU",
+    "rang_dans_nul": 20
+   },
+   {
+    "z": 4.869159698486328,
+    "suites": [
+     "A192145"
+    ],
+    "debut": 10144,
+    "t0": 0,
+    "variante": "z29 F-en-clair mult k^+1 s=17",
+    "quad": -1.203631043434143,
+    "clair": "FZMJSKAWUOPVIWASHANDMUSTHOSJ?X",
+    "rang_dans_nul": 21
+   },
+   {
+    "z": 4.864114761352539,
+    "suites": [
+     "A162346"
+    ],
+    "debut": 1470,
+    "t0": 0,
+    "variante": "z29 mult k^-1 s=22",
+    "quad": -1.1793802976608276,
+    "clair": "UYCSKJWZ?ZTZM?XLMREALWOULDN",
+    "rang_dans_nul": 22
+   },
+   {
+    "z": 4.856911659240723,
+    "suites": [
+     "A032032"
+    ],
+    "debut": 2129,
+    "t0": 2,
+    "variante": "chaînée doublon-sauté add a=1 b=1 s=10",
+    "quad": -1.126645803451538,
+    "clair": "C?AGVMBFUYVOICANYLOVET",
+    "rang_dans_nul": 23
+   },
+   {
+    "z": 4.853283882141113,
+    "suites": [
+     "A349006"
+    ],
+    "debut": 11503,
+    "t0": 1,
+    "variante": "chaînée doublon-sauté mult k^+1 s=25",
+    "quad": -1.1506208181381226,
+    "clair": "LVGDMCRWASPUTSILEFIRSTGI",
+    "rang_dans_nul": 23
+   },
+   {
+    "z": 4.8528618812561035,
+    "suites": [
+     "A023667"
+    ],
+    "debut": 8706,
+    "t0": 2,
+    "variante": "z29 add a=1 b=1 s=1",
+    "quad": -1.2380423545837402,
+    "clair": "BOCYJCHYOFAWKWA?BXAFBQPT?YUNSIBINGH",
+    "rang_dans_nul": 23
+   },
+   {
+    "z": 4.825826644897461,
+    "suites": [
+     "A049134"
+    ],
+    "debut": 10144,
+    "t0": 1,
+    "variante": "z29 F-en-clair add a=1 b=-1 s=9",
+    "quad": -1.1419246196746826,
+    "clair": "PHGDZSJHXMQRSPASSANDDUR",
+    "rang_dans_nul": 26
+   },
+   {
+    "z": 4.825618267059326,
+    "suites": [
+     "A176405"
+    ],
+    "debut": 6262,
+    "t0": 0,
+    "variante": "z29 F-en-clair add a=1 b=-1 s=15",
+    "quad": -1.4031811952590942,
+    "clair": "MSXNS?L?AOJNYIGX?NXNPGXQ?AQNL?IQBM?ABDZHKVFNXGYNGGXJJ?VYBQBDABOUTOFPEACULARYAAKN",
+    "rang_dans_nul": 26
+   },
+   {
+    "z": 4.816186904907227,
+    "suites": [
+     "A172259"
+    ],
+    "debut": 5719,
+    "t0": 2,
+    "variante": "chaînée doublon-sauté add a=1 b=-1 s=21",
+    "quad": -1.1922615766525269,
+    "clair": "ECNNXKBW?LPJMBVLHZHERETHISSO",
+    "rang_dans_nul": 28
+   },
+   {
+    "z": 4.798527240753174,
+    "suites": [
+     "A024449"
+    ],
+    "debut": 9172,
+    "t0": 0,
+    "variante": "z29 add a=-1 b=-1 s=11",
+    "quad": -1.1558126211166382,
+    "clair": "DRPNCEDNOTIONBESTROLGKWB",
+    "rang_dans_nul": 31
+   },
+   {
+    "z": 4.791046619415283,
+    "suites": [
+     "A026671"
+    ],
+    "debut": 12648,
+    "t0": 0,
+    "variante": "z29 mult k^-1 s=11",
+    "quad": -1.1767218112945557,
+    "clair": "MELATELYISTILSYMPPAJNKFKDK",
+    "rang_dans_nul": 33
+   }
+  ]
+ },
+ "nul": {
+  "R": {
+   "max": 5.503902435302734,
+   "q999": 4.340430736541748,
+   "moyenne": 3.1090850830078125
+  },
+  "L": {
+   "max": 5.1222991943359375,
+   "q999": 4.187773704528809,
+   "moyenne": 2.980433225631714
+  },
+  "T": {
+   "max": 5.371706485748291,
+   "q999": 4.27873420715332,
+   "moyenne": 3.0627994537353516
+  },
+  "A": {
+   "max": 6.224944114685059,
+   "q999": 4.356306076049805,
+   "moyenne": 3.084866523742676
+  }
+ },
+ "duree_s": 521.7
+}

@@ -1,0 +1,44 @@
+[
+ {
+  "taux": 0,
+  "mode": "continu",
+  "rang": 0,
+  "vraie": 31.69,
+  "max_autres": 3.82
+ },
+ {
+  "taux": 0,
+  "mode": "section",
+  "rang": 0,
+  "vraie": 126.68,
+  "max_autres": 39.64
+ },
+ {
+  "taux": 0.0016666666666666668,
+  "mode": "continu",
+  "rang": 0,
+  "vraie": 18.2,
+  "max_autres": 3.48
+ },
+ {
+  "taux": 0.0016666666666666668,
+  "mode": "section",
+  "rang": 0,
+  "vraie": 101.88,
+  "max_autres": 38.74
+ },
+ {
+  "taux": 0.0033333333333333335,
+  "mode": "continu",
+  "rang": 0,
+  "vraie": 15.55,
+  "max_autres": 3.44
+ },
+ {
+  "taux": 0.0033333333333333335,
+  "mode": "section",
+  "rang": 0,
+  "vraie": 68.2,
+  "max_autres": 38.5
+ }
+]

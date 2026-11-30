@@ -1,0 +1,2666 @@
+{
+ "p0-2|z29|R": {
+  "n": 729,
+  "z_max": 5.14,
+  "z_null_max": 4.55,
+  "p": 0.0011952453399151546,
+  "quad_max": -1.547,
+  "candidats": [
+   {
+    "var": 22,
+    "d": 11,
+    "z": 5.14,
+    "quad": -1.556,
+    "debut": "USRRJEADBGXMIOYCXTHRPUDAEYJMLFOEIONEAAENGTHYYEOPAJGAELPEIOMWCXLOEHUJEOOEGIOTHW"
+   },
+   {
+    "var": 8,
+    "d": 1,
+    "z": 4.76,
+    "quad": -1.592,
+    "debut": "PTDUYXCTLIOEOUAEIOCOEAYGHTXNNGEIEABMANOELTHEAENOEUEAILEAGOIOGYYMDAJIOBBOEYAJ"
+   },
+   {
+    "var": 6,
+    "d": 11,
+    "z": 4.65,
+    "quad": -1.568,
+    "debut": "PRDILOEXXEMXTHATHANYNLIOWEDHIGTHNGFAEHYYUANDTHRTHSAAIIHYJDXPCPTWYRAEOX"
+   },
+   {
+    "var": 94,
+    "d": 11,
+    "z": 4.63,
+    "quad": -1.547,
+    "debut": "OEYHNGEASTHOOELYOECYRTHAECOENGPUEOOENGAEBTTNGOPXDCMCNEEOIOAAENAEOECLAEDOEOIODRIOAERTY"
+   }
+  ]
+ },
+ "p0-2|z29|L": {
+  "n": 729,
+  "z_max": 4.34,
+  "z_null_max": 5.48,
+  "p": 0.204668764660125,
+  "quad_max": -1.49,
+  "candidats": [
+   {
+    "var": 109,
+    "d": 11,
+    "z": 4.34,
+    "quad": -1.517,
+    "debut": "OFAEYEOIOYTHORXIOBAXREAAENYSEAOEAENUUEAJLPYTHEABBSJNGOXFIOWGAEOEAENGIOJHWNGOHTHYEA"
+   },
+   {
+    "var": 31,
+    "d": 5,
+    "z": 3.88,
+    "quad": -1.553,
+    "debut": "OUNGEAPLYMEOHWTOEEOBJILNGHEOBLEAABOPEOSIOJOJOENGSJJEAWOEWOEXXOTOEWRIOEAHEASXAGJ"
+   },
+   {
+    "var": 99,
+    "d": 40,
+    "z": 3.39,
+    "quad": -1.49,
+    "debut": "WTHFLYLEMOEAMOEOEAABNEOOLNGJGOETHTOEGPTHOEREOFPNGHCYBUXHIOEOJJBOEUOEAAEDJXTHNW"
+   },
+   {
+    "var": 108,
+    "d": 11,
+    "z": 3.38,
+    "quad": -1.517,
+    "debut": "JANEOEOGOEAETHRLENGIIOOMEAXYXNGULOETUWWXEOYHMNGOEAIEOGMFYFXLGJNXDCWWIODEOBIIO"
+   }
+  ]
+ },
+ "p0-2|z29|T": {
+  "n": 729,
+  "z_max": 3.92,
+  "z_null_max": 4.76,
+  "p": 0.4380691195973204,
+  "quad_max": -1.51,
+  "candidats": [
+   {
+    "var": 94,
+    "d": 11,
+    "z": 3.92,
+    "quad": -1.543,
+    "debut": "OAPCGBCSEOEALEOWNGLADTHITHCWOELYNAEMROENGHPWXNGTHTNSCBSGLIROAEGABTHIOBIOEAOM"
+   },
+   {
+    "var": 16,
+    "d": 35,
+    "z": 3.79,
+    "quad": -1.51,
+    "debut": "THHSEOAWLSMJPAENHEOTHTYBMOSETATHBNGXEADLWDPWJHOYDTHAEWMNFSWAEODUPBDTOEYO"
+   },
+   {
+    "var": 114,
+    "d": 40,
+    "z": 3.7,
+    "quad": -1.513,
+    "debut": "FSCXCXCELLSESEOWDNXOOIOXJTEAIONGEAWDDXTJYIOGEAEONGIOAFCRIIOCEOLEOIOIOYLFSAI"
+   },
+   {
+    "var": 31,
+    "d": 5,
+    "z": 3.69,
+    "quad": -1.58,
+    "debut": "JDEOATHEAMIHYSNPHGMOJBYLIJAPAEAERHRGRDWJFHTHWBSSIOEOOEAEWEAEEOLMRBDWSTHF"
+   }
+  ]
+ },
+ "p0-2|z29|A": {
+  "n": 729,
+  "z_max": 3.91,
+  "z_null_max": 4.83,
+  "p": 0.4008895409055254,
+  "quad_max": -1.529,
+  "candidats": [
+   {
+    "var": 50,
+    "d": 5,
+    "z": 3.91,
+    "quad": -1.557,
+    "debut": "?Q?UA?WHOFXWUYYI??OZTOJCWFKMZXZ?MFLANBP?ZBHHXNV?R?N?TN?FXZVV"
+   },
+   {
+    "var": 27,
+    "d": 19,
+    "z": 3.58,
+    "quad": -1.54,
+    "debut": "DCNIEV?OFX??PPDZCRGVD?ZH?KFVXZR?IAPZUGMHVPWQJGWTIJ?UQEAYORYY"
+   },
+   {
+    "var": 27,
+    "d": 13,
+    "z": 3.41,
+    "quad": -1.548,
+    "debut": "XWHDCWUZPUTXKKUBYAUEJZNV??JGQAOVTXPOQPFBNYAB?VU?TKIXPGBPTCKZ"
+   },
+   {
+    "var": 51,
+    "d": 22,
+    "z": 3.36,
+    "quad": -1.529,
+    "debut": "PMGNVFBBBVKZIBF??UEUQYY?C?QHXBUJJEYESOGG?HVPTPVQZJWFMEKYUJZG"
+   }
+  ]
+ },
+ "p0-2|chain|R": {
+  "n": 729,
+  "z_max": 3.66,
+  "z_null_max": 5.02,
+  "p": 0.5443948903273086,
+  "quad_max": -1.517,
+  "candidats": [
+   {
+    "var": 30,
+    "d": 36,
+    "z": 3.66,
+    "quad": -1.519,
+    "debut": "EEOMAYITHISDTHOEBEALBNIIAEIOEOEOMAEWNOETHHEOCNHTAEPNIORFOLJCDIOJHDOEONPYIOCJD"
+   },
+   {
+    "var": 86,
+    "d": 23,
+    "z": 2.95,
+    "quad": -1.525,
+    "debut": "NGWIOAEOEEOHOXTRCAETNFNGNWXUTOEOSXATHIOTNEREEECEIRPOIOSJTAETAEPOIOYMWHHRJEO"
+   },
+   {
+    "var": 36,
+    "d": 23,
+    "z": 2.87,
+    "quad": -1.524,
+    "debut": "RBRUDTHIORMIOJSRHXEBPUAEAECSTHBPTHNGPAEXNUJXJNNTHXPPGOFIOAHASINCHGJWXRX"
+   },
+   {
+    "var": 63,
+    "d": 44,
+    "z": 2.8,
+    "quad": -1.517,
+    "debut": "AEAEEXNEAIPHWAEHEOMTGCEOTHBLGIEOPJTHIBCNGXSEAEGJTHPWHDDNGUEODOEAEXLTIOEOIOAESEOEF"
+   }
+  ]
+ },
+ "p0-2|chain|L": {
+  "n": 729,
+  "z_max": 3.6,
+  "z_null_max": 4.66,
+  "p": 0.5194644509667754,
+  "quad_max": -1.488,
+  "candidats": [
+   {
+    "var": 29,
+    "d": 46,
+    "z": 3.6,
+    "quad": -1.488,
+    "debut": "WDNGLLAEIOGPIOFBNJEOXJLUOEYOETOESBTHPENGAETSNGJJNGEOHJURIOTHSPHNGJEOTFXWBTOAND"
+   },
+   {
+    "var": 2,
+    "d": 4,
+    "z": 3.53,
+    "quad": -1.547,
+    "debut": "USOEPIODJXPPWXAEIIOWMMNUTEOIOEOAEUIOUMDNCXEYARPHOEJIONGABYADGRECAEEOEOUTHIO"
+   },
+   {
+    "var": 55,
+    "d": 31,
+    "z": 3.42,
+    "quad": -1.492,
+    "debut": "JOESXGDNHNGOOETJEOWNAEOEBRAUEWXIOCUSMXICAOEOECPUIOEOSGYTFEOAEXJTHUENGPCRXOU"
+   },
+   {
+    "var": 21,
+    "d": 32,
+    "z": 3.03,
+    "quad": -1.507,
+    "debut": "THLAEEOHNGPTHOEHAJDPEATHNCJEAAEYLMSNANGJODEASDBIHBXINGMFISXNRBDNGJYJLGAGEOIO"
+   }
+  ]
+ },
+ "p0-2|chain|T": {
+  "n": 729,
+  "z_max": 3.46,
+  "z_null_max": 4.42,
+  "p": 0.807044395268224,
+  "quad_max": -1.485,
+  "candidats": [
+   {
+    "var": 24,
+    "d": 32,
+    "z": 3.46,
+    "quad": -1.529,
+    "debut": "NLGAENGTHWEORJTNEOTHIGTHHLOUOAOAEIOJPPEOEAECLCOELCBAEHPCNDOEAAENGBNCMOPMJPOER"
+   },
+   {
+    "var": 36,
+    "d": 23,
+    "z": 3.4,
+    "quad": -1.524,
+    "debut": "CNGOESATMAIAOEEOIOOECEAXCEXHONONGOTOEIOBGFYOEJGDFEOJCTHDXYNGAEEOXUJDAEFAEHEJIOF"
+   },
+   {
+    "var": 29,
+    "d": 46,
+    "z": 3.35,
+    "quad": -1.485,
+    "debut": "WWORCATHJPTXOGODNERLYDIIOGCMNGAEAAEIOIBEOAUWNGAEXOEAPAEETHHCNGAUIOBEOBCBIGS"
+   },
+   {
+    "var": 99,
+    "d": 25,
+    "z": 3.14,
+    "quad": -1.536,
+    "debut": "IODXCBAELEOYMDIOJUOCDOEAENBTHBNEIOJDMLFAENGNBCWUOEWTHFRROGJIOSRMFROEEAEXXCP"
+   }
+  ]
+ },
+ "p0-2|chain|A": {
+  "n": 729,
+  "z_max": 3.51,
+  "z_null_max": 5.17,
+  "p": 0.6704711834893906,
+  "quad_max": -1.511,
+  "candidats": [
+   {
+    "var": 97,
+    "d": 38,
+    "z": 3.51,
+    "quad": -1.511,
+    "debut": "B??OKSNYZJN?FCHAAS??II?XQ?RLITMUUH?EF?UJHHOJZZOFJULHSLIFKGEU"
+   },
+   {
+    "var": 96,
+    "d": 7,
+    "z": 3.33,
+    "quad": -1.555,
+    "debut": "RLFZNLQWPZXZR?KCZOFNEZRJSSSCYRNYMODBOYYXSRWMNYPXEZDXAXMSLBQ?"
+   },
+   {
+    "var": 64,
+    "d": 2,
+    "z": 3.29,
+    "quad": -1.551,
+    "debut": "VMUH?D?KVIJOFZFKXPVNUQHSHJGLXNNXLXMQLV?Y?MSGXWBDSSBWVAYSASHN"
+   },
+   {
+    "var": 69,
+    "d": 44,
+    "z": 3.29,
+    "quad": -1.514,
+    "debut": "RRF?C?MKEGODHULMR?NHDKDLQMVBPB?MVNFNEP?G?BWZ?KQMYSATBRW?QZXM"
+   }
+  ]
+ },
+ "p3-7|z29|R": {
+  "n": 1145,
+  "z_max": 4.21,
+  "z_null_max": 4.63,
+  "p": 0.2165789674517256,
+  "quad_max": -1.523,
+  "candidats": [
+   {
+    "var": 34,
+    "d": 24,
+    "z": 4.21,
+    "quad": -1.535,
+    "debut": "UWGEOUCINTHOFFTURTOMLNGMXGIHDIXAEYXNGAEAEHRHLXUSEOXXAEOENEONRPJEOIORIOFJE"
+   },
+   {
+    "var": 81,
+    "d": 21,
+    "z": 3.84,
+    "quad": -1.54,
+    "debut": "XDYXDWRHFNTHOEEOUOONGYTYNEAOEXAEAENGLTHYDHBHJBFLCLOCDEIOTTHJCCNGPJLPBRXGN"
+   },
+   {
+    "var": 105,
+    "d": 52,
+    "z": 3.36,
+    "quad": -1.523,
+    "debut": "FUTUSORSMOTHEXFIEWESTIWOEAIJLIYNGCTHXXTHELAINYFTAETFAEHEOEXPIOYPFAEGGP"
+   },
+   {
+    "var": 55,
+    "d": 5,
+    "z": 3.33,
+    "quad": -1.576,
+    "debut": "AEUIIOIORGFYEODDJTTMEOIODAEMAAEOJXWGGJYIOHWIONIOGAELFEAHYRGMSNIOHYNOMEAWNGXEO"
+   }
+  ]
+ },
+ "p3-7|z29|L": {
+  "n": 1145,
+  "z_max": 3.58,
+  "z_null_max": 5.55,
+  "p": 0.973744296300785,
+  "quad_max": -1.499,
+  "candidats": [
+   {
+    "var": 16,
+    "d": 65,
+    "z": 3.58,
+    "quad": -1.499,
+    "debut": "AENGEOEAPTHGNGNGHNGEOXWYOIOBAEOIOSIOEJNGAECYGIOEOEXEAEXLRLPIONWIODENGNGFDAETHRXAEMAENGP"
+   },
+   {
+    "var": 105,
+    "d": 10,
+    "z": 3.36,
+    "quad": -1.547,
+    "debut": "IOIOJDXAEEAFJNGUEOLDJWGXUFHJNGEOSTHCRLNOEHEAOEDMEEAHNGIOJNGSNGJAEIMIOTTGXNFPFN"
+   },
+   {
+    "var": 86,
+    "d": 17,
+    "z": 3.26,
+    "quad": -1.53,
+    "debut": "EAEOWWJNGIOARTHHAELOEBWMXWFNUAELJJNGFAOEEOEAWLFYTHPXCTHEOJOEELRWESLACIDAEYNGOL"
+   },
+   {
+    "var": 67,
+    "d": 45,
+    "z": 3.23,
+    "quad": -1.502,
+    "debut": "PIOWNDTHEARNGXEOCJONGUSJNGTAENGEAIANGSUYNGNMTSEAUNXNGBYAEAEEAMMEONEOEOROEICRWJRJ"
+   }
+  ]
+ },
+ "p3-7|z29|T": {
+  "n": 1145,
+  "z_max": 4.67,
+  "z_null_max": 5.16,
+  "p": 0.11694637161858354,
+  "quad_max": -1.519,
+  "candidats": [
+   {
+    "var": 80,
+    "d": 3,
+    "z": 4.67,
+    "quad": -1.569,
+    "debut": "LLEOCNGFAEIOYWRCNGIYNGBGIRTHDTHEROTHMAEIOOUNGIOICDHEOYPWLHMIPHDSTHEOBRTOEMFWOE"
+   },
+   {
+    "var": 34,
+    "d": 39,
+    "z": 3.77,
+    "quad": -1.519,
+    "debut": "IOEOMHGEAYSOHGBUOECOJTUMTWOHOFMIOEDYNGEOSYNLWSEOAEOTHEARAIOTHEONGJFHLTDECOEU"
+   },
+   {
+    "var": 40,
+    "d": 34,
+    "z": 3.56,
+    "quad": -1.529,
+    "debut": "FPHGBJRLOEEAINDJLNIOLUGXMNGEOLJFOJAFEOLHTHJDMNGMIWISNUFREESPISNGAEBIBM"
+   },
+   {
+    "var": 94,
+    "d": 2,
+    "z": 3.48,
+    "quad": -1.583,
+    "debut": "THEAOEFOETHEOEEAWNGSWCEANOEXITFJEOMEOAESRNGGGPTHAENGTHEIOWTTHNGWCYXGPIAOENGDYAEOTHAES"
+   }
+  ]
+ },
+ "p3-7|z29|A": {
+  "n": 1145,
+  "z_max": 4.36,
+  "z_null_max": 4.56,
+  "p": 0.06957965950282284,
+  "quad_max": -1.503,
+  "candidats": [
+   {
+    "var": 103,
+    "d": 14,
+    "z": 4.36,
+    "quad": -1.552,
+    "debut": "CNVTHPXAHDSNQONKJNFYZHOHPLUYDJ?PMXHAFOPPIXOJI?QSAZM?KKTFY?A?"
+   },
+   {
+    "var": 95,
+    "d": 70,
+    "z": 4.13,
+    "quad": -1.503,
+    "debut": "?ZMPC?NSPRR?HHPJCZDVZEZJTKDNQNHTFBMTTDKCDTBCXIOBJ?N?YQTZVRCA"
+   },
+   {
+    "var": 93,
+    "d": 7,
+    "z": 4.09,
+    "quad": -1.567,
+    "debut": "FBGPDLFOJSESQOUECSNNYGH?FBNEAC?NGYS?HMHKXTKBNZIIHFGSTHJLXUJ?"
+   },
+   {
+    "var": 83,
+    "d": 2,
+    "z": 3.62,
+    "quad": -1.58,
+    "debut": "?NLBPVJBJPS?GGBJLVDLC?DRQVDK?JPRMPYCXDEJMHJFY?DTTYQQVV?ARQFW"
+   }
+  ]
+ },
+ "p3-7|chain|R": {
+  "n": 1145,
+  "z_max": 3.47,
+  "z_null_max": 5.11,
+  "p": 0.9455583736254272,
+  "quad_max": -1.516,
+  "candidats": [
+   {
+    "var": 66,
+    "d": 39,
+    "z": 3.47,
+    "quad": -1.535,
+    "debut": "RWUEOXYLJIOERHELETPSRDWJAXAIOENGBAERIOWDFUWMRJMTHOEAEAENHOEARJASTFAWPGW"
+   },
+   {
+    "var": 4,
+    "d": 45,
+    "z": 3.26,
+    "quad": -1.519,
+    "debut": "YTHINGMUEAEEIOWWCYJDWGCOEDHOEAEOAMTHXXAEHLWLEAGUHWRXJEMMWUWSTHFNGFDTWLAED"
+   },
+   {
+    "var": 32,
+    "d": 44,
+    "z": 3.23,
+    "quad": -1.516,
+    "debut": "WBWOEMTHOEDLEIOLNGCGWULOWWYEOWNGEOROEOAEMTJXGWOERCDRAEOEOEXGTCMHAEDOBNGSWTHUP"
+   },
+   {
+    "var": 49,
+    "d": 52,
+    "z": 3.15,
+    "quad": -1.52,
+    "debut": "OEEOETEOAEOEEOAEHNOEEAUEOHCPDOOEAMNGYOEAEEONGGDUCTOEJHWTIOTHTIONEISAGOEDCTDIOOENCFU"
+   }
+  ]
+ },
+ "p3-7|chain|L": {
+  "n": 1145,
+  "z_max": 3.27,
+  "z_null_max": 4.73,
+  "p": 0.9735918775291157,
+  "quad_max": -1.503,
+  "candidats": [
+   {
+    "var": 89,
+    "d": 15,
+    "z": 3.27,
+    "quad": -1.537,
+    "debut": "OEJWGATDCEOPBOEYROEMUFHHYIOXJSHDNHXOAEDYJJENGOSIOUAYHNDDOEOSJAEAELWXHHS"
+   },
+   {
+    "var": 98,
+    "d": 15,
+    "z": 3.12,
+    "quad": -1.545,
+    "debut": "NGLTIOAEAAOEAIJSPTIOUUFABDWAERIODJOCETHGRMJDMMMEONGOEJIPMDDMNGEOMHNROETHTHCM"
+   },
+   {
+    "var": 63,
+    "d": 39,
+    "z": 3.0,
+    "quad": -1.503,
+    "debut": "SRLAEYICHSAETHOEREEARNXEAOEXJGAENUDEOLPUWBTHRPIOMPERGGMTHWIOSTHAEAYIORNGSOEAE"
+   },
+   {
+    "var": 107,
+    "d": 36,
+    "z": 2.98,
+    "quad": -1.522,
+    "debut": "AEAETHIOYPAEOEIUWAEHTHNGXMEIOPPHJWEAMDEBPXEATEABEOIFTHNGIOUYTHTHUOJJJDCBAEYJLXPG"
+   }
+  ]
+ },
+ "p3-7|chain|T": {
+  "n": 1145,
+  "z_max": 3.77,
+  "z_null_max": 4.43,
+  "p": 0.514132159586852,
+  "quad_max": -1.506,
+  "candidats": [
+   {
+    "var": 84,
+    "d": 30,
+    "z": 3.77,
+    "quad": -1.521,
+    "debut": "ANGBEOBXPDUIOYHJJIMEOUAEBXWAEEGCYLAEMNGFUBAEEIOWHYRJBEWTOEOIOUWBTEAAAEOWRIO"
+   },
+   {
+    "var": 110,
+    "d": 26,
+    "z": 3.49,
+    "quad": -1.535,
+    "debut": "IUAEWINGIOFHYNGNSIOEANUCAERJLEORNGEAFIOHOECYBIORRBMLAFHAEOEEUTHMIEOYOEJLLCOIOIB"
+   },
+   {
+    "var": 92,
+    "d": 56,
+    "z": 3.42,
+    "quad": -1.506,
+    "debut": "PPTHJPBTHLOETAECEPILOESEOJTNGAEEIAEEIIBSMYDEAOEOTHEXJOIOWJGCLMENGDWUFJCOEWS"
+   },
+   {
+    "var": 35,
+    "d": 61,
+    "z": 3.42,
+    "quad": -1.511,
+    "debut": "CCNGMDCEORAEIOCYJLIIONNGOEXWOIEMNHFIEAMJOEITHCEABPSUTEANEAELTYYNEOCLGDSXEOEO"
+   }
+  ]
+ },
+ "p3-7|chain|A": {
+  "n": 1145,
+  "z_max": 3.98,
+  "z_null_max": 4.59,
+  "p": 0.24707331366279686,
+  "quad_max": -1.518,
+  "candidats": [
+   {
+    "var": 66,
+    "d": 41,
+    "z": 3.98,
+    "quad": -1.518,
+    "debut": "PPD?LRTDT?WOE?UQLBZP?EJ?KBFZVOU?UQ?P?UOZRQZOZAOOJTBAJJKDIUMZ"
+   },
+   {
+    "var": 89,
+    "d": 15,
+    "z": 3.48,
+    "quad": -1.56,
+    "debut": "P?VEP?NQ?DKKNUO?OOKROJDXZPHWUWYMJYCXIETFURLOAQIJFVDVO?CO?VUX"
+   },
+   {
+    "var": 64,
+    "d": 42,
+    "z": 3.21,
+    "quad": -1.525,
+    "debut": "JC?KKWIVCRMENTELYEVCDNJKYG?HSQQQDNLZYLBYTKRLXZFPMTDVFQXAWSFC"
+   },
+   {
+    "var": 63,
+    "d": 32,
+    "z": 3.19,
+    "quad": -1.532,
+    "debut": "UXLHD?KBXBXYDMWQBTMQMEJJNO?WGG?FRDESWI?FE?CE??QIEQMTECSRCUIT"
+   }
+  ]
+ },
+ "p8-14|z29|R": {
+  "n": 1729,
+  "z_max": 3.98,
+  "z_null_max": 5.13,
+  "p": 0.5297489743126463,
+  "quad_max": -1.532,
+  "candidats": [
+   {
+    "var": 98,
+    "d": 60,
+    "z": 3.98,
+    "quad": -1.532,
+    "debut": "DTOEAJPWITHNDAEDXTHHIFPGRCAEJSBJPJFIOCYRAEADEAEOXTHLGWTHNGNIOAUFNAHAEOCNGBP"
+   },
+   {
+    "var": 46,
+    "d": 10,
+    "z": 3.71,
+    "quad": -1.578,
+    "debut": "AEAEOENGSAENOEFEOJAEOPXWGETNGYPXSEAEONGFAEMEOFNUFUANGTHCXABBGLDSTXEAOEAEYWELLT"
+   },
+   {
+    "var": 61,
+    "d": 39,
+    "z": 3.63,
+    "quad": -1.543,
+    "debut": "LXTPCMTHIOMAEEORWIOTTAEHJAEOTHLWTHXTHRMRSPTCCSAEPFXFREOEJDGBPIHSDOEIAEFCIO"
+   },
+   {
+    "var": 11,
+    "d": 24,
+    "z": 3.61,
+    "quad": -1.559,
+    "debut": "LCLJDGNREASIOEIODUSREJOEMRGGMMEOIOAERMUOEXHBGSYYBMMNGOHMEAIUOOEHIAEGJEOE"
+   }
+  ]
+ },
+ "p8-14|z29|L": {
+  "n": 1729,
+  "z_max": 3.81,
+  "z_null_max": 5.42,
+  "p": 0.6976554017360255,
+  "quad_max": -1.488,
+  "candidats": [
+   {
+    "var": 8,
+    "d": 55,
+    "z": 3.81,
+    "quad": -1.508,
+    "debut": "OYTHDCNGINPAOLFLFYGFEOJAEEAEONWOEEOFGJHTHTHOELAEYPMAEEFNTNGNIOEIYYDUJMWIRLR"
+   },
+   {
+    "var": 77,
+    "d": 96,
+    "z": 3.66,
+    "quad": -1.488,
+    "debut": "MGTHOEMTHUEAAEEHNEOGNGJTHEOTXOFEAIOSPJTENGRXFYWXNRLOEAENPNUIOXAETIOOEOEOAEJEASSAE"
+   },
+   {
+    "var": 10,
+    "d": 41,
+    "z": 3.57,
+    "quad": -1.517,
+    "debut": "IHHHDUIOGNNGEAEABIAMHOWEOXMTHNGCBCAETHEOMBTJMEAETEABMEADWSMAEHAEOAOEGIOGPSAENF"
+   },
+   {
+    "var": 110,
+    "d": 74,
+    "z": 3.5,
+    "quad": -1.496,
+    "debut": "IPMDEONGEEJGXAEITHWUSNGGIGPYJEAARIOWDAYSFONPICHJDLNYEAPIOYPJAENGTEAACXIL"
+   }
+  ]
+ },
+ "p8-14|z29|T": {
+  "n": 1729,
+  "z_max": 3.73,
+  "z_null_max": 6.47,
+  "p": 0.7353770898863994,
+  "quad_max": -1.509,
+  "candidats": [
+   {
+    "var": 106,
+    "d": 5,
+    "z": 3.73,
+    "quad": -1.581,
+    "debut": "OBMEATHEOAEAJXMYJNGGSNRUIEAJAEYOGBOEUGYEASENGWFAWAOEWEAHUMAENNNGIOHXPNGYEOE"
+   },
+   {
+    "var": 72,
+    "d": 77,
+    "z": 3.73,
+    "quad": -1.509,
+    "debut": "THPEOEINGAYNTTDLEATHREAHEOEEAOBXNUIOCOEEODNMOEHHEOMGHINTYSJCOEIHBBPGAERCIBX"
+   },
+   {
+    "var": 20,
+    "d": 48,
+    "z": 3.69,
+    "quad": -1.527,
+    "debut": "AEEAOHRGAENGYAEOWORLSJNOEDUUDUWIOSWEOUEAOIOCUCUAXLWWMRTIOLAEOOOLEAIGIOIOEAM"
+   },
+   {
+    "var": 38,
+    "d": 22,
+    "z": 3.6,
+    "quad": -1.551,
+    "debut": "OEIOAECRLYOCMTUIOHHEOSOEDAEIOEEOHHTHNTHESGYIOELXDSWBGUCWOEGNJAGHEOPIOEOAAEIOTH"
+   }
+  ]
+ },
+ "p8-14|z29|A": {
+  "n": 1729,
+  "z_max": 4.2,
+  "z_null_max": 5.2,
+  "p": 0.3164738171465096,
+  "quad_max": -1.514,
+  "candidats": [
+   {
+    "var": 85,
+    "d": 29,
+    "z": 4.2,
+    "quad": -1.536,
+    "debut": "RJ?AQ?SI?QXGBWNNRMP?CBNSHBPQWX?IYDYYUGF?BJIPHVD?N?CJBJCY?G?H"
+   },
+   {
+    "var": 113,
+    "d": 10,
+    "z": 3.93,
+    "quad": -1.574,
+    "debut": "JM??IWMJILO?CUCFAEOSJYZQDPMCLQHP??XT?EGQQVQC?NUGJINDY?BYUGYB"
+   },
+   {
+    "var": 33,
+    "d": 67,
+    "z": 3.87,
+    "quad": -1.514,
+    "debut": "ZTQKNHHJBZ?HKW?HCXKOUTRYHERADUEH?DZGKDFC?JCZX?GSVXX?UKXFV?BK"
+   },
+   {
+    "var": 6,
+    "d": 6,
+    "z": 3.79,
+    "quad": -1.572,
+    "debut": "?ZJWMGQDQOOFFAXIXCWUDU?LWJFXZELBVL?L?NLG?CIGQLCI?TEOHLXWFXJA"
+   }
+  ]
+ },
+ "p8-14|chain|R": {
+  "n": 1729,
+  "z_max": 3.59,
+  "z_null_max": 4.49,
+  "p": 0.9641536793517593,
+  "quad_max": -1.514,
+  "candidats": [
+   {
+    "var": 38,
+    "d": 55,
+    "z": 3.59,
+    "quad": -1.526,
+    "debut": "AEAPNGTHSWPEOHOTHBEPWOETHLGDIOTHYAENOEAJDDIOMIBGSEAIOYEAEOFIOEOGXCNYINELDGSTHES"
+   },
+   {
+    "var": 38,
+    "d": 92,
+    "z": 3.28,
+    "quad": -1.514,
+    "debut": "TFGPLWFHNGSBNGNUBEMDJATHDJTHMUHLNGBACCFIOIMMOEDRTHJYTHCBREEEWNGLTJEATHEO"
+   },
+   {
+    "var": 50,
+    "d": 84,
+    "z": 3.25,
+    "quad": -1.516,
+    "debut": "OIXRUSSOPERAEOENGOEENGLPYXOEDFEMWWRYAESYUTHONEOYIONGUDERFOREDCWEMOUEU"
+   },
+   {
+    "var": 57,
+    "d": 66,
+    "z": 3.04,
+    "quad": -1.531,
+    "debut": "YITEOGOELYXMCADAREAPHBGSFNGDDUIOIOAXRCXXXUOEYYETEETHNGAEEOWUUOAEMEAIODGYEAE"
+   }
+  ]
+ },
+ "p8-14|chain|L": {
+  "n": 1729,
+  "z_max": 3.67,
+  "z_null_max": 4.55,
+  "p": 0.502833095036452,
+  "quad_max": -1.512,
+  "candidats": [
+   {
+    "var": 22,
+    "d": 6,
+    "z": 3.67,
+    "quad": -1.554,
+    "debut": "JSUGMAEIOCTHICOETJIWSJNTUFPXYOEOJTHJAEHNTHNGSOTHXBNGGATIOWAEHCNTHONGWUBUTHLOE"
+   },
+   {
+    "var": 48,
+    "d": 21,
+    "z": 3.67,
+    "quad": -1.535,
+    "debut": "PIINGJEOHRULEIIOHGRJEASIAOEEONTHRIONGNGFBOCXCGGDAEHYMDRAFASALOUDOEOECJPIF"
+   },
+   {
+    "var": 89,
+    "d": 71,
+    "z": 3.61,
+    "quad": -1.512,
+    "debut": "GTHYAEEOPUAEDHIOEOTTLTJPAOTOERWANGEORFEOIOPSCENELWHYYOEAEPXIOYUBOHRRIONGNGHAEA"
+   },
+   {
+    "var": 69,
+    "d": 27,
+    "z": 3.31,
+    "quad": -1.53,
+    "debut": "ROAEBMGTHNEATYIOGTHOENGHHMEOJIOUWPNGEOWMPIORHCNGWWDGWLPNXXPTBDAEOEIIAEFWIOCOE"
+   }
+  ]
+ },
+ "p8-14|chain|T": {
+  "n": 1729,
+  "z_max": 3.49,
+  "z_null_max": 4.91,
+  "p": 0.9778544733519293,
+  "quad_max": -1.498,
+  "candidats": [
+   {
+    "var": 32,
+    "d": 33,
+    "z": 3.49,
+    "quad": -1.528,
+    "debut": "BGNGCTHIORSEODOSONWWYTMDWOLRYOURTEOHFJLMNDTHEOPMDEOJEBBJYPWMOEOIOHAENGGL"
+   },
+   {
+    "var": 61,
+    "d": 55,
+    "z": 3.41,
+    "quad": -1.527,
+    "debut": "JYTHTHXTHDIONGNHJGJOEUIOMWEOYNGGJYUYATCOAENWDIPULPTHPOHDCOERRJNRESTAGHFA"
+   },
+   {
+    "var": 76,
+    "d": 12,
+    "z": 3.36,
+    "quad": -1.55,
+    "debut": "CJXGTOEYHNGHIODTNGFSOESIOWHIOAEAWFPTHCTTHOEPEOFACTTNBNGUTHYXHHTHBPAEAERNGTHNGWNGC"
+   },
+   {
+    "var": 66,
+    "d": 93,
+    "z": 3.36,
+    "quad": -1.498,
+    "debut": "SHUNOEAITHTDRFTHCENGXXIEATHAEWOEHUXYIIOULOETCPNBCSEAOEIOPSTHBYREAEBOMJDNONE"
+   }
+  ]
+ },
+ "p8-14|chain|A": {
+  "n": 1729,
+  "z_max": 3.39,
+  "z_null_max": 4.83,
+  "p": 0.9070542408047891,
+  "quad_max": -1.521,
+  "candidats": [
+   {
+    "var": 2,
+    "d": 48,
+    "z": 3.39,
+    "quad": -1.534,
+    "debut": "VCPWKYZE?XZB?KU??B?KBVMCLEELDHTQITEBCXJQKJWDFSRBAPGIALBOZCIU"
+   },
+   {
+    "var": 79,
+    "d": 47,
+    "z": 3.21,
+    "quad": -1.539,
+    "debut": "RRJZS?ECVXZSYZRJXOCNC?WHZPXMGIOC?HHBCJZJTJJWKOVERNZJKSZYVVGY"
+   },
+   {
+    "var": 33,
+    "d": 36,
+    "z": 3.21,
+    "quad": -1.549,
+    "debut": "BKNPRQCQHSN?DKQLEKN??GZOJX?I?ZJF?UQBSJZXU?SXJDUBVYGKLOINUA?E"
+   },
+   {
+    "var": 100,
+    "d": 42,
+    "z": 3.09,
+    "quad": -1.521,
+    "debut": "?RV?KB?KLJWIQPHWBQZ?CTZFRWUUONCATKNDTZ?MZLZPQ?WHVPKDK?AJMXIF"
+   }
+  ]
+ },
+ "p15-22|z29|R": {
+  "n": 1903,
+  "z_max": 4.15,
+  "z_null_max": 5.42,
+  "p": 0.37588477501450657,
+  "quad_max": -1.512,
+  "candidats": [
+   {
+    "var": 71,
+    "d": 79,
+    "z": 4.15,
+    "quad": -1.512,
+    "debut": "EAAEYPDNOEDIOLAIOXMENTOJAEMOETIYPCGPJWIOWOEEOIOCIOSPNHFWFIOMDCTHAIUOECTJXN"
+   },
+   {
+    "var": 98,
+    "d": 80,
+    "z": 3.83,
+    "quad": -1.532,
+    "debut": "EOYHNWIEAENGYIEAEOROETHFBWJNGARNGENYELOEEOFIOGIOYAEXEOHJAEAECFEOSTSMTHTHTDIOOIX"
+   },
+   {
+    "var": 29,
+    "d": 97,
+    "z": 3.54,
+    "quad": -1.513,
+    "debut": "LEONGMEOPCELLSWYWJTLGXXCJOEIOHRNEOOEATHNOERBIOGEOIOEOJBPFPCOAEJOEAEIMMAWUHION"
+   },
+   {
+    "var": 90,
+    "d": 23,
+    "z": 3.43,
+    "quad": -1.553,
+    "debut": "SOEXAXJGEOCPMIOMBEOHAEODOENGCATBOEYEAEAEXPWFLTTFFOEWAEONMNWLCCHIODFIDFJGE"
+   }
+  ]
+ },
+ "p15-22|z29|L": {
+  "n": 1903,
+  "z_max": 4.71,
+  "z_null_max": 4.91,
+  "p": 0.060556010654764014,
+  "quad_max": -1.493,
+  "candidats": [
+   {
+    "var": 7,
+    "d": 1,
+    "z": 4.71,
+    "quad": -1.578,
+    "debut": "HSIOXOEUXOIPUUYYPELTHEOLOFDNGYWSOLHEAGFWEONRPDNGSCMJINGAETHNGWAJFTHOEOLEOH"
+   },
+   {
+    "var": 43,
+    "d": 16,
+    "z": 3.99,
+    "quad": -1.544,
+    "debut": "UIHXAEAAENNGFUIOXFXYAEEODNGNGJNGAEFJIOPAETGYDJDRGBTHAEHJJUMUUWXIOSEACNGYPYIOWX"
+   },
+   {
+    "var": 29,
+    "d": 97,
+    "z": 3.73,
+    "quad": -1.493,
+    "debut": "NGGDIAETHHEJUDHBWRREAEOEAOEDAIOTSBPFEAEAYIOTOITHDROEIOFYYBSYIOMNITEOFRLGBIOR"
+   },
+   {
+    "var": 25,
+    "d": 15,
+    "z": 3.58,
+    "quad": -1.553,
+    "debut": "FAUEONUROETHAECSYNNGEMNGTPUNGOTHJIEOAEEFYAETHBTHOAETSHPOTXPTHPOOEJXYYLEANGJS"
+   }
+  ]
+ },
+ "p15-22|z29|T": {
+  "n": 1903,
+  "z_max": 4.83,
+  "z_null_max": 4.53,
+  "p": 0.011876797187758048,
+  "quad_max": -1.511,
+  "candidats": [
+   {
+    "var": 43,
+    "d": 16,
+    "z": 4.83,
+    "quad": -1.558,
+    "debut": "TOIOMGIOLGOEEOPWOFYJCPYTHYEAWXRNEAEMNGYNRPNTONWOEROETEORTWFLCRSWRAJLEF"
+   },
+   {
+    "var": 69,
+    "d": 83,
+    "z": 3.76,
+    "quad": -1.511,
+    "debut": "XABNGCWIEANTHXIEJIUBXFAEHEIOYFPOEBIEOYJOBGNTNGHMEONGTHEOMREALTHXMDTHNFDOESTO"
+   },
+   {
+    "var": 44,
+    "d": 3,
+    "z": 3.73,
+    "quad": -1.576,
+    "debut": "TCWLXLTHNGFWWGUYNGOLOEBYBONGOITHEAAEOXSJJPIOEYSTHAEOEUHNDNGOOJEDCTYEAOXXIOY"
+   },
+   {
+    "var": 72,
+    "d": 16,
+    "z": 3.68,
+    "quad": -1.558,
+    "debut": "DAESMUAETPOESEOXEOIAEPEADFEOCNLYXRSEAUDRPUAFFLOIYGRTHJWNNOIHHCNGEASNBBGIO"
+   }
+  ]
+ },
+ "p15-22|z29|A": {
+  "n": 1903,
+  "z_max": 3.98,
+  "z_null_max": 5.02,
+  "p": 0.7101180926494585,
+  "quad_max": -1.512,
+  "candidats": [
+   {
+    "var": 62,
+    "d": 20,
+    "z": 3.98,
+    "quad": -1.55,
+    "debut": "OFSVKGAMETSQETHGSOEWIIMYVOWQMWQGZK?NX?NMT?S?RTRZLZOBQZVPYBHS"
+   },
+   {
+    "var": 75,
+    "d": 2,
+    "z": 3.9,
+    "quad": -1.584,
+    "debut": "JTGR?GTBM??XHGXGCHTD?TEG??FP?CIFNJQAF??AWDMSVHAAMQXY?XGJUZ?P"
+   },
+   {
+    "var": 61,
+    "d": 40,
+    "z": 3.77,
+    "quad": -1.538,
+    "debut": "?YUK?XKLJ?ZVOKEOZBX?MKUIBQ???TPJGVBJC?EYJNZLW?ETHAWPEY?PZDQD"
+   },
+   {
+    "var": 82,
+    "d": 91,
+    "z": 3.74,
+    "quad": -1.512,
+    "debut": "DXXZTU?ZFAIRAPLAR?U?XGTMESBUTHWPY?ZCS?BKTAHAJGP?XRJHDHYPR?AY"
+   }
+  ]
+ },
+ "p15-22|chain|R": {
+  "n": 1903,
+  "z_max": 3.63,
+  "z_null_max": 5.04,
+  "p": 0.6633047478753495,
+  "quad_max": -1.549,
+  "candidats": [
+   {
+    "var": 1,
+    "d": 21,
+    "z": 3.63,
+    "quad": -1.551,
+    "debut": "THOEOXANGSRGEOOEPAATOBBFWLTPSCCLUMAEMEOEOOOOEAETHPBIOIODBBPONGWRGIEMSBCFCTH"
+   },
+   {
+    "var": 89,
+    "d": 21,
+    "z": 3.45,
+    "quad": -1.549,
+    "debut": "CJTLDBEAXEOGEOEOOEHTTHHCMXNNXYNGHTHTDBDXDJAEGTHCAEAEOREOTTHNGTBHXEOHTGOSIOCLL"
+   },
+   {
+    "var": 8,
+    "d": 14,
+    "z": 3.45,
+    "quad": -1.555,
+    "debut": "HSAERIOHRNADOESLHLSOEOENUWMSBFMBHRNCAJMATHAEGIHDAMTGCDILOEAEBXOEAIOEOTH"
+   },
+   {
+    "var": 92,
+    "d": 20,
+    "z": 3.43,
+    "quad": -1.557,
+    "debut": "SWJPWGCSEANAEWOIMDAEHPRIBRNFBREODWOEWYBTHJYAECAEGWUOEBIESBAEEOYGFPAEEOOS"
+   }
+  ]
+ },
+ "p15-22|chain|L": {
+  "n": 1903,
+  "z_max": 4.49,
+  "z_null_max": 5.65,
+  "p": 0.16884436469434314,
+  "quad_max": -1.492,
+  "candidats": [
+   {
+    "var": 89,
+    "d": 21,
+    "z": 4.49,
+    "quad": -1.543,
+    "debut": "EOPRBBXMNGPBRIOEOREAIRBIOBGTHEOIAXCAETTEOOEHNGUOEOENPTNWMEEEIXIONGPMHNGNGJJPTR"
+   },
+   {
+    "var": 110,
+    "d": 50,
+    "z": 3.6,
+    "quad": -1.52,
+    "debut": "OTHUAETHRTHROEYXTJCBWSEAGNGLOEWBGIOMMWJPAEDYIONIWTETHWCYIOEEOEIIMOEOEAECUAAAEO"
+   },
+   {
+    "var": 20,
+    "d": 95,
+    "z": 3.52,
+    "quad": -1.492,
+    "debut": "OECMGTPAEUEOFNBGNGUAEHIOWIOMTHRNGTHAEOEBNGUIODCINTHAIOEYJROUATNGYIONGXROEHOETAXES"
+   },
+   {
+    "var": 13,
+    "d": 85,
+    "z": 3.44,
+    "quad": -1.505,
+    "debut": "EOIBHGUAEAOMAEDIOEOWOEWFJHWJIOFEEAAEHNGHTHXYCMAEAEXDEAIXCROWPEOWOBGDPUNBBHR"
+   }
+  ]
+ },
+ "p15-22|chain|T": {
+  "n": 1903,
+  "z_max": 4.12,
+  "z_null_max": 4.81,
+  "p": 0.24464791511682155,
+  "quad_max": -1.506,
+  "candidats": [
+   {
+    "var": 89,
+    "d": 21,
+    "z": 4.12,
+    "quad": -1.558,
+    "debut": "FLGFAEOEWSLIIUXUWGNGBTGXCHPWWYTHXNTAERMNGAEWNYIWWAELUBEOYWSOEXRINGEOIEH"
+   },
+   {
+    "var": 74,
+    "d": 25,
+    "z": 3.81,
+    "quad": -1.548,
+    "debut": "FYYXCOWEOHYIOFNOEEENTHNXNGRIEAEATTHIOHMBERYTGBWNEUWHAIOLPXNOETHEXOEEXHAHE"
+   },
+   {
+    "var": 35,
+    "d": 60,
+    "z": 3.73,
+    "quad": -1.523,
+    "debut": "WAAEXMTTHRMAELOEHMIOIOXFOEUIOLGIONGFTUBWSDOERHTAEPAOETXJTSOEBMNGGOENPNGEOOYRP"
+   },
+   {
+    "var": 30,
+    "d": 83,
+    "z": 3.33,
+    "quad": -1.506,
+    "debut": "MBHHAEOPTHIAOEJAECEEOSGTHOENFGNUTHNHBNGFSJCXGEOEOAEIOOXIAETHEIOCJONGTALWXITYE"
+   }
+  ]
+ },
+ "p15-22|chain|A": {
+  "n": 1903,
+  "z_max": 3.84,
+  "z_null_max": 4.69,
+  "p": 0.5408749248170883,
+  "quad_max": -1.523,
+  "candidats": [
+   {
+    "var": 10,
+    "d": 16,
+    "z": 3.84,
+    "quad": -1.563,
+    "debut": "KCUVJRH?QHLK??DXAWKR?UTKWNVZPYTCQYIMVSC?DZJYINICLSOIAEHNPTRK"
+   },
+   {
+    "var": 111,
+    "d": 63,
+    "z": 3.78,
+    "quad": -1.523,
+    "debut": "PZKHCZDBRHPOVCLW?DD??S?HXLBITKZSZIFQXJP?ECU?EHLDU?FL?M?APX?H"
+   },
+   {
+    "var": 75,
+    "d": 28,
+    "z": 3.62,
+    "quad": -1.547,
+    "debut": "YEBJWQKN?HBJROQVXWLRGCO?JBKWTTQVPHBVRGRKBNXJJWVWQZBQZQKUKM?Y"
+   },
+   {
+    "var": 10,
+    "d": 47,
+    "z": 3.51,
+    "quad": -1.529,
+    "debut": "AJYBICVZ?WMCSPPMTLUDICQKOWZMWS?DGMTF?HZC?TCKWFLESSVMTBMMYEYQ"
+   }
+  ]
+ },
+ "p23-26|z29|R": {
+  "n": 1021,
+  "z_max": 4.47,
+  "z_null_max": 5.22,
+  "p": 0.1339168690117384,
+  "quad_max": -1.506,
+  "candidats": [
+   {
+    "var": 11,
+    "d": 52,
+    "z": 4.47,
+    "quad": -1.507,
+    "debut": "XJPOIOHEOEOOEOEPIEAIOOEYAEJJIOEORAEYJLEOAGBPOESXEACGEOEOTNGNGAEIIOHYXUYPNGEABNXEJ"
+   },
+   {
+    "var": 115,
+    "d": 42,
+    "z": 3.8,
+    "quad": -1.53,
+    "debut": "OSGWEOYXWSEIONGTHOEPTPWEOMTHAEEAEEAEDEXTFAEYJWSAESHBIBOESOEDBHNGMDCNGOEORYHOT"
+   },
+   {
+    "var": 47,
+    "d": 54,
+    "z": 3.75,
+    "quad": -1.506,
+    "debut": "PSBPEAFJANJLJNGNGUOXXNGUEAEOEIAEPCOOEEEOHHWAEGJAEXEAGTHWONSEOFJNGTHTAEEEABEAOET"
+   },
+   {
+    "var": 51,
+    "d": 6,
+    "z": 3.67,
+    "quad": -1.561,
+    "debut": "DIOEOORPAJFIONGOEGBTHIOTJNHTAOEUIOIOUIIXROENXAEEOWBAEEEAHXOETHMEABJCEJFYWTHD"
+   }
+  ]
+ },
+ "p23-26|z29|L": {
+  "n": 1021,
+  "z_max": 3.97,
+  "z_null_max": 4.85,
+  "p": 0.4533821030717654,
+  "quad_max": -1.495,
+  "candidats": [
+   {
+    "var": 24,
+    "d": 52,
+    "z": 3.97,
+    "quad": -1.495,
+    "debut": "UAFGOENGCEATHFIOWIOXIEOJONXMJIUSYCMMJTOOAMDWTAEOEXDBJCICEAPTHAEGPAEAUUBEOJ"
+   },
+   {
+    "var": 11,
+    "d": 52,
+    "z": 3.52,
+    "quad": -1.503,
+    "debut": "HJWOEAEIIOBPIOPWNGTOUAGTHTBXMYNGYCPBJTHXSAEIEAWEOEMCJBAEYFORPBEYMNGCIOJEOOG"
+   },
+   {
+    "var": 80,
+    "d": 3,
+    "z": 3.48,
+    "quad": -1.573,
+    "debut": "PEAPXSNGPTHREXXAMYLPPIOIOEPPTDAYNNNAEOXBEAEAPFXCENGAPXMWPMIOTWJAGTHEAAEOT"
+   },
+   {
+    "var": 110,
+    "d": 38,
+    "z": 3.36,
+    "quad": -1.504,
+    "debut": "FJYUEOTHNMBGNGPPWEOEOEATHXEOCAEAXGWETHIONGWWXOEAMXTTJOEWHDXGWDNHLJTHYUMLWGD"
+   }
+  ]
+ },
+ "p23-26|z29|T": {
+  "n": 1021,
+  "z_max": 4.02,
+  "z_null_max": 5.45,
+  "p": 0.4372146221721555,
+  "quad_max": -1.491,
+  "candidats": [
+   {
+    "var": 19,
+    "d": 27,
+    "z": 4.02,
+    "quad": -1.538,
+    "debut": "GNGHTYGAEHBGOCHEAJXHIFOEHYDOELOEJJYEOFEONGSEAUUEAEOOSXEAFFHTAEGEWAYPOESTXID"
+   },
+   {
+    "var": 110,
+    "d": 20,
+    "z": 3.73,
+    "quad": -1.539,
+    "debut": "THXJHEDTEIOXHEOGHBSPIOPTHTHOETOEEAIOBEANEOFXNFPROGJGIONUWFTHPOEAGXALNGNGSHEO"
+   },
+   {
+    "var": 5,
+    "d": 57,
+    "z": 3.48,
+    "quad": -1.491,
+    "debut": "GMLRYTOOLHUBPAXITHEAOYETILBTHIOPMUUUJEALPMHEOOEDLEASCHADCAEJIOTCIOOEEAOEBN"
+   },
+   {
+    "var": 61,
+    "d": 57,
+    "z": 3.48,
+    "quad": -1.503,
+    "debut": "THEOTHAEFRGEOEGAEEOCLYPEAHRNGXACTEDSEAGTHTHEXXCYCWOEILSDAEECAEDEAXRAEHAEHOUOF"
+   }
+  ]
+ },
+ "p23-26|z29|A": {
+  "n": 1021,
+  "z_max": 3.69,
+  "z_null_max": 4.6,
+  "p": 0.8977180128793836,
+  "quad_max": -1.495,
+  "candidats": [
+   {
+    "var": 63,
+    "d": 6,
+    "z": 3.69,
+    "quad": -1.568,
+    "debut": "F?AFD?QZYW?VFNTBEUYWL?T?RQE?QVQWVBYSYGTFZI?NYMCTJQKM?KUT?NUK"
+   },
+   {
+    "var": 50,
+    "d": 54,
+    "z": 3.35,
+    "quad": -1.495,
+    "debut": "LHBFTJVFXBXEM?VW?LTKRRCJ?JYLOWEVMCBBPSNNNRKZSJZP?ZMMYDNR?RKW"
+   },
+   {
+    "var": 84,
+    "d": 16,
+    "z": 3.3,
+    "quad": -1.536,
+    "debut": "R?GWSZTBGWRJHTQOPSRXCP??UIC?ZGHMYORMCUQYNTZ?WFFP?JYETDTTVMKT"
+   },
+   {
+    "var": 38,
+    "d": 39,
+    "z": 3.29,
+    "quad": -1.51,
+    "debut": "AIQXCCZXEIVGLKJRWN??JBPTQI?JIGJDBQNFPPPVDWRUWONSVOQHKOCPWXCF"
+   }
+  ]
+ },
+ "p23-26|chain|R": {
+  "n": 1021,
+  "z_max": 3.68,
+  "z_null_max": 4.72,
+  "p": 0.7658861649348998,
+  "quad_max": -1.534,
+  "candidats": [
+   {
+    "var": 102,
+    "d": 20,
+    "z": 3.68,
+    "quad": -1.534,
+    "debut": "CIPOEBGMGGUEATWTHMTJPAAAEXOETBPIOBEOTOENOEROLEIHFMOEHWFWMGWOEHDNGIWMPOEOAE"
+   },
+   {
+    "var": 6,
+    "d": 8,
+    "z": 3.43,
+    "quad": -1.563,
+    "debut": "EAIOIPTHSUAAEUCIDWXPYIOAENGSNMBHOEAEAWXIOYOEONGHRONENGLBNMBPIOFINGIOGNBTHNYHT"
+   },
+   {
+    "var": 41,
+    "d": 9,
+    "z": 3.36,
+    "quad": -1.542,
+    "debut": "NWCROEEDEABTHSNGOENYAETIAEJAOWNGATHAEWYEOXSAEDPOEJHPDROEYDIADDNIOAEIOPUMBAEINGC"
+   },
+   {
+    "var": 80,
+    "d": 9,
+    "z": 3.35,
+    "quad": -1.557,
+    "debut": "SRYEAXCEOEOCWNGJLBXWTHNGOEUPCCYRYOEEAPHEOIREOUMGSTHYECWIOSWEOEGFYIOSRTOEWN"
+   }
+  ]
+ },
+ "p23-26|chain|L": {
+  "n": 1021,
+  "z_max": 4.27,
+  "z_null_max": 4.4,
+  "p": 0.06157754551510286,
+  "quad_max": -1.483,
+  "candidats": [
+   {
+    "var": 16,
+    "d": 21,
+    "z": 4.27,
+    "quad": -1.533,
+    "debut": "AAELEYAPAEHNGOETTJOEPYEAHWSIYFGPTOESCSJPHAEFTNYYWWENPRIOMBCDJROEOOEIOIIW"
+   },
+   {
+    "var": 92,
+    "d": 34,
+    "z": 3.76,
+    "quad": -1.511,
+    "debut": "OAEFDMJOEOFNAGOUJWUTHEAEOJLIOORYOFPIOHUENUMEOOEODLRJRCEOYNGMLCLBNOEMAEB"
+   },
+   {
+    "var": 110,
+    "d": 34,
+    "z": 3.7,
+    "quad": -1.512,
+    "debut": "THXRJGSEAYAEAENDAEAEBEOBTITHIOLOEIOLEAFXJEORYMFTHCLGBAEPGTCUWNUYDWEOTLMELP"
+   },
+   {
+    "var": 105,
+    "d": 51,
+    "z": 3.51,
+    "quad": -1.483,
+    "debut": "BBFDIOXTHUOEYEODWUHOEYOEEOPSEOUWGTNGOEEAGAEAEJUDBXWTHAEDCSEAJNGEOEAEAEUBESLCPG"
+   }
+  ]
+ },
+ "p23-26|chain|T": {
+  "n": 1021,
+  "z_max": 3.8,
+  "z_null_max": 4.39,
+  "p": 0.35959797921699654,
+  "quad_max": -1.487,
+  "candidats": [
+   {
+    "var": 95,
+    "d": 2,
+    "z": 3.8,
+    "quad": -1.545,
+    "debut": "NGYWFMREOAANOEUXIRXGMAEJYGTHAEAESXUAENENREJJJCXEODBFIOIXUTHJUEOAAJWNGBRSX"
+   },
+   {
+    "var": 56,
+    "d": 68,
+    "z": 3.61,
+    "quad": -1.487,
+    "debut": "THXWYEAEEOENGMNGOGFMFBGOPLTHAIOHTHEAIIOOETARTSWEALNGTHNWMGHEOEOFNOECAROENTHAEXEO"
+   },
+   {
+    "var": 73,
+    "d": 68,
+    "z": 3.61,
+    "quad": -1.494,
+    "debut": "WTHYCOEOEULAEGXNGAENGOSJNGSTHHEIOJNGIFIMTTFHIOUCTDFNJSYAEGCIOAEIOTIONATOWEOEHR"
+   },
+   {
+    "var": 7,
+    "d": 55,
+    "z": 3.54,
+    "quad": -1.499,
+    "debut": "OEDWROSTAONGYSNGOEJNPOSTBRDFRAGMJAEAEWEARBACHIYEAEOSPJWJEOIOCTHGTIOGPFAJ"
+   }
+  ]
+ },
+ "p23-26|chain|A": {
+  "n": 1021,
+  "z_max": 3.49,
+  "z_null_max": 4.24,
+  "p": 0.7840742737838571,
+  "quad_max": -1.485,
+  "candidats": [
+   {
+    "var": 56,
+    "d": 64,
+    "z": 3.49,
+    "quad": -1.505,
+    "debut": "A?MFL?WNQBBFQCQBQS?C?CFIASKQN?UAGH?R?J?WG?WTS?WUTEWJ??JQX?ZN"
+   },
+   {
+    "var": 96,
+    "d": 8,
+    "z": 3.26,
+    "quad": -1.553,
+    "debut": "CFUXB?TUHB?QINAFEFFPQFB?YIHCYGPU?UJA?LL?LKPRMDBTCWJJZFDOXEYK"
+   },
+   {
+    "var": 57,
+    "d": 57,
+    "z": 3.16,
+    "quad": -1.509,
+    "debut": "K?BUFUQKE?BUVDPJWE?QJLDQ?RLL?FRX?N?IQDZSMBDJH?MNT?ZLFCBOIZVJ"
+   },
+   {
+    "var": 41,
+    "d": 68,
+    "z": 3.12,
+    "quad": -1.485,
+    "debut": "TYDKI?MVVHT?LONESY?K?UGMTQIKXXXIIXJNJCDZSHYNILGR?VGY?EYISAST"
+   }
+  ]
+ },
+ "p27-32|z29|R": {
+  "n": 1433,
+  "z_max": 4.42,
+  "z_null_max": 4.48,
+  "p": 0.09478136679962947,
+  "quad_max": -1.515,
+  "candidats": [
+   {
+    "var": 3,
+    "d": 16,
+    "z": 4.42,
+    "quad": -1.554,
+    "debut": "JWFOELUPIOAOEOWOEOEYAUAIPXTHXYICJMIOSUMXEOEOPAELAETHLJGEOTBOEYJTHIOEOAEUOECLHL"
+   },
+   {
+    "var": 48,
+    "d": 69,
+    "z": 4.28,
+    "quad": -1.515,
+    "debut": "DNNLXIOAEOOAEAGEAINGJOXNGBYEOWFMYAFDHYLPEANEDLYAGATAEOPAIOPAEOEPOEPOEIOXYYJ"
+   },
+   {
+    "var": 21,
+    "d": 26,
+    "z": 4.17,
+    "quad": -1.548,
+    "debut": "HXPUDHGJBWAAYWRCOEBEAGIOPOEOLSBDEESBLWTUYNAOHOEGAEYHWXRPPTHOERMBNGAECW"
+   },
+   {
+    "var": 65,
+    "d": 35,
+    "z": 3.98,
+    "quad": -1.534,
+    "debut": "XEWIOHBTHEOFEMCHNGNSITHIBEAENAEYDLLIOHAEPNGXNGEOENGPLMEATHHLSAEFEAYHWIOAHYJSIO"
+   }
+  ]
+ },
+ "p27-32|z29|L": {
+  "n": 1433,
+  "z_max": 3.86,
+  "z_null_max": 4.49,
+  "p": 0.7780120779791955,
+  "quad_max": -1.492,
+  "candidats": [
+   {
+    "var": 105,
+    "d": 18,
+    "z": 3.86,
+    "quad": -1.536,
+    "debut": "AEOEPYBOEEOAEYOAULREOETHOENTYSFIOIONGRSFGYYJSLAEAEGHUXUFNGYYNGOEOERJDAEOOEXJEOTJ"
+   },
+   {
+    "var": 48,
+    "d": 41,
+    "z": 3.65,
+    "quad": -1.517,
+    "debut": "MXEANGEOIORTHTHAEDEAAEOEAPUAXEOTHEOULEOAEXNAEIEORATHNMHUHBXMSXMEACRJFTHPJAEPWOETOEU"
+   },
+   {
+    "var": 78,
+    "d": 83,
+    "z": 3.41,
+    "quad": -1.492,
+    "debut": "WIYJTIONNXAEGEOTEAEHTAEPOELWPEOXMJPCPEASMBHNGCTTHJLROEEOTTTHNGCOENEAAEAGOLDU"
+   },
+   {
+    "var": 4,
+    "d": 47,
+    "z": 3.4,
+    "quad": -1.505,
+    "debut": "MIOAEEOBDXJRHWYJCOIOAEWEAJBNGXOEAEEHHWEOTOEOSTHNGBNGDJPPTOEEYNAEYBNBRUXMTDTL"
+   }
+  ]
+ },
+ "p27-32|z29|T": {
+  "n": 1433,
+  "z_max": 3.56,
+  "z_null_max": 6.19,
+  "p": 0.8170971485221262,
+  "quad_max": -1.497,
+  "candidats": [
+   {
+    "var": 71,
+    "d": 57,
+    "z": 3.56,
+    "quad": -1.512,
+    "debut": "REAEXSOEXDSAEHTNOWPYBOETJMPTIRTYPOOAECEOIEOIOYNGROEXXRMTHOEBTDEOPJSYIEOAAE"
+   },
+   {
+    "var": 69,
+    "d": 93,
+    "z": 3.54,
+    "quad": -1.497,
+    "debut": "EOIOEOBTEOFIEOLXOFUARTHEOTAEEORYETDOMYXXTHFLGAXXUHGAEILSOSRBTHMBAEFSGTEOD"
+   },
+   {
+    "var": 105,
+    "d": 9,
+    "z": 3.51,
+    "quad": -1.562,
+    "debut": "ITHIODPRMTHCBIOHXSDHUHBJTHIOTHYTHTOEUPCMEAOGGAERNFYSAENGWCHEOEAOESYBNDIHLLSS"
+   },
+   {
+    "var": 25,
+    "d": 18,
+    "z": 3.45,
+    "quad": -1.558,
+    "debut": "CYLMHTHNWLCEAETHXFMPEOEOTNGLYFOIOUEAEAYOWOEATNGCPAESJDNGJLJTHYFXWEMTHEAEWDIT"
+   }
+  ]
+ },
+ "p27-32|z29|A": {
+  "n": 1433,
+  "z_max": 4.17,
+  "z_null_max": 5.13,
+  "p": 0.33583979206571063,
+  "quad_max": -1.518,
+  "candidats": [
+   {
+    "var": 107,
+    "d": 39,
+    "z": 4.17,
+    "quad": -1.523,
+    "debut": "??GUBBNNUHXOQIYHXZDUZAPBPOCKESG?TRBOOGXURYJOCBKKOJKYKGN?ZMMS"
+   },
+   {
+    "var": 78,
+    "d": 2,
+    "z": 4.11,
+    "quad": -1.577,
+    "debut": "RJLJQ?MVYV?AHBHBMQT?CMVFEYHPEYX?ZIU??XFMVNV?YNSOKRF?XAOWGIJW"
+   },
+   {
+    "var": 64,
+    "d": 39,
+    "z": 3.98,
+    "quad": -1.518,
+    "debut": "?JWXZPZWUJKTYMUCGCDXCYBG?MBSPPNJVJHGYETBLJJ?EZCHQ?AVQHIOJEMC"
+   },
+   {
+    "var": 97,
+    "d": 21,
+    "z": 3.93,
+    "quad": -1.537,
+    "debut": "?BRZPCWIVDVJJXJXDND?BFIYGXURIHGBMUUBDLNFJTO???TAXOHYHITVKCLU"
+   }
+  ]
+ },
+ "p27-32|chain|R": {
+  "n": 1433,
+  "z_max": 3.55,
+  "z_null_max": 4.49,
+  "p": 0.8022450457795391,
+  "quad_max": -1.502,
+  "candidats": [
+   {
+    "var": 15,
+    "d": 95,
+    "z": 3.55,
+    "quad": -1.502,
+    "debut": "OEJFOEGAEOHACTEOLEONGIOFPTHXFOAMNOOBESEONLIONGAEPGREOBCJAJNOEOEYPNUOEOOJBNGC"
+   },
+   {
+    "var": 48,
+    "d": 71,
+    "z": 3.54,
+    "quad": -1.517,
+    "debut": "JCBEREADYFJHTUESJOSJEHFYTOWHUIMOIOMWBALCCEPOEIHOEXSWPNGGYEXTHCFFMU"
+   },
+   {
+    "var": 11,
+    "d": 15,
+    "z": 3.37,
+    "quad": -1.56,
+    "debut": "EREOJHWRRRREOTUDMNHDPCNJHIOEYTIOTXYAOEAYJELDEOLSEXXHEOTUHPJEIXDTHRXL"
+   },
+   {
+    "var": 93,
+    "d": 42,
+    "z": 3.1,
+    "quad": -1.521,
+    "debut": "EYNGEOCEOWTHDXOIBPOESYMJNPFTHEOYBMNWMNGONGYEOEAOCPAHMYCHPROEEWJPJJYSBFU"
+   }
+  ]
+ },
+ "p27-32|chain|L": {
+  "n": 1433,
+  "z_max": 3.59,
+  "z_null_max": 4.17,
+  "p": 0.8444875108399104,
+  "quad_max": -1.489,
+  "candidats": [
+   {
+    "var": 79,
+    "d": 18,
+    "z": 3.59,
+    "quad": -1.545,
+    "debut": "XYDAEPSOEMHEASRIOGMFEOXTHAEMOEPPHNGTEOTJRXXONGGPNYFWOEOOFELPMLTHXDPIOGNGEMF"
+   },
+   {
+    "var": 14,
+    "d": 14,
+    "z": 3.32,
+    "quad": -1.536,
+    "debut": "FEESEOGNGIAEWCXEOAXXMBNRLTHEORENGBUOETPEOCTHHSXNGEOIYIOLJEOMFCXTWCDLAEPOEHPEO"
+   },
+   {
+    "var": 79,
+    "d": 71,
+    "z": 3.05,
+    "quad": -1.489,
+    "debut": "ADEAYNEAFXCAEONPERFEREEMEIPTSEALOWOMTHAEAEIONDNGAEOEWXDFBCNGNGITHNGEGEAXNGGAEA"
+   },
+   {
+    "var": 98,
+    "d": 33,
+    "z": 3.04,
+    "quad": -1.518,
+    "debut": "TIIOJNIOSGOEIEOAAENGIPYNGFDPMNGWTHBUPNNRRIOGEEOMOEIOIWGRBWFTHJNGIOXTHYPXDWWXA"
+   }
+  ]
+ },
+ "p27-32|chain|T": {
+  "n": 1433,
+  "z_max": 3.33,
+  "z_null_max": 4.8,
+  "p": 0.9758101461125979,
+  "quad_max": -1.501,
+  "candidats": [
+   {
+    "var": 16,
+    "d": 36,
+    "z": 3.33,
+    "quad": -1.533,
+    "debut": "STHLEOXLBYTHIDERJOXDNGOYINGOEUJXSFDYOENAESPNNGHBIOGDIOWNGNGITHAEHNGMCFWXWTHW"
+   },
+   {
+    "var": 2,
+    "d": 36,
+    "z": 3.05,
+    "quad": -1.524,
+    "debut": "NIOOESIJEOSOENHEOMNGXEAASCARTGAEEOEABIBPGPOBCUIOJNGEOTHSIOOENGHJOEAEOAMELMTHIONGN"
+   },
+   {
+    "var": 98,
+    "d": 89,
+    "z": 3.03,
+    "quad": -1.501,
+    "debut": "LEIOAAETHMYNBALTPAOIOUAXOEEEJDDAIRWHAEAEAETXTWDJOEXLNYXGYOEPTHOEBMAESJRL"
+   },
+   {
+    "var": 62,
+    "d": 65,
+    "z": 2.92,
+    "quad": -1.516,
+    "debut": "THSDEONUWEOTOELWTHFNGOESUAEOEHLXIOETBPEOFWBEOMTDWWNGHEOJJSIOOEOETNGNGDAIIOETJEOE"
+   }
+  ]
+ },
+ "p27-32|chain|A": {
+  "n": 1433,
+  "z_max": 3.26,
+  "z_null_max": 4.91,
+  "p": 0.9410351366612378,
+  "quad_max": -1.503,
+  "candidats": [
+   {
+    "var": 65,
+    "d": 59,
+    "z": 3.26,
+    "quad": -1.516,
+    "debut": "EZB?OAQ?XYHWCCVXR?XIX??YJEUU?JXENQIHGQAL?FPZUVGFQLUOKOFTYBMY"
+   },
+   {
+    "var": 75,
+    "d": 64,
+    "z": 3.12,
+    "quad": -1.503,
+    "debut": "OAZWXCSYLVRHF?UMLGPZEOZJDXEPTFJEQ?Y?SOKOFSOZTSXHRZWOGVEQZGYE"
+   },
+   {
+    "var": 106,
+    "d": 86,
+    "z": 2.98,
+    "quad": -1.508,
+    "debut": "MFVYE??RGGGF?VSNCJFHHSLIMOXZOQGWUELWJEKPQCZYBIJILGXJ?JIVPI??"
+   },
+   {
+    "var": 37,
+    "d": 71,
+    "z": 2.96,
+    "quad": -1.514,
+    "debut": "LTG?HO?OBOIVKEJSS?FEXFXWTLJ?CCDUBIXROIF?YYRQ???TNHQOEKFYDZOX"
+   }
+  ]
+ },
+ "p33-39|z29|R": {
+  "n": 1680,
+  "z_max": 4.72,
+  "z_null_max": 5.73,
+  "p": 0.13749889258429812,
+  "quad_max": -1.512,
+  "candidats": [
+   {
+    "var": 106,
+    "d": 61,
+    "z": 4.72,
+    "quad": -1.523,
+    "debut": "COEJIOIOLSOENNSPFPCOEXNJCDNHTMHOENGFDXBIDCTHXUBRMCJEANGLHTHUTUSGTHSEAGMPD"
+   },
+   {
+    "var": 55,
+    "d": 7,
+    "z": 4.39,
+    "quad": -1.576,
+    "debut": "OERLAEPGHOSFJNNIOAJTHNIIOWAPXXNCPAEGATHTHCITAETHGTTNEOYYTIOCEOPLTHGJSTHMAXT"
+   },
+   {
+    "var": 67,
+    "d": 76,
+    "z": 3.87,
+    "quad": -1.512,
+    "debut": "TDIOIJOEXIOLIIONGLTHTHWNYBAEOWJJLOEOEXBTTHWAETWXFPEBTTXNGTHTHUEAAETNMTJIDAEUO"
+   },
+   {
+    "var": 75,
+    "d": 26,
+    "z": 3.58,
+    "quad": -1.545,
+    "debut": "TDGFNGOEAEIOOEEALWJSBAWAEOTCETDNGFHAEIOTHAEDUYOEFRDBANMYNGPAEWGGLWUSGEATEOTHJ"
+   }
+  ]
+ },
+ "p33-39|z29|L": {
+  "n": 1680,
+  "z_max": 3.65,
+  "z_null_max": 4.76,
+  "p": 0.8804564960652245,
+  "quad_max": -1.498,
+  "candidats": [
+   {
+    "var": 44,
+    "d": 20,
+    "z": 3.65,
+    "quad": -1.545,
+    "debut": "MCJDWTDEAPHDOEUEAPDOTMSITABDYEOTAEEOSNGCINGAERCCJOYTHFFECTIALHGCPYNGLEAO"
+   },
+   {
+    "var": 37,
+    "d": 21,
+    "z": 3.53,
+    "quad": -1.536,
+    "debut": "FYSOEOJAMSFNGPHJEAWGAEBWEBTYFWMNYEASBTHDLWOEAEABAOWFAEFXJEANOEDMUTHSFRIO"
+   },
+   {
+    "var": 92,
+    "d": 83,
+    "z": 3.47,
+    "quad": -1.498,
+    "debut": "STIONGEREOFTIOUTHSBXWEOTIJNGHXJDJAERRWCCAETHFNGGFJAIOTHGEEXPEARCOFEALNPAEAEBO"
+   },
+   {
+    "var": 52,
+    "d": 70,
+    "z": 3.45,
+    "quad": -1.505,
+    "debut": "EOARAENGLGIOOEOENGCNGONGGLIOCAAEOOEEOIUXEAHEASEOMNGAIOXBMYGODIYHUEOOEYOETOELESACHS"
+   }
+  ]
+ },
+ "p33-39|z29|T": {
+  "n": 1680,
+  "z_max": 4.01,
+  "z_null_max": 4.83,
+  "p": 0.4448416292027103,
+  "quad_max": -1.508,
+  "candidats": [
+   {
+    "var": 55,
+    "d": 7,
+    "z": 4.01,
+    "quad": -1.582,
+    "debut": "ARXWMMECSDOESOEHYJAELTJBYPHAESEDIOGEPHELEAEAEBOEFMXYLIOREOESLAEBBEAEONGAHIO"
+   },
+   {
+    "var": 66,
+    "d": 94,
+    "z": 4.0,
+    "quad": -1.508,
+    "debut": "IHAETHCDSHOURPLJXHEAHMNGTNHTAEYTHOEJNGCBTHGBIMENTSRRLEADEOJAETHJEAJAEEOIONIO"
+   },
+   {
+    "var": 20,
+    "d": 68,
+    "z": 3.83,
+    "quad": -1.515,
+    "debut": "EAXSWIOEXJMRFYNGJGBUIWJDYTHEAYOEAXJWOEMBMOEEHFXBRFMFYEOIAGROEEOEAFOELDOIIO"
+   },
+   {
+    "var": 34,
+    "d": 82,
+    "z": 3.76,
+    "quad": -1.514,
+    "debut": "CBPOENJYULCOEIAECOESXALIESNGOEOFEOYOENGRDBOALTHOSETUOOEFLIOGTOODCTHNGNGXTHA"
+   }
+  ]
+ },
+ "p33-39|z29|A": {
+  "n": 1680,
+  "z_max": 4.06,
+  "z_null_max": 5.13,
+  "p": 0.4591779752555054,
+  "quad_max": -1.507,
+  "candidats": [
+   {
+    "var": 96,
+    "d": 34,
+    "z": 4.06,
+    "quad": -1.544,
+    "debut": "SGGDDGOI?BXAWL?AHFUXWTS?EO?KS?OMUN?PQCFVQFSKXCIMMLLCCFJDRKZR"
+   },
+   {
+    "var": 81,
+    "d": 86,
+    "z": 3.88,
+    "quad": -1.507,
+    "debut": "DE?IEZJGMZKVQI?UOTJOR?S?QGCTRNJYWXN?OMZZ?OHXI?OUSGVDRBGYAEFQ"
+   },
+   {
+    "var": 45,
+    "d": 34,
+    "z": 3.65,
+    "quad": -1.53,
+    "debut": "LKB?R?Z?UFCSOXAZ?IQIXFJJEPNYRLLVO?SLBQCXRG?QHJGWNHDXQCOFZX?G"
+   },
+   {
+    "var": 64,
+    "d": 7,
+    "z": 3.54,
+    "quad": -1.576,
+    "debut": "UBQSOM?T?QM?SRHMXXGJRQTU?QLUYGTTDUDNZVY?SN?EGXZJTFTKNVIJIYHM"
+   }
+  ]
+ },
+ "p33-39|chain|R": {
+  "n": 1680,
+  "z_max": 3.72,
+  "z_null_max": 4.92,
+  "p": 0.7403535341696172,
+  "quad_max": -1.522,
+  "candidats": [
+   {
+    "var": 0,
+    "d": 36,
+    "z": 3.72,
+    "quad": -1.548,
+    "debut": "ESREOPJXJJMDHNNINGAINGJCLSEOXNGOELBNGRPFGAETNUNGAEEOCJNGJDCYRBJBBEORAEIGLX"
+   },
+   {
+    "var": 65,
+    "d": 51,
+    "z": 3.5,
+    "quad": -1.531,
+    "debut": "JSDICIOUNGEOMOEBGFIOYRXOGFFOEAEDUYEOSFOEEOLAEEJPSNGSEEOCTHNGTMYIOBFIJIOEGNGEODD"
+   },
+   {
+    "var": 79,
+    "d": 57,
+    "z": 3.47,
+    "quad": -1.522,
+    "debut": "UOEFIOSEOEOEEOSIYASWEREOTNAERBNLOETAEJAEYPCIOIEFDNGLOESXBMAAEHEODSXEMNDAEYIAE"
+   },
+   {
+    "var": 65,
+    "d": 57,
+    "z": 3.45,
+    "quad": -1.528,
+    "debut": "OESBPXHEOTHHNGBJYMANPCANGEIEAGSEOBYEOSJOEPMOTHTHRXYTAYEUNGAEJDIPAHLRFXCBF"
+   }
+  ]
+ },
+ "p33-39|chain|L": {
+  "n": 1680,
+  "z_max": 3.52,
+  "z_null_max": 4.25,
+  "p": 0.9802938002453179,
+  "quad_max": -1.495,
+  "candidats": [
+   {
+    "var": 78,
+    "d": 75,
+    "z": 3.52,
+    "quad": -1.495,
+    "debut": "FTHFTHIOIOXWCEOYOOGSXIOABPLNEOAODXJTHSNGHFXEOMTHUYYUIOHMGBNAENGFBEOMUEOENGWEOX"
+   },
+   {
+    "var": 21,
+    "d": 67,
+    "z": 3.52,
+    "quad": -1.509,
+    "debut": "HJAOYLLENBOIEABEOTHHPJHNNGDRHDXJIODTHODEWILIOGRLDEOYJFJXFEAFNGSOENIOXTHHL"
+   },
+   {
+    "var": 105,
+    "d": 43,
+    "z": 3.47,
+    "quad": -1.524,
+    "debut": "NGTHXPYHECOGNNTXTEOIOTHEANGWAEEEOTGOEXFSPALTAWRAEJTIYAEAAENGHBFCDHTHESAELWTHA"
+   },
+   {
+    "var": 13,
+    "d": 40,
+    "z": 3.37,
+    "quad": -1.523,
+    "debut": "UUEOIOLWPOEYODNGRXRNGTHUNGUOEOETWIOBNGPJEOELXFPOEUMCAEJTHFLBOETHIOTHIPRADHTHFEOUEO"
+   }
+  ]
+ },
+ "p33-39|chain|T": {
+  "n": 1680,
+  "z_max": 3.4,
+  "z_null_max": 4.72,
+  "p": 0.9926982896714736,
+  "quad_max": -1.507,
+  "candidats": [
+   {
+    "var": 42,
+    "d": 17,
+    "z": 3.4,
+    "quad": -1.539,
+    "debut": "RFTUDFDUCBRIHGTBIXTEGFSEHPIBMXHHWTHAEAOHJIUIAFAEMFFWMNNGDJMCJPOH"
+   },
+   {
+    "var": 68,
+    "d": 33,
+    "z": 3.39,
+    "quad": -1.532,
+    "debut": "AJBHMRFEDAPABDLEOEORXJNGHCBJNGRJEEOAEOEIOTHYWNGSMOCMJNGXSWYJYDTIJDNXAEYE"
+   },
+   {
+    "var": 65,
+    "d": 51,
+    "z": 3.28,
+    "quad": -1.524,
+    "debut": "NGTHEOEOTLWHISOBGGIOYJFEAMTGBFHYMNYTHISAULEOOCTCRASEAMHYIORAELYIOABXEING"
+   },
+   {
+    "var": 91,
+    "d": 75,
+    "z": 3.15,
+    "quad": -1.507,
+    "debut": "CGTHHSAEBNGSDUOIDIOYLHMWIOREAPEAMJAUEAUDAESEOAETPOEHJIOOJIONAEHWWJHYTHUTHPYAEN"
+   }
+  ]
+ },
+ "p33-39|chain|A": {
+  "n": 1680,
+  "z_max": 3.45,
+  "z_null_max": 4.77,
+  "p": 0.977282039151301,
+  "quad_max": -1.512,
+  "candidats": [
+   {
+    "var": 96,
+    "d": 68,
+    "z": 3.45,
+    "quad": -1.517,
+    "debut": "KFVB?PGHBXXQQYU?QWBW?UQHKQVLBTQOZS?CNPFNIPGSO?YNVBYXLPOVZD?N"
+   },
+   {
+    "var": 108,
+    "d": 77,
+    "z": 3.42,
+    "quad": -1.512,
+    "debut": "SNBVXJL?QSH?O?UVXGMHJJRKYKPMBCKWTB?PHBHXI?MVHFC?RDGTOETPAUOT"
+   },
+   {
+    "var": 64,
+    "d": 39,
+    "z": 3.31,
+    "quad": -1.529,
+    "debut": "BQR?ZDRRLFREPDS?FBZ?XOCKHIUTKQDRBKDK?EOA?JKBRLZNA?TN?ELFWHAF"
+   },
+   {
+    "var": 87,
+    "d": 40,
+    "z": 3.17,
+    "quad": -1.53,
+    "debut": "?NLFPHPSUBYXUZYPHWELLFVQLSLJYBWDWQMGVHPYGCXWWKQH?EO??MKIJLUW"
+   }
+  ]
+ },
+ "p40-53|z29|R": {
+  "n": 3008,
+  "z_max": 4.08,
+  "z_null_max": 5.45,
+  "p": 0.6032158909137503,
+  "quad_max": -1.535,
+  "candidats": [
+   {
+    "var": 85,
+    "d": 16,
+    "z": 4.08,
+    "quad": -1.579,
+    "debut": "IOAENGYAETHIAEEWITHMXOEIOWWIOAEOMNGNGTSPAEAESNUEOMANGNGTHEAEAEILYDWNGGFRFCREONEOGJEA"
+   },
+   {
+    "var": 29,
+    "d": 59,
+    "z": 3.99,
+    "quad": -1.546,
+    "debut": "OERDTDEOTHWXFOTARDSAHPGRWPOIHEOETHOEIOXSGNGDWAEFAEFEATLEAWMTOEIEOEAXEANGODEAEO"
+   },
+   {
+    "var": 40,
+    "d": 35,
+    "z": 3.71,
+    "quad": -1.565,
+    "debut": "TIOLTRIORDSDSYAEUISTHXUIOENOEYIODLSSAEAAEHCNRAECOEDCIPGEOYNGFEONBPBCTENEAEOG"
+   },
+   {
+    "var": 58,
+    "d": 89,
+    "z": 3.64,
+    "quad": -1.535,
+    "debut": "OEOEIOGEAAEOWOHPEABCAGJNTEOMXAESDSFLUROEJNGTEOPRYOEGFTDMMBBTHEODHUSWEEANYML"
+   }
+  ]
+ },
+ "p40-53|z29|L": {
+  "n": 3008,
+  "z_max": 4.08,
+  "z_null_max": 5.11,
+  "p": 0.5917410422285206,
+  "quad_max": -1.51,
+  "candidats": [
+   {
+    "var": 51,
+    "d": 87,
+    "z": 4.08,
+    "quad": -1.51,
+    "debut": "SHAMBAIOEJEOJTJOWIOWPNAEULOENEAEOHEOLCUIEALNEAROEUTHIONWFWTTEASTHSNTHOEEEAEDIOEA"
+   },
+   {
+    "var": 89,
+    "d": 51,
+    "z": 3.73,
+    "quad": -1.527,
+    "debut": "DEOTHHUEALGAGFFEANGUGAEEOINGOOEOPNFXMEMBRLBYRIHIGEOSOAETHMOESNURSCXGDNGDEAB"
+   },
+   {
+    "var": 11,
+    "d": 77,
+    "z": 3.52,
+    "quad": -1.515,
+    "debut": "PXXEOCSSMNGTGMHWAELMBWOETHJSEOGBRBNGOEBJIOSCOETTTHEIXFCYLOEIXNGUIWPEOPYIONGB"
+   },
+   {
+    "var": 40,
+    "d": 35,
+    "z": 3.49,
+    "quad": -1.536,
+    "debut": "EOMCTHNGRIXYNYTHYMTHLPNGYLXCITHEAWYAJEAIJOEMCFBMHJJTRBIOHYUUUOEAAUYICTBW"
+   }
+  ]
+ },
+ "p40-53|z29|T": {
+  "n": 3008,
+  "z_max": 3.81,
+  "z_null_max": 4.87,
+  "p": 0.873929623147724,
+  "quad_max": -1.547,
+  "candidats": [
+   {
+    "var": 12,
+    "d": 4,
+    "z": 3.81,
+    "quad": -1.591,
+    "debut": "BOEPGHAEOGOEWTHMWNETYFIONGURNGAEGHUICXOJCNPSHAECLYOEXYPUEPXFNGEECOITNR"
+   },
+   {
+    "var": 69,
+    "d": 35,
+    "z": 3.65,
+    "quad": -1.547,
+    "debut": "WTHTTHYMIOMNGAEEAEEAUTHGLFMUGTTADEILOENGOERJDXMRTHAEWEONGFUWBDAMORNYSAITINS"
+   },
+   {
+    "var": 44,
+    "d": 23,
+    "z": 3.64,
+    "quad": -1.566,
+    "debut": "GJPIEADPNNGIOWIOAOTHEOEJIOHOENGUOEAEBMEYNGEAOETXEHYEOLHXFDNGHPAEAXTRLEAAHILMU"
+   },
+   {
+    "var": 35,
+    "d": 33,
+    "z": 3.58,
+    "quad": -1.549,
+    "debut": "IOIOXEOWSCAEMMEOEOJEOCYEOPIOUNGGHEOEOWEORAEONGUHXIOWSYYFHUXHGIOEOXPTLXNUBNBDIOAE"
+   }
+  ]
+ },
+ "p40-53|z29|A": {
+  "n": 3008,
+  "z_max": 3.98,
+  "z_null_max": 4.66,
+  "p": 0.38414322361217024,
+  "quad_max": -1.539,
+  "candidats": [
+   {
+    "var": 113,
+    "d": 35,
+    "z": 3.98,
+    "quad": -1.556,
+    "debut": "QTAHZJQSCSU?RGOFHUHFQSUTNE?ELFLGMVPL?BCA?WHWINWX?CI?VEED?SKX"
+   },
+   {
+    "var": 51,
+    "d": 68,
+    "z": 3.8,
+    "quad": -1.539,
+    "debut": "MQ?ZQNOQFJCIBIBL?BIFDVTWYYICB?YUJ?FBMPRRHXT?VVBC?NQ?XXKWP?Y?"
+   },
+   {
+    "var": 95,
+    "d": 9,
+    "z": 3.43,
+    "quad": -1.575,
+    "debut": "ZOCKEXG???JJTVP?UXRAIIAUJ?TPTGYVNGETNWOM?HBCSCJIDAROVESVSRLB"
+   },
+   {
+    "var": 76,
+    "d": 32,
+    "z": 3.4,
+    "quad": -1.553,
+    "debut": "FVSIXHQXXXKVJLVJKRSNIH?QTOHFPWDBTRB?DARLXY?I?HEMGZXJMK???P?E"
+   }
+  ]
+ },
+ "p40-53|chain|R": {
+  "n": 3008,
+  "z_max": 4.37,
+  "z_null_max": 4.43,
+  "p": 0.0866133576556893,
+  "quad_max": -1.528,
+  "candidats": [
+   {
+    "var": 54,
+    "d": 98,
+    "z": 4.37,
+    "quad": -1.528,
+    "debut": "GXSBPIOOAOERRWDCJUNGHTEAYNGYRWAECCGEAEGYOTHTWPLSRNGTAEEOBTHGGHMCTHCHABEP"
+   },
+   {
+    "var": 56,
+    "d": 18,
+    "z": 3.68,
+    "quad": -1.572,
+    "debut": "BTHCALLDWTHOEODSMTHEOBYPAPGSGAEBYPMMCNXDCCRNNGOEIOWPBFLWJIONGEOSPCOMEBMX"
+   },
+   {
+    "var": 44,
+    "d": 8,
+    "z": 3.58,
+    "quad": -1.57,
+    "debut": "IJIEAIONBMNEOOEDNGATGWOEIPAEYCRBAYGNGXIOYBAEOEJXPOOEBHEDAEIOXWHRSFTHEOTOEAEAL"
+   },
+   {
+    "var": 33,
+    "d": 74,
+    "z": 3.53,
+    "quad": -1.536,
+    "debut": "PDYIODCEONGIOEAJCUAEWDGJMHEOGXGIOJNGRBOECPMNPTMBDFBIOTHHLWAEJJWWOETHEOWOESUXI"
+   }
+  ]
+ },
+ "p40-53|chain|L": {
+  "n": 3008,
+  "z_max": 4.02,
+  "z_null_max": 4.7,
+  "p": 0.40455416544144285,
+  "quad_max": -1.516,
+  "candidats": [
+   {
+    "var": 101,
+    "d": 40,
+    "z": 4.02,
+    "quad": -1.53,
+    "debut": "AEAEPRPOETHWAEOOEEORHBUWJGAJCTNGITDTHIOTMIOAEWUOYNOETHRNGLPGTHOTHXYNGAENGNIOYWUOF"
+   },
+   {
+    "var": 87,
+    "d": 72,
+    "z": 3.6,
+    "quad": -1.516,
+    "debut": "IJGPAEEOUSTHAETNGIOLUPAEHNGAEIOGIOTHUOERROEDXSPDWTHBAERFOEIOAEAEEOAEGDYDCTHFSEOLBXROE"
+   },
+   {
+    "var": 78,
+    "d": 65,
+    "z": 3.56,
+    "quad": -1.52,
+    "debut": "BLWYCEEOHOEOIWNGGJPBAEIOTPITHAELCEOOETBBGGHDERJAERBYIOIAEFWTBDHNLPOETWRWA"
+   },
+   {
+    "var": 108,
+    "d": 44,
+    "z": 3.54,
+    "quad": -1.532,
+    "debut": "NAYAEGEONTRWRLPPAEGEAXGCYNUTYTHEAXEAPIOIOOEAWMSCBGLOENBWXMEOAPFFBMXHGMAE"
+   }
+  ]
+ },
+ "p40-53|chain|T": {
+  "n": 3008,
+  "z_max": 4.91,
+  "z_null_max": 4.94,
+  "p": 0.0181192710095401,
+  "quad_max": -1.523,
+  "candidats": [
+   {
+    "var": 91,
+    "d": 40,
+    "z": 4.91,
+    "quad": -1.549,
+    "debut": "OJREOGRTEAASTHEOMPBXSHEWGJWANGPPXSNGHIOASLIUAEIOTAEMDOIWIOCROSAOEBOBOENW"
+   },
+   {
+    "var": 65,
+    "d": 80,
+    "z": 3.76,
+    "quad": -1.523,
+    "debut": "AAEJXRLIOAEOIOHBCIOMNAOEEOOEHAEOCMJIEOMIXUNGNGCPBWHPMNGUGNEOBJLAEIIODOPLOEJOTH"
+   },
+   {
+    "var": 23,
+    "d": 9,
+    "z": 3.37,
+    "quad": -1.57,
+    "debut": "IWSTHLIOJTAEOYUPTNGAEOWAEPAIOEYGLTHBRPCNGDTAEAAETEOEOFNUHWUUUIONGYEOBYCOEWJLF"
+   },
+   {
+    "var": 70,
+    "d": 2,
+    "z": 3.34,
+    "quad": -1.556,
+    "debut": "XIOMWAECIHNCDHIOMYTHYEHYTHOEJOEIOENDJCSNPGSIOLYXFEOSXUTHOERFEOYAREEOXXDLT"
+   }
+  ]
+ },
+ "p40-53|chain|A": {
+  "n": 3008,
+  "z_max": 3.77,
+  "z_null_max": 4.89,
+  "p": 0.5142811712386997,
+  "quad_max": -1.541,
+  "candidats": [
+   {
+    "var": 78,
+    "d": 27,
+    "z": 3.77,
+    "quad": -1.556,
+    "debut": "VJJVRVBNBFTFARHGIUIJAWOLJHHGT?FB?GXCS?HKXCQCQJTOKUDXJB?XSWPA"
+   },
+   {
+    "var": 29,
+    "d": 63,
+    "z": 3.62,
+    "quad": -1.541,
+    "debut": "SMF?QPFOZVL?TRQTACBW?HYQZNC??HGYNXLQIJXRMMCIVK?MH?KZMSMZ?UTJ"
+   },
+   {
+    "var": 36,
+    "d": 52,
+    "z": 3.59,
+    "quad": -1.544,
+    "debut": "IGBBXCZK?BXHCYUFGZ?XQGYSVTKXQOCGY?PW?A?MP?SQ?GELUBWLU?WLS?ZX"
+   },
+   {
+    "var": 89,
+    "d": 3,
+    "z": 3.58,
+    "quad": -1.577,
+    "debut": "M?KP?HRXL?KLYUHG?AXANUAGPPXJGGORLCEBWOM?DWWCNSTMJ?TQPOQAQMZY"
+   }
+  ]
+ },
+ "p54-55|z29|R": {
+  "n": 308,
+  "z_max": 3.92,
+  "z_null_max": 4.71,
+  "p": 0.2615929103106046,
+  "quad_max": -1.552,
+  "candidats": [
+   {
+    "var": 85,
+    "d": 1,
+    "z": 3.92,
+    "quad": -1.584,
+    "debut": "EAWPBBPYXOEOEYJBXCHTIOUWPNNFEOTHMEOXEAUOEBAEPTAELTHOEBSTPAJWDOETHAPEOCRPWTHEAEO"
+   },
+   {
+    "var": 14,
+    "d": 2,
+    "z": 3.91,
+    "quad": -1.569,
+    "debut": "EOEOAYELJCDHSLNGAEUXRBGMUIOEOAEEAWNGRWWXJLXMMEAEODGNGGAAETHNGAOENIOSTCIOEANGMAI"
+   },
+   {
+    "var": 66,
+    "d": 1,
+    "z": 3.55,
+    "quad": -1.552,
+    "debut": "OEJIOEOOEEAOELNMREASOEDWAEBUBRILNGXXEOSIOOECWEOUEAEOTHWEAFCPATHDLYDOOEAEARWTGISOET"
+   },
+   {
+    "var": 19,
+    "d": 2,
+    "z": 3.23,
+    "quad": -1.575,
+    "debut": "DSHEFDAYCJEAEOOEAXGSLMJEOUAETFTHLPSILGOEDIOJUTHAESBAMTWCCTREOJWIOHJLOOEHTH"
+   }
+  ]
+ },
+ "p54-55|z29|L": {
+  "n": 308,
+  "z_max": 4.08,
+  "z_null_max": 4.9,
+  "p": 0.33110012165754427,
+  "quad_max": -1.516,
+  "candidats": [
+   {
+    "var": 97,
+    "d": 3,
+    "z": 4.08,
+    "quad": -1.516,
+    "debut": "ITDGAEXMRGOEEOLAEYEOMDJAEAWEOBAEEOXROEFOENGRXEAAEUOEJOEIAEBOPGAEAOESYEOSXOEAEWPJTHEO"
+   },
+   {
+    "var": 85,
+    "d": 1,
+    "z": 4.08,
+    "quad": -1.547,
+    "debut": "EAWPBBPYXOEOEYJBXCHTIOUWPNNFEOTHMEOXEAUOEBAEPTAELTHOEBSTPAJWDOETHAPEOCRPWTHEAEO"
+   },
+   {
+    "var": 21,
+    "d": 3,
+    "z": 4.02,
+    "quad": -1.516,
+    "debut": "IWLNGEAMUMHCEOPAYTHHUOEAEAWSWHHNICAJEAMFEAEAOIOEONGBEATBIHTHFJCYTHEOIJATUTOENG"
+   },
+   {
+    "var": 24,
+    "d": 3,
+    "z": 3.8,
+    "quad": -1.533,
+    "debut": "WLBNGEOMIOOCCAEPNGIEAHXOENGEORSLHCOEWCHJAEOYEAEOOAAEEBEOTXDCTHPJTHIEAEODJNGFIOTGNG"
+   }
+  ]
+ },
+ "p54-55|z29|T": {
+  "n": 308,
+  "z_max": 3.82,
+  "z_null_max": 4.79,
+  "p": 0.48530638352911126,
+  "quad_max": -1.523,
+  "candidats": [
+   {
+    "var": 21,
+    "d": 3,
+    "z": 3.82,
+    "quad": -1.534,
+    "debut": "IOGLRFMEEHBPPEOAETHLTHOEEOIOWIOHHAEHIBAEJTEFJFOSJNGFFTCNHXUJOEAETHAJJEOSUEADNG"
+   },
+   {
+    "var": 92,
+    "d": 8,
+    "z": 3.47,
+    "quad": -1.523,
+    "debut": "OEOECBTOEXNGOEXGRYJPEOERRNTNGDNYOELLOEFSMCOERMDTHOHYEORXANGFSNRAEJJHGUNGIOHN"
+   },
+   {
+    "var": 74,
+    "d": 7,
+    "z": 3.12,
+    "quad": -1.54,
+    "debut": "XHOENLUIOLCJTHDAEPFYHTHSLHXSBODYMCEHPWDAEYTNGPTWEOTTHNGEUEOFXPEAGEOFIOYYXH"
+   },
+   {
+    "var": 104,
+    "d": 3,
+    "z": 3.11,
+    "quad": -1.58,
+    "debut": "EAICANIHIOBJAETXLDHWWXEEUUNGUHSJPEIIOAEBNYJCREANPNGWBXHERLDRIOEXUAFSH"
+   }
+  ]
+ },
+ "p54-55|z29|A": {
+  "n": 308,
+  "z_max": 3.5,
+  "z_null_max": 4.56,
+  "p": 0.7090773330956246,
+  "quad_max": -1.504,
+  "candidats": [
+   {
+    "var": 24,
+    "d": 3,
+    "z": 3.5,
+    "quad": -1.556,
+    "debut": "LIARYHCURBIBZ?LE?KZAQLDZJKTBU?AUJYYU?NBNYESLR?Z?G?LIG?ZRKMSJ"
+   },
+   {
+    "var": 12,
+    "d": 1,
+    "z": 3.13,
+    "quad": -1.592,
+    "debut": "I?KBOF?BGJC?KIQZLWTTTAPJXCZ?QO?YZLQZKKXBT?QCC?WGKZ?AQGKZZYXI"
+   },
+   {
+    "var": 47,
+    "d": 19,
+    "z": 3.09,
+    "quad": -1.504,
+    "debut": "ZFI?HYCFEARQ?BOJQVT?IVGZVV?UHMXQPPBWVE??GREETTEAWXDGZRDVTLJC"
+   },
+   {
+    "var": 71,
+    "d": 1,
+    "z": 3.05,
+    "quad": -1.565,
+    "debut": "BYQGVDCF?OEEZIOD?XMEZHW??CFNBBSZGADVQ?XAKXKWTVDFTOW?LTE?ISBA"
+   }
+  ]
+ },
+ "p54-55|chain|R": {
+  "n": 308,
+  "z_max": 3.01,
+  "z_null_max": 4.16,
+  "p": 0.9895796351689595,
+  "quad_max": -1.503,
+  "candidats": [
+   {
+    "var": 37,
+    "d": 10,
+    "z": 3.01,
+    "quad": -1.508,
+    "debut": "UIPUEABHJRJTMJFAAOEIOTHIOAEMYIOOEHXPEOGIOMXCREOIOBSTXWTHIONYNTOEAELUJDOEWXGJF"
+   },
+   {
+    "var": 34,
+    "d": 17,
+    "z": 2.69,
+    "quad": -1.503,
+    "debut": "HJIEFSDIGCAENGMOEOECFIOEOUAOCAEJNGFXGUIOAEANEOMBONESTHEOAEOEDXUWHENOTMNGYHOEE"
+   },
+   {
+    "var": 55,
+    "d": 11,
+    "z": 2.35,
+    "quad": -1.54,
+    "debut": "XBDJNAAELYEGCAERBYLDFACTTHGEOJFTSBHSXEYYGXUWXGPECOEESOLDEAEMPANEXT"
+   },
+   {
+    "var": 63,
+    "d": 17,
+    "z": 2.17,
+    "quad": -1.514,
+    "debut": "MCJEEOFDBSPNIOSEAILUUCNGNGIJOEBUMNGSGAHTHNGBIOGSCIOCIOJDXIOOEDIOMPNGTHFOELPHG"
+   }
+  ]
+ },
+ "p54-55|chain|L": {
+  "n": 308,
+  "z_max": 2.41,
+  "z_null_max": 4.19,
+  "p": 0.9994119232056097,
+  "quad_max": -1.474,
+  "candidats": [
+   {
+    "var": 54,
+    "d": 19,
+    "z": 2.41,
+    "quad": -1.474,
+    "debut": "EOEOEEOEOFGAEJOEIOEATHOEHRPPTHJFCIOENUFHSBPPNGAEAEFNBAENGONNGXBAEUAEWCTHYBRAUCYNGB"
+   },
+   {
+    "var": 51,
+    "d": 3,
+    "z": 2.38,
+    "quad": -1.532,
+    "debut": "PALMRFWCPMGHOMEAMLHNGNOEOEOEGLFGTNGOETHDXYPPTTHNBRJAEDJNGHRTFEOJIJGUSNE"
+   },
+   {
+    "var": 19,
+    "d": 4,
+    "z": 2.28,
+    "quad": -1.559,
+    "debut": "THJWXIUPMWSLHNTHOEBDROEBCXJFJTIORBNNGXBSWHXWXLMIOLLRCHAENGOETSGLSEOBTLN"
+   },
+   {
+    "var": 32,
+    "d": 9,
+    "z": 2.25,
+    "quad": -1.517,
+    "debut": "TNJMTHLWYEOMUAEOEGNGMBCOEOEJIOYAEOEGTHPNDGOECNGJOEONGDJYLNGOECWCNOEAEGOEEOMBFOTH"
+   }
+  ]
+ },
+ "p54-55|chain|T": {
+  "n": 308,
+  "z_max": 2.64,
+  "z_null_max": 4.03,
+  "p": 0.9999999336926506,
+  "quad_max": -1.511,
+  "candidats": [
+   {
+    "var": 72,
+    "d": 19,
+    "z": 2.64,
+    "quad": -1.527,
+    "debut": "REOEXHERDOFLRRYTIODBGDJUGTIOIOIAAELNJBBAYJNIOHNGAEWEOUONGCLWEOTHSWLNJTYAE"
+   },
+   {
+    "var": 49,
+    "d": 1,
+    "z": 2.6,
+    "quad": -1.539,
+    "debut": "OEAREOOEROEAEEOYUYEOIOJGHEOYTHNGNEOIOPPNGDNGTGOEYLEIJOOELDIOOPGHGNGTPWBXYIOABDFM"
+   },
+   {
+    "var": 88,
+    "d": 6,
+    "z": 2.55,
+    "quad": -1.53,
+    "debut": "GOEOEIOWEOSXTHYUTHIIAEEHCSAEAECFMIXGRPAEJNUPFOEIOIMFHPHMIONCJHDELNTTHMFPAER"
+   },
+   {
+    "var": 103,
+    "d": 11,
+    "z": 2.24,
+    "quad": -1.511,
+    "debut": "DMRDXBPHNGEOGNGWMBWNRUWWBECWUBMIOWOSSIUECENASMUEXIONGYJDLXDAJMNGFN"
+   }
+  ]
+ },
+ "p54-55|chain|A": {
+  "n": 308,
+  "z_max": 2.51,
+  "z_null_max": 3.97,
+  "p": 0.9999304255187186,
+  "quad_max": -1.503,
+  "candidats": [
+   {
+    "var": 104,
+    "d": 11,
+    "z": 2.51,
+    "quad": -1.536,
+    "debut": "ZTCZQLCPWEGFWKSQOV?B?FTSDJDLIGINSOLEREZVSPK?UOZXAFM?PF?KUY?I"
+   },
+   {
+    "var": 53,
+    "d": 14,
+    "z": 2.45,
+    "quad": -1.503,
+    "debut": "KNPGQFEMCUJTENSENG?FSYBDTPILMX?S?XMM?TGJHLMBQQUGDFQZ?REEBDRD"
+   },
+   {
+    "var": 65,
+    "d": 16,
+    "z": 2.38,
+    "quad": -1.519,
+    "debut": "MG?GE?MLVCR?OHVV?SASLAZMXSZOEATVKMSO?YWCICJU?OJWDDMURAJVDMUR"
+   },
+   {
+    "var": 70,
+    "d": 19,
+    "z": 2.33,
+    "quad": -1.516,
+    "debut": "KEMDUQBKDQIGQLLX?VS?XRV?XWXWLGJVAKSANTBSHKPGWORREFULG?UJTQGJ"
+   }
+  ]
+ }
+}

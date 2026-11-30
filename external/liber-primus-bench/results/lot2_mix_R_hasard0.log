@@ -1,0 +1,16 @@
+2026-11-26 11:14:37 lot2_mix_R_hasard0 : 2363 mots, 9252 termes, 121 clés, 12288 chaînes par clé visées, 0 déjà faites
+2026-11-26 11:19:00     1024 / 12288 chaînes par clé | médiane des clés -87.8 | meilleures clés [637, 28, 322] : 21.1 -2.2 -5.9 | reste ~0.8 h
+2026-11-26 11:23:23     2048 / 12288 chaînes par clé | médiane des clés -85.6 | meilleures clés [637, 322, 28] : 21.1 8.8 1.0 | reste ~0.7 h
+2026-11-26 11:27:45     3072 / 12288 chaînes par clé | médiane des clés -82.9 | meilleures clés [637, 322, 28] : 21.1 8.8 1.0 | reste ~0.7 h
+2026-11-26 11:32:07     4096 / 12288 chaînes par clé | médiane des clés -82.9 | meilleures clés [637, 322, 28] : 21.1 8.8 1.0 | reste ~0.6 h
+2026-11-26 11:36:29     5120 / 12288 chaînes par clé | médiane des clés -81.6 | meilleures clés [637, 322, 28] : 21.1 8.8 1.0 | reste ~0.5 h
+2026-11-26 11:40:52     6144 / 12288 chaînes par clé | médiane des clés -80.6 | meilleures clés [637, 322, 28] : 21.1 8.8 2.1 | reste ~0.4 h
+2026-11-26 11:45:14     7168 / 12288 chaînes par clé | médiane des clés -80.6 | meilleures clés [637, 28, 322] : 21.1 13.4 8.8 | reste ~0.4 h
+2026-11-26 11:49:36     8192 / 12288 chaînes par clé | médiane des clés -79.9 | meilleures clés [637, 28, 322] : 21.1 13.4 8.8 | reste ~0.3 h
+2026-11-26 11:53:58     9216 / 12288 chaînes par clé | médiane des clés -79.8 | meilleures clés [637, 28, 322] : 22.1 13.4 8.8 | reste ~0.2 h
+2026-11-26 11:58:21    10240 / 12288 chaînes par clé | médiane des clés -79.8 | meilleures clés [637, 28, 322] : 22.9 13.4 8.8 | reste ~0.1 h
+2026-11-26 12:02:43    11264 / 12288 chaînes par clé | médiane des clés -79.8 | meilleures clés [637, 28, 322] : 22.9 13.4 8.8 | reste ~0.1 h
+2026-11-26 12:07:05    12288 / 12288 chaînes par clé | médiane des clés -79.4 | meilleures clés [637, 28, 322] : 22.9 13.4 8.8 | reste ~0.0 h
+2026-11-26 12:07:05 bilan : {"texte": "hasard0", "orthographe": "R", "chaines_par_cle": 12288, "cles": 121, "mediane": -79.38990783691406, "top": [[637, 22.889019012451172], [28, 13.3941011428833], [322, 8.829743385314941], [427, -0.34264373779296875], [329, -5.272243499755859], [476, -12.618850708007812], [21, -13.55426025390625], [623, -13.990287780761719], [112, -14.148880958557129], [469, -18.089887619018555]]}
+2026-11-28 02:17:49 lot2_mix_R_hasard0 : 2363 mots, 9252 termes, 121 clés, 12288 chaînes par clé visées, 12288 déjà faites
+2026-11-28 02:17:49 bilan : {"texte": "hasard0", "orthographe": "R", "chaines_par_cle": 12288, "cles": 121, "mediane": -79.38990783691406, "top": [[637, 22.889019012451172], [28, 13.3941011428833], [322, 8.829743385314941], [427, -0.34264373779296875], [329, -5.272243499755859], [476, -12.618850708007812], [21, -13.55426025390625], [623, -13.990287780761719], [112, -14.148880958557129], [469, -18.089887619018555]]}

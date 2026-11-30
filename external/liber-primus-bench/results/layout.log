@@ -1,0 +1,12 @@
+runes 12956, mots 2900, lignes 594, pages 55
+T1 {'franchit un mot': 0.37031484257871067, 'franchit une ligne': 1.0, 'franchit une page': 1.0, 'position dans le mot (1,2,3,4,5+ ; 0 = franchit)': 0.2623688155922039, 'longueur du mot (si dans le mot)': 0.7606196901549226, 'dernière rune du mot': 1.0, 'position dans la ligne (tiers)': 0.9795102448775612}
+T4 {'c3': {'observe': 17, 'nul_moyen': 10.75, 'nul_max': 23, 'p_haut': 0.05347326336831584, 'p_bas': 0.974512743628186}, 'c4': {'observe': 0, 'nul_moyen': 0.2, 'nul_max': 3, 'p_haut': 1.0, 'p_bas': 0.8225887056471765}, 'd2': {'observe': 346, 'nul_moyen': 312.73, 'nul_max': 394, 'p_haut': 0.034482758620689655, 'p_bas': 0.9685157421289355}, 'd3': {'observe': 9, 'nul_moyen': 5.45, 'nul_max': 14, 'p_haut': 0.10394802598700649, 'p_bas': 0.9495252373813093}}
+T3 position dans la ligne (0,1,2,milieu,avant-dernière,dernière) | c {'chi2': 217.1, 'nul_moyen': 140.3, 'p': 0.00024993751562109475, 'p_bonferroni': 0.003999000249937516}
+T3 première rune de la page | delta {'chi2': 39.4, 'nul_moyen': 28.0, 'p': 0.07398150462384404, 'p_bonferroni': 1.0}
+T3 dernière rune du mot | c {'chi2': 33.9, 'nul_moyen': 28.0, 'p': 0.21169707573106725, 'p_bonferroni': 1.0}
+T3 dernière rune du mot | delta {'chi2': 32.7, 'nul_moyen': 28.2, 'p': 0.2519370157460635, 'p_bonferroni': 1.0}
+T3 parité de la position dans le mot | delta {'chi2': 32.0, 'nul_moyen': 28.1, 'p': 0.29067733066733314, 'p_bonferroni': 1.0}
+T3 longueur du mot (1..9+) | c {'chi2': 233.7, 'nul_moyen': 223.9, 'p': 0.31317170707323166, 'p_bonferroni': 1.0}
+T2 ligne {'inc_skip': (np.float64(0.02), 0.514613, 7.56, 0.545894), 'inc_consume': (np.float64(0.38), 0.303675, 7.56, 0.526148), 'raw': (np.float64(2.25), 0.008967, 8.69, 0.060075)}
+T2 mot {'inc_skip': (np.float64(-0.87), 0.73481, -99.0, 0.429628), 'inc_consume': (np.float64(-0.81), 0.692627, -99.0, 0.429628), 'raw': (np.float64(-0.91), 0.714323, -99.0, 0.429628)}
+fini en 239 s

@@ -1,0 +1,39 @@
+.venv\Lib\site-packages\cupy\_environment.py:286: UserWarning: CUDA path could not be detected. Set CUDA_PATH environment variable if CuPy fails to load.
+  warnings.warn(
+2026-11-17 22:31:28 démarrage / reprise : 0 tâches déjà faites
+2026-11-17 22:31:36 section finie : option lp, p0-2
+2026-11-17 22:31:44 section finie : option lp, p3-7
+2026-11-17 22:31:53 section finie : option lp, p8-14
+2026-11-17 22:32:02 section finie : option lp, p15-22
+2026-11-17 22:32:10 section finie : option lp, p23-26
+2026-11-17 22:32:18 section finie : option lp, p27-32
+2026-11-17 22:32:27 section finie : option lp, p33-39
+2026-11-17 22:32:37 section finie : option lp, p40-53
+2026-11-17 22:34:07 section finie : option num, p0-2
+2026-11-17 22:35:08 section finie : option num, p3-7
+2026-11-17 22:36:26 section finie : option num, p8-14
+2026-11-17 22:37:46 section finie : option num, p15-22
+2026-11-17 22:38:44 section finie : option num, p23-26
+2026-11-17 22:39:42 section finie : option num, p27-32
+2026-11-17 22:39:58 en pause
+.venv\Lib\site-packages\cupy\_environment.py:286: UserWarning: CUDA path could not be detected. Set CUDA_PATH environment variable if CuPy fails to load.
+  warnings.warn(
+2026-11-17 22:40:21 démarrage / reprise : 316 tâches déjà faites
+2026-11-17 22:40:21 section finie : option lp, p0-2
+2026-11-17 22:40:21 section finie : option lp, p3-7
+2026-11-17 22:40:21 section finie : option lp, p8-14
+2026-11-17 22:40:21 section finie : option lp, p15-22
+2026-11-17 22:40:21 section finie : option lp, p23-26
+2026-11-17 22:40:21 section finie : option lp, p27-32
+2026-11-17 22:40:21 section finie : option lp, p33-39
+2026-11-17 22:40:21 section finie : option lp, p40-53
+2026-11-17 22:40:48 section finie : option num, p0-2
+2026-11-17 22:40:48 section finie : option num, p3-7
+2026-11-17 22:40:48 section finie : option num, p8-14
+2026-11-17 22:40:48 section finie : option num, p15-22
+2026-11-17 22:40:48 section finie : option num, p23-26
+2026-11-17 22:40:48 section finie : option num, p27-32
+2026-11-17 22:40:52 section finie : option num, p33-39
+2026-11-17 22:40:57 section finie : option num, p40-53
+2026-11-17 22:40:57 campagne B terminée
+écrit campaign\REPORT2.md

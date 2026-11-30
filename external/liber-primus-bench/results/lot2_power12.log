@@ -1,0 +1,38 @@
+d    mots    paires de même forme (réel)  nul : moyenne ± écart (max)            z
+1    6 run.                         9280               9187.9 ± 113.3 (9490)       0.81   par longueur {3: 9106, 4: 173, 5: 1, 6: 0}
+3    6 run.                         9167               9188.0 ± 114.7 (9572)      -0.18   par longueur {3: 9001, 4: 166, 5: 0, 6: 0}
+5    6 run.                         9339               9193.2 ± 116.0 (9662)       1.26   par longueur {3: 9173, 4: 163, 5: 3, 6: 0}
+9    6 run.                         9216               9188.5 ± 117.6 (9614)       0.23   par longueur {3: 9053, 4: 161, 5: 2, 6: 0}
+11   6 run.                         9201               9184.0 ± 113.2 (9606)       0.15   par longueur {3: 9050, 4: 145, 5: 5, 6: 1}
+13   6 run.                         9021               9180.3 ± 115.6 (9643)      -1.38   par longueur {3: 8889, 4: 130, 5: 2, 6: 0}
+15   6 run.                         9305               9196.8 ± 112.2 (9566)       0.96   par longueur {3: 9145, 4: 158, 5: 2, 6: 0}
+17   6 run.                         9107               9192.3 ± 102.4 (9485)      -0.83   par longueur {3: 8960, 4: 144, 5: 2, 6: 1}
+19   6 run.                         9170               9187.9 ± 105.9 (9627)      -0.17   par longueur {3: 9009, 4: 158, 5: 2, 6: 1}
+23   6 run.                         9299               9175.5 ± 115.5 (9569)       1.07   par longueur {3: 9140, 4: 157, 5: 2, 6: 0}
+25   6 run.                         9050               9188.0 ± 118.7 (9570)      -1.16   par longueur {3: 8887, 4: 161, 5: 1, 6: 1}
+27   6 run.                         9185               9187.6 ± 116.6 (9534)      -0.02   par longueur {3: 9002, 4: 179, 5: 4, 6: 0}
+1    entier                         9280               9187.5 ± 113.2 (9490)       0.82   par longueur {3: 9106, 4: 173, 5: 1, 6: 0, 7: 0, 8: 0, 9: 0}
+3    entier                         9167               9187.5 ± 114.7 (9571)      -0.18   par longueur {3: 9001, 4: 166, 5: 0, 6: 0, 7: 0, 8: 0, 9: 0}
+5    entier                         9339               9192.8 ± 116.0 (9662)       1.26   par longueur {3: 9173, 4: 163, 5: 3, 6: 0, 7: 0, 8: 0, 9: 0}
+9    entier                         9216               9188.1 ± 117.6 (9613)       0.24   par longueur {3: 9053, 4: 161, 5: 2, 6: 0, 7: 0, 8: 0, 9: 0}
+11   entier                         9200               9183.5 ± 113.2 (9606)       0.15   par longueur {3: 9050, 4: 145, 5: 5, 6: 0, 7: 0, 8: 0, 9: 0}
+13   entier                         9021               9179.9 ± 115.6 (9643)      -1.37   par longueur {3: 8889, 4: 130, 5: 2, 6: 0, 7: 0, 8: 0, 9: 0}
+15   entier                         9305               9196.3 ± 112.2 (9566)       0.97   par longueur {3: 9145, 4: 158, 5: 2, 6: 0, 7: 0, 8: 0, 9: 0}
+17   entier                         9106               9191.8 ± 102.4 (9485)      -0.84   par longueur {3: 8960, 4: 144, 5: 2, 6: 0, 7: 0, 8: 0, 9: 0}
+19   entier                         9169               9187.4 ± 105.9 (9627)      -0.17   par longueur {3: 9009, 4: 158, 5: 2, 6: 0, 7: 0, 8: 0, 9: 0}
+23   entier                         9299               9175.1 ± 115.5 (9569)       1.07   par longueur {3: 9140, 4: 157, 5: 2, 6: 0, 7: 0, 8: 0, 9: 0}
+25   entier                         9049               9187.6 ± 118.7 (9569)      -1.17   par longueur {3: 8887, 4: 161, 5: 1, 6: 0, 7: 0, 8: 0, 9: 0}
+27   entier                         9185               9187.2 ± 116.6 (9534)      -0.02   par longueur {3: 9002, 4: 179, 5: 4, 6: 0, 7: 0, 8: 0, 9: 0}
+contrôle (faux texte anglais chiffré par le modèle) :
+   planté d=1, lu avec d=1, 6 runes : 18380 paires
+   planté d=1, lu avec d=1, entier : 18183 paires
+   planté d=1, lu avec d=3, 6 runes : 6313 paires
+   planté d=1, lu avec d=3, entier : 6300 paires
+   planté d=5, lu avec d=5, 6 runes : 32361 paires
+   planté d=5, lu avec d=5, entier : 32206 paires
+   planté d=5, lu avec d=1, 6 runes : 12239 paires
+   planté d=5, lu avec d=1, entier : 12232 paires
+   planté d=27, lu avec d=27, 6 runes : 16212 paires
+   planté d=27, lu avec d=27, entier : 16018 paires
+   planté d=27, lu avec d=1, 6 runes : 5562 paires
+   planté d=27, lu avec d=1, entier : 5555 paires

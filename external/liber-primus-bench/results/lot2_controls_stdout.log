@@ -1,0 +1,571 @@
+2026-11-23 17:44:34 CONTRÔLE planté 0 (orthographe R)
+2026-11-23 17:44:35        48 chaînes par clé | meilleur par clé : médiane -2710, trois premiers -2582 -2590 -2592 | 1 s
+2026-11-23 17:44:37       144 chaînes par clé | meilleur par clé : médiane -2703, trois premiers -2082 -2579 -2582 | 3 s
+2026-11-23 17:44:38       192 chaînes par clé | meilleur par clé : médiane -2700, trois premiers -2082 -2565 -2579 | 4 s
+2026-11-23 17:44:39       240 chaînes par clé | meilleur par clé : médiane -2699, trois premiers -2082 -2565 -2579 | 5 s
+2026-11-23 17:44:40       288 chaînes par clé | meilleur par clé : médiane -2698, trois premiers -2082 -2565 -2579 | 6 s
+2026-11-23 17:44:41       336 chaînes par clé | meilleur par clé : médiane -2697, trois premiers -2082 -2565 -2579 | 7 s
+2026-11-23 17:44:42       384 chaînes par clé | meilleur par clé : médiane -2697, trois premiers -2082 -2565 -2579 | 8 s
+2026-11-23 17:44:43       432 chaînes par clé | meilleur par clé : médiane -2696, trois premiers -2082 -2565 -2579 | 9 s
+2026-11-23 17:44:44       480 chaînes par clé | meilleur par clé : médiane -2696, trois premiers -2082 -2565 -2579 | 10 s
+2026-11-23 17:44:45       528 chaînes par clé | meilleur par clé : médiane -2695, trois premiers -2082 -2565 -2579 | 11 s
+2026-11-23 17:44:46       576 chaînes par clé | meilleur par clé : médiane -2694, trois premiers -2082 -2565 -2579 | 12 s
+2026-11-23 17:44:47       624 chaînes par clé | meilleur par clé : médiane -2694, trois premiers -2082 -2565 -2579 | 13 s
+2026-11-23 17:44:48       672 chaînes par clé | meilleur par clé : médiane -2694, trois premiers -2082 -2565 -2570 | 14 s
+2026-11-23 17:44:49       720 chaînes par clé | meilleur par clé : médiane -2693, trois premiers -2082 -2565 -2570 | 15 s
+2026-11-23 17:44:50       768 chaînes par clé | meilleur par clé : médiane -2693, trois premiers -2082 -2565 -2570 | 16 s
+2026-11-23 17:44:51       816 chaînes par clé | meilleur par clé : médiane -2692, trois premiers -2082 -2565 -2570 | 17 s
+2026-11-23 17:44:52       864 chaînes par clé | meilleur par clé : médiane -2692, trois premiers -2082 -2565 -2570 | 18 s
+2026-11-23 17:44:53       912 chaînes par clé | meilleur par clé : médiane -2691, trois premiers -2082 -2565 -2570 | 19 s
+2026-11-23 17:44:54       960 chaînes par clé | meilleur par clé : médiane -2691, trois premiers -2082 -2565 -2570 | 20 s
+2026-11-23 17:44:55      1008 chaînes par clé | meilleur par clé : médiane -2691, trois premiers -2082 -2565 -2570 | 21 s
+2026-11-23 17:44:56      1056 chaînes par clé | meilleur par clé : médiane -2691, trois premiers -2082 -2565 -2570 | 22 s
+2026-11-23 17:44:57      1104 chaînes par clé | meilleur par clé : médiane -2691, trois premiers -2082 -2565 -2570 | 23 s
+2026-11-23 17:44:58      1152 chaînes par clé | meilleur par clé : médiane -2691, trois premiers -2082 -2565 -2570 | 24 s
+2026-11-23 17:44:59      1200 chaînes par clé | meilleur par clé : médiane -2691, trois premiers -2082 -2565 -2570 | 25 s
+2026-11-23 17:45:00      1248 chaînes par clé | meilleur par clé : médiane -2691, trois premiers -2082 -2565 -2570 | 26 s
+2026-11-23 17:45:01      1296 chaînes par clé | meilleur par clé : médiane -2691, trois premiers -2082 -2565 -2570 | 27 s
+2026-11-23 17:45:02      1344 chaînes par clé | meilleur par clé : médiane -2690, trois premiers -2082 -2565 -2570 | 28 s
+2026-11-23 17:45:03      1392 chaînes par clé | meilleur par clé : médiane -2690, trois premiers -2082 -2565 -2570 | 29 s
+2026-11-23 17:45:03      1440 chaînes par clé | meilleur par clé : médiane -2690, trois premiers -2082 -2565 -2570 | 30 s
+2026-11-23 17:45:04      1488 chaînes par clé | meilleur par clé : médiane -2690, trois premiers -2082 -2565 -2570 | 31 s
+2026-11-23 17:45:05      1536 chaînes par clé | meilleur par clé : médiane -2690, trois premiers -2082 -2565 -2570 | 32 s
+2026-11-23 17:45:05   étape A : meilleur -2082 (clé k1=21 k2=26) ; médiane des clés -2690 ; écart 608
+2026-11-23 17:45:05   contrôle : runes justes à une affine près 29 / 29 ; clé juste : True
+2026-11-23 17:45:13     clé position 3 : 25 (score -4424, second -6262)
+2026-11-23 17:45:21     clé position 4 : 10 (score -11997, second -18373)
+2026-11-23 17:45:21   étape B : clé [0, 21, 26, 25, 10, 0]
+2026-11-23 17:45:21   début déchiffré : ? ???????? ?????? SHE WENT ?? ??????? HER USUAL ??????? LOOC ANNA ?????????? SHE ADDED ?? HER ???????? SHE WHAT ? MEN FOR CARDS ?? THEY THEN ??????? ?? ?????? ??????? ?? ???????? AND THAT ????????? WITH HER DRESS ???????
+2026-11-23 17:45:21   clair réel : T REMEMBER ANYTHING SHE WENT ON REPEATING HER USUAL PHRASES LOOC ANNA TIMOFEEUNA SHE ADDED TO HER COMPANION SEE WHAT A BOX FOR CARDS MY SON HAS BROUGHT US BELOUA ADMIRED THE PRESENTS AND WAS DELIGHTED WITH HER DRESS MATERIOL
+2026-11-23 17:45:21 CONTRÔLE planté 1 (orthographe R)
+2026-11-23 17:45:22        48 chaînes par clé | meilleur par clé : médiane -2230, trois premiers -2117 -2119 -2124 | 1 s
+2026-11-23 17:45:29       432 chaînes par clé | meilleur par clé : médiane -2216, trois premiers -2108 -2114 -2117 | 8 s
+2026-11-23 17:45:35       816 chaînes par clé | meilleur par clé : médiane -2213, trois premiers -2042 -2102 -2104 | 14 s
+2026-11-23 17:45:42      1200 chaînes par clé | meilleur par clé : médiane -2211, trois premiers -2042 -2102 -2104 | 21 s
+2026-11-23 17:45:48      1584 chaînes par clé | meilleur par clé : médiane -2210, trois premiers -2042 -2102 -2104 | 28 s
+2026-11-23 17:45:55      1968 chaînes par clé | meilleur par clé : médiane -2209, trois premiers -2042 -2102 -2104 | 34 s
+2026-11-23 17:46:01      2352 chaînes par clé | meilleur par clé : médiane -2209, trois premiers -2042 -2102 -2104 | 41 s
+2026-11-23 17:46:08      2736 chaînes par clé | meilleur par clé : médiane -2208, trois premiers -2042 -2102 -2104 | 47 s
+2026-11-23 17:46:14   étape A : meilleur -2042 (clé k1=2 k2=21) ; médiane des clés -2207 ; écart 165
+2026-11-23 17:46:14   contrôle : runes justes à une affine près 25 / 29 ; clé juste : True
+2026-11-23 17:46:14   clair réel : ROBBERIES AND WAS ONLY OF USE TO CERTAIN PEOPLE WHO FORMED PART OF THAT MUNICIPALITY AND UNDER PRETEXT OF PRESERUING ORDER LOOTED MOSCOW OR SAUED THEIR OWN PROPERTY FROM BEING LOOTED WITH REGARD TO RELIGION AS TO WHICH IN EGYPT
+2026-11-23 17:46:14 CONTRÔLE planté 2 (orthographe R)
+2026-11-23 17:46:14        48 chaînes par clé | meilleur par clé : médiane -2154, trois premiers -2030 -2044 -2046 | 1 s
+2026-11-23 17:46:21       432 chaînes par clé | meilleur par clé : médiane -2142, trois premiers -2030 -2036 -2041 | 7 s
+2026-11-23 17:46:27       816 chaînes par clé | meilleur par clé : médiane -2139, trois premiers -2030 -2030 -2036 | 13 s
+2026-11-23 17:46:32      1152 chaînes par clé | meilleur par clé : médiane -2137, trois premiers -1734 -2028 -2030 | 18 s
+2026-11-23 17:46:33      1200 chaînes par clé | meilleur par clé : médiane -2137, trois premiers -1734 -2028 -2030 | 19 s
+2026-11-23 17:46:34      1248 chaînes par clé | meilleur par clé : médiane -2136, trois premiers -1734 -2028 -2030 | 20 s
+2026-11-23 17:46:34      1296 chaînes par clé | meilleur par clé : médiane -2136, trois premiers -1734 -2028 -2030 | 21 s
+2026-11-23 17:46:35      1344 chaînes par clé | meilleur par clé : médiane -2136, trois premiers -1734 -2028 -2030 | 21 s
+2026-11-23 17:46:36      1392 chaînes par clé | meilleur par clé : médiane -2136, trois premiers -1734 -2028 -2030 | 22 s
+2026-11-23 17:46:37      1440 chaînes par clé | meilleur par clé : médiane -2135, trois premiers -1734 -2028 -2030 | 23 s
+2026-11-23 17:46:37      1488 chaînes par clé | meilleur par clé : médiane -2135, trois premiers -1734 -2028 -2030 | 24 s
+2026-11-23 17:46:38      1536 chaînes par clé | meilleur par clé : médiane -2135, trois premiers -1734 -2028 -2030 | 24 s
+2026-11-23 17:46:38   étape A : meilleur -1734 (clé k1=6 k2=10) ; médiane des clés -2135 ; écart 402
+2026-11-23 17:46:38   contrôle : runes justes à une affine près 29 / 29 ; clé juste : True
+2026-11-23 17:46:46     clé position 3 : 14 (score -4051, second -5729)
+2026-11-23 17:46:53     clé position 4 : 12 (score -12760, second -19533)
+2026-11-23 17:46:53   étape B : clé [0, 6, 10, 14, 12, 0]
+2026-11-23 17:46:53   début déchiffré : STAFF WHOM ?? HIS ???????? ??????? ??????? WENT ?????? ?? ?? FACE NOT ??????? THAT ??????? WAS ?? BLAME FOR ?? ??????? BUT ??????? ?? WAS ?? ?????? ?? ?????????? ?????????? FOR AND ?? CILL HIS WILL ?? ???????? AND
+2026-11-23 17:46:53   clair réel : STAFF WHOM HE HAD SUMMONED APPEARED CUTUSOU WENT PURPLE IN THE FACE NOT BECAUSE THAT OFFICER WAS TO BLAME FOR THE MISTACE BUT BECAUSE HE WAS AN OBJECT OF SUFFICIENT IMPORTANCE FOR HIM TO UENT HIS WRATH ON TREMBLING AND
+2026-11-23 17:46:53 CONTRÔLE planté 3 (orthographe R)
+2026-11-23 17:46:54        48 chaînes par clé | meilleur par clé : médiane -2162, trois premiers -2026 -2044 -2051 | 1 s
+2026-11-23 17:47:01       432 chaînes par clé | meilleur par clé : médiane -2150, trois premiers -2026 -2033 -2049 | 8 s
+2026-11-23 17:47:07       816 chaînes par clé | meilleur par clé : médiane -2145, trois premiers -2026 -2033 -2039 | 14 s
+2026-11-23 17:47:11      1056 chaînes par clé | meilleur par clé : médiane -2144, trois premiers -1791 -2026 -2033 | 18 s
+2026-11-23 17:47:12      1104 chaînes par clé | meilleur par clé : médiane -2144, trois premiers -1791 -2026 -2033 | 19 s
+2026-11-23 17:47:13      1152 chaînes par clé | meilleur par clé : médiane -2144, trois premiers -1791 -2026 -2033 | 20 s
+2026-11-23 17:47:14      1200 chaînes par clé | meilleur par clé : médiane -2144, trois premiers -1791 -2026 -2033 | 20 s
+2026-11-23 17:47:14      1248 chaînes par clé | meilleur par clé : médiane -2144, trois premiers -1791 -2026 -2033 | 21 s
+2026-11-23 17:47:15      1296 chaînes par clé | meilleur par clé : médiane -2144, trois premiers -1791 -2026 -2033 | 22 s
+2026-11-23 17:47:16      1344 chaînes par clé | meilleur par clé : médiane -2144, trois premiers -1791 -2023 -2032 | 23 s
+2026-11-23 17:47:17      1392 chaînes par clé | meilleur par clé : médiane -2144, trois premiers -1791 -2023 -2032 | 24 s
+2026-11-23 17:47:18      1440 chaînes par clé | meilleur par clé : médiane -2144, trois premiers -1791 -2023 -2032 | 24 s
+2026-11-23 17:47:18      1488 chaînes par clé | meilleur par clé : médiane -2144, trois premiers -1670 -2023 -2032 | 25 s
+2026-11-23 17:47:19      1536 chaînes par clé | meilleur par clé : médiane -2143, trois premiers -1670 -2023 -2032 | 26 s
+2026-11-23 17:47:19   étape A : meilleur -1670 (clé k1=16 k2=0) ; médiane des clés -2143 ; écart 473
+2026-11-23 17:47:19   contrôle : runes justes à une affine près 29 / 29 ; clé juste : True
+2026-11-23 17:47:26     clé position 3 : 5 (score -3770, second -5116)
+2026-11-23 17:47:34     clé position 4 : 0 (score -12297, second -18410)
+2026-11-23 17:47:34   étape B : clé [0, 16, 0, 5, 0, 0]
+2026-11-23 17:47:34   début déchiffré : ADDED ALL WITH ? LOOC ?? ?? ?????? ?? ?? ??????? ??????? HIS ???????? ?????? ?? STICC AND BALL ?? BALL ??????????? ?? ?????????? ????? AND ?? STICC ?? HIS OTHER HAND ? ??????? THOUGH ?? HIS NOT FINE WHAT
+2026-11-23 17:47:34   clair réel : HEADED BOY WITH A LOOC OF THE CHRIST IN THE SISTINE MADONNA WAS DEPICTED PLAYING AT STICC AND BALL THE BALL REPRESENTED THE TERRESTRIOL GLOBE AND THE STICC IN HIS OTHER HAND A SCEPTER THOUGH IT WAS NOT CLEAR WHAT
+2026-11-23 17:47:48 CONTRÔLE planté 0 (orthographe L)
+2026-11-23 17:47:49        48 chaînes par clé | meilleur par clé : médiane -2791, trois premiers -1908 -2615 -2631 | 1 s
+2026-11-23 17:47:50        96 chaînes par clé | meilleur par clé : médiane -2785, trois premiers -1908 -2615 -2631 | 2 s
+2026-11-23 17:47:51       144 chaînes par clé | meilleur par clé : médiane -2783, trois premiers -1908 -2615 -2627 | 3 s
+2026-11-23 17:47:51       192 chaînes par clé | meilleur par clé : médiane -2781, trois premiers -1908 -2608 -2615 | 4 s
+2026-11-23 17:47:52       240 chaînes par clé | meilleur par clé : médiane -2779, trois premiers -1908 -2608 -2615 | 5 s
+2026-11-23 17:47:53       288 chaînes par clé | meilleur par clé : médiane -2778, trois premiers -1908 -2608 -2615 | 6 s
+2026-11-23 17:47:54       336 chaînes par clé | meilleur par clé : médiane -2778, trois premiers -1908 -2608 -2615 | 7 s
+2026-11-23 17:47:55       384 chaînes par clé | meilleur par clé : médiane -2777, trois premiers -1908 -2608 -2613 | 8 s
+2026-11-23 17:47:56       432 chaînes par clé | meilleur par clé : médiane -2776, trois premiers -1908 -2608 -2613 | 9 s
+2026-11-23 17:47:57       480 chaînes par clé | meilleur par clé : médiane -2775, trois premiers -1908 -2589 -2608 | 9 s
+2026-11-23 17:47:58       528 chaînes par clé | meilleur par clé : médiane -2774, trois premiers -1908 -2589 -2608 | 10 s
+2026-11-23 17:47:59       576 chaînes par clé | meilleur par clé : médiane -2773, trois premiers -1908 -2589 -2608 | 11 s
+2026-11-23 17:48:00       624 chaînes par clé | meilleur par clé : médiane -2773, trois premiers -1908 -2589 -2606 | 12 s
+2026-11-23 17:48:01       672 chaînes par clé | meilleur par clé : médiane -2773, trois premiers -1908 -2589 -2606 | 13 s
+2026-11-23 17:48:02       720 chaînes par clé | meilleur par clé : médiane -2772, trois premiers -1908 -2589 -2606 | 14 s
+2026-11-23 17:48:03       768 chaînes par clé | meilleur par clé : médiane -2772, trois premiers -1908 -2589 -2606 | 15 s
+2026-11-23 17:48:04       816 chaînes par clé | meilleur par clé : médiane -2771, trois premiers -1908 -2589 -2605 | 16 s
+2026-11-23 17:48:05       864 chaînes par clé | meilleur par clé : médiane -2771, trois premiers -1908 -2589 -2605 | 17 s
+2026-11-23 17:48:06       912 chaînes par clé | meilleur par clé : médiane -2771, trois premiers -1908 -2308 -2589 | 18 s
+2026-11-23 17:48:07       960 chaînes par clé | meilleur par clé : médiane -2770, trois premiers -1908 -2308 -2589 | 19 s
+2026-11-23 17:48:08      1008 chaînes par clé | meilleur par clé : médiane -2770, trois premiers -1908 -2308 -2589 | 20 s
+2026-11-23 17:48:09      1056 chaînes par clé | meilleur par clé : médiane -2769, trois premiers -1908 -2308 -2589 | 21 s
+2026-11-23 17:48:10      1104 chaînes par clé | meilleur par clé : médiane -2769, trois premiers -1908 -2308 -2589 | 22 s
+2026-11-23 17:48:10      1152 chaînes par clé | meilleur par clé : médiane -2769, trois premiers -1908 -2308 -2589 | 23 s
+2026-11-23 17:48:11      1200 chaînes par clé | meilleur par clé : médiane -2769, trois premiers -1908 -2308 -2589 | 24 s
+2026-11-23 17:48:12      1248 chaînes par clé | meilleur par clé : médiane -2768, trois premiers -1908 -2308 -2589 | 25 s
+2026-11-23 17:48:13      1296 chaînes par clé | meilleur par clé : médiane -2768, trois premiers -1908 -2308 -2589 | 26 s
+2026-11-23 17:48:14      1344 chaînes par clé | meilleur par clé : médiane -2768, trois premiers -1908 -2308 -2589 | 27 s
+2026-11-23 17:48:15      1392 chaînes par clé | meilleur par clé : médiane -2768, trois premiers -1908 -2308 -2589 | 27 s
+2026-11-23 17:48:16      1440 chaînes par clé | meilleur par clé : médiane -2768, trois premiers -1908 -2308 -2589 | 28 s
+2026-11-23 17:48:17      1488 chaînes par clé | meilleur par clé : médiane -2768, trois premiers -1908 -2308 -2589 | 29 s
+2026-11-23 17:48:18      1536 chaînes par clé | meilleur par clé : médiane -2768, trois premiers -1908 -2308 -2589 | 30 s
+2026-11-23 17:48:18   étape A : meilleur -1908 (clé k1=21 k2=26) ; médiane des clés -2768 ; écart 860
+2026-11-23 17:48:18   contrôle : runes justes à une affine près 29 / 29 ; clé juste : True
+2026-11-23 17:48:26     clé position 3 : 25 (score -4506, second -6622)
+2026-11-23 17:48:35     clé position 4 : 10 (score -12572, second -19512)
+2026-11-23 17:48:35   étape B : clé [0, 21, 26, 25, 10, 0]
+2026-11-23 17:48:35   début déchiffré : ? ???????? ???????? SHE WENT ?? ????????? HER USUAL ??????? LOOC ANNA ?????????? SHE ADDED ?? HER ????????? SHE WHAT ? MEN FOR CARDS ?? OUT HAS ??????? ?? ?????? ??????? THE ???????? AND WAS ????????? WITH HER DRESS ????????
+2026-11-23 17:48:35   clair réel : T REMEMBER ANYTHING SHE WENT ON REPEATING HER USUAL PHRASES LOOC ANNA TIMOFEEUNA SHE ADDED TO HER COMPANION SEE WHAT A BOX FOR CARDS MY SON HAS BROUGHT US BELOUA ADMIRED THE PRESENTS AND WAS DELIGHTED WITH HER DRESS MATERIAL
+2026-11-23 17:48:35 CONTRÔLE planté 1 (orthographe L)
+2026-11-23 17:48:36        48 chaînes par clé | meilleur par clé : médiane -2719, trois premiers -2112 -2117 -2127 | 1 s
+2026-11-23 17:48:37        96 chaînes par clé | meilleur par clé : médiane -2718, trois premiers -2112 -2115 -2117 | 2 s
+2026-11-23 17:48:38       144 chaînes par clé | meilleur par clé : médiane -2715, trois premiers -2105 -2112 -2115 | 3 s
+2026-11-23 17:48:38       192 chaînes par clé | meilleur par clé : médiane -2714, trois premiers -2105 -2112 -2115 | 4 s
+2026-11-23 17:48:39       240 chaînes par clé | meilleur par clé : médiane -2714, trois premiers -2105 -2107 -2115 | 5 s
+2026-11-23 17:48:40       288 chaînes par clé | meilleur par clé : médiane -2713, trois premiers -2105 -2107 -2115 | 5 s
+2026-11-23 17:48:41       336 chaînes par clé | meilleur par clé : médiane -2713, trois premiers -2105 -2107 -2115 | 6 s
+2026-11-23 17:48:42       384 chaînes par clé | meilleur par clé : médiane -2712, trois premiers -2105 -2107 -2115 | 7 s
+2026-11-23 17:48:43       432 chaînes par clé | meilleur par clé : médiane -2712, trois premiers -2105 -2107 -2115 | 8 s
+2026-11-23 17:48:43       480 chaînes par clé | meilleur par clé : médiane -2711, trois premiers -2105 -2107 -2115 | 9 s
+2026-11-23 17:48:44       528 chaînes par clé | meilleur par clé : médiane -2711, trois premiers -2105 -2107 -2115 | 10 s
+2026-11-23 17:48:45       576 chaînes par clé | meilleur par clé : médiane -2711, trois premiers -2105 -2107 -2115 | 10 s
+2026-11-23 17:48:46       624 chaînes par clé | meilleur par clé : médiane -2711, trois premiers -2105 -2106 -2115 | 11 s
+2026-11-23 17:48:47       672 chaînes par clé | meilleur par clé : médiane -2711, trois premiers -2105 -2106 -2115 | 12 s
+2026-11-23 17:48:48       720 chaînes par clé | meilleur par clé : médiane -2711, trois premiers -2105 -2106 -2115 | 13 s
+2026-11-23 17:48:49       768 chaînes par clé | meilleur par clé : médiane -2711, trois premiers -2105 -2106 -2115 | 14 s
+2026-11-23 17:48:49       816 chaînes par clé | meilleur par clé : médiane -2710, trois premiers -2095 -2106 -2115 | 15 s
+2026-11-23 17:48:50       864 chaînes par clé | meilleur par clé : médiane -2710, trois premiers -1719 -2095 -2106 | 16 s
+2026-11-23 17:48:51       912 chaînes par clé | meilleur par clé : médiane -2707, trois premiers -1719 -2095 -2106 | 16 s
+2026-11-23 17:48:52       960 chaînes par clé | meilleur par clé : médiane -2705, trois premiers -1719 -2095 -2106 | 17 s
+2026-11-23 17:48:53      1008 chaînes par clé | meilleur par clé : médiane -2705, trois premiers -1719 -2095 -2106 | 18 s
+2026-11-23 17:48:54      1056 chaînes par clé | meilleur par clé : médiane -2705, trois premiers -1719 -2090 -2095 | 19 s
+2026-11-23 17:48:55      1104 chaînes par clé | meilleur par clé : médiane -2705, trois premiers -1719 -2090 -2095 | 20 s
+2026-11-23 17:48:55      1152 chaînes par clé | meilleur par clé : médiane -2705, trois premiers -1719 -2090 -2095 | 21 s
+2026-11-23 17:48:56      1200 chaînes par clé | meilleur par clé : médiane -2705, trois premiers -1719 -2090 -2095 | 22 s
+2026-11-23 17:48:57      1248 chaînes par clé | meilleur par clé : médiane -2705, trois premiers -1719 -2090 -2095 | 22 s
+2026-11-23 17:48:58      1296 chaînes par clé | meilleur par clé : médiane -2705, trois premiers -1719 -2090 -2095 | 23 s
+2026-11-23 17:48:59      1344 chaînes par clé | meilleur par clé : médiane -2705, trois premiers -1719 -2090 -2095 | 24 s
+2026-11-23 17:49:00      1392 chaînes par clé | meilleur par clé : médiane -2705, trois premiers -1719 -2090 -2095 | 25 s
+2026-11-23 17:49:00      1440 chaînes par clé | meilleur par clé : médiane -2705, trois premiers -1719 -2090 -2095 | 26 s
+2026-11-23 17:49:01      1488 chaînes par clé | meilleur par clé : médiane -2705, trois premiers -1719 -2090 -2095 | 27 s
+2026-11-23 17:49:02      1536 chaînes par clé | meilleur par clé : médiane -2705, trois premiers -1719 -2090 -2095 | 28 s
+2026-11-23 17:49:02   étape A : meilleur -1719 (clé k1=2 k2=21) ; médiane des clés -2705 ; écart 986
+2026-11-23 17:49:02   contrôle : runes justes à une affine près 29 / 29 ; clé juste : True
+2026-11-23 17:49:10     clé position 3 : 26 (score -4369, second -6318)
+2026-11-23 17:49:18     clé position 4 : 18 (score -13443, second -20005)
+2026-11-23 17:49:18   étape B : clé [0, 2, 21, 26, 18, 0]
+2026-11-23 17:49:18   début déchiffré : ????????? AND WAS ONLY ?? ALL ?? CERTAIN PEOPLE WHO FORMED PART ?? THAT ???????????? AND UNDER PRETEXT ?? ?????????? ORDER ?????? MOSCOW ?? SAUED THEIR ONE ???????? FROM BEING ?????? WITH REGARD ?? ???????? ?? ?? WHICH ?? ?????
+2026-11-23 17:49:18   clair réel : ROBBERIES AND WAS ONLY OF USE TO CERTAIN PEOPLE WHO FORMED PART OF THAT MUNICIPALITY AND UNDER PRETEXT OF PRESERUING ORDER LOOTED MOSCOW OR SAUED THEIR OWN PROPERTY FROM BEING LOOTED WITH REGARD TO RELIGION AS TO WHICH IN EGYPT
+2026-11-23 17:49:18 CONTRÔLE planté 2 (orthographe L)
+2026-11-23 17:49:19        48 chaînes par clé | meilleur par clé : médiane -2450, trois premiers -2298 -2300 -2302 | 1 s
+2026-11-23 17:49:20        96 chaînes par clé | meilleur par clé : médiane -2445, trois premiers -1874 -2298 -2300 | 2 s
+2026-11-23 17:49:21       144 chaînes par clé | meilleur par clé : médiane -2442, trois premiers -1874 -2298 -2300 | 3 s
+2026-11-23 17:49:22       192 chaînes par clé | meilleur par clé : médiane -2440, trois premiers -1818 -2292 -2298 | 4 s
+2026-11-23 17:49:23       240 chaînes par clé | meilleur par clé : médiane -2438, trois premiers -1618 -2292 -2298 | 4 s
+2026-11-23 17:49:24       288 chaînes par clé | meilleur par clé : médiane -2438, trois premiers -1618 -2292 -2298 | 5 s
+2026-11-23 17:49:24       336 chaînes par clé | meilleur par clé : médiane -2436, trois premiers -1618 -2292 -2296 | 6 s
+2026-11-23 17:49:25       384 chaînes par clé | meilleur par clé : médiane -2435, trois premiers -1618 -2292 -2296 | 7 s
+2026-11-23 17:49:26       432 chaînes par clé | meilleur par clé : médiane -2434, trois premiers -1618 -1969 -2292 | 8 s
+2026-11-23 17:49:27       480 chaînes par clé | meilleur par clé : médiane -2434, trois premiers -1618 -1969 -2282 | 9 s
+2026-11-23 17:49:28       528 chaînes par clé | meilleur par clé : médiane -2433, trois premiers -1618 -1969 -2282 | 9 s
+2026-11-23 17:49:29       576 chaînes par clé | meilleur par clé : médiane -2433, trois premiers -1618 -1969 -2282 | 10 s
+2026-11-23 17:49:29       624 chaînes par clé | meilleur par clé : médiane -2432, trois premiers -1618 -1969 -2282 | 11 s
+2026-11-23 17:49:30       672 chaînes par clé | meilleur par clé : médiane -2431, trois premiers -1618 -1969 -1995 | 12 s
+2026-11-23 17:49:31       720 chaînes par clé | meilleur par clé : médiane -2431, trois premiers -1618 -1969 -1995 | 13 s
+2026-11-23 17:49:32       768 chaînes par clé | meilleur par clé : médiane -2431, trois premiers -1618 -1969 -1995 | 14 s
+2026-11-23 17:49:33       816 chaînes par clé | meilleur par clé : médiane -2431, trois premiers -1618 -1969 -1995 | 14 s
+2026-11-23 17:49:34       864 chaînes par clé | meilleur par clé : médiane -2431, trois premiers -1618 -1969 -1995 | 15 s
+2026-11-23 17:49:35       912 chaînes par clé | meilleur par clé : médiane -2429, trois premiers -1618 -1969 -1995 | 16 s
+2026-11-23 17:49:35       960 chaînes par clé | meilleur par clé : médiane -2429, trois premiers -1618 -1969 -1995 | 17 s
+2026-11-23 17:49:36      1008 chaînes par clé | meilleur par clé : médiane -2429, trois premiers -1618 -1969 -1995 | 18 s
+2026-11-23 17:49:37      1056 chaînes par clé | meilleur par clé : médiane -2428, trois premiers -1618 -1969 -1995 | 19 s
+2026-11-23 17:49:38      1104 chaînes par clé | meilleur par clé : médiane -2428, trois premiers -1618 -1969 -1995 | 20 s
+2026-11-23 17:49:39      1152 chaînes par clé | meilleur par clé : médiane -2428, trois premiers -1618 -1969 -1995 | 20 s
+2026-11-23 17:49:40      1200 chaînes par clé | meilleur par clé : médiane -2428, trois premiers -1618 -1969 -1995 | 21 s
+2026-11-23 17:49:41      1248 chaînes par clé | meilleur par clé : médiane -2427, trois premiers -1618 -1969 -1995 | 22 s
+2026-11-23 17:49:41      1296 chaînes par clé | meilleur par clé : médiane -2427, trois premiers -1618 -1969 -1995 | 23 s
+2026-11-23 17:49:42      1344 chaînes par clé | meilleur par clé : médiane -2426, trois premiers -1618 -1969 -1995 | 24 s
+2026-11-23 17:49:43      1392 chaînes par clé | meilleur par clé : médiane -2426, trois premiers -1618 -1969 -1995 | 25 s
+2026-11-23 17:49:44      1440 chaînes par clé | meilleur par clé : médiane -2426, trois premiers -1618 -1969 -1995 | 26 s
+2026-11-23 17:49:45      1488 chaînes par clé | meilleur par clé : médiane -2426, trois premiers -1618 -1969 -1995 | 26 s
+2026-11-23 17:49:46      1536 chaînes par clé | meilleur par clé : médiane -2426, trois premiers -1618 -1969 -1995 | 27 s
+2026-11-23 17:49:46   étape A : meilleur -1618 (clé k1=6 k2=10) ; médiane des clés -2426 ; écart 807
+2026-11-23 17:49:46   contrôle : runes justes à une affine près 29 / 29 ; clé juste : True
+2026-11-23 17:49:54     clé position 3 : 14 (score -4107, second -6235)
+2026-11-23 17:50:02     clé position 4 : 12 (score -13284, second -20576)
+2026-11-23 17:50:02   étape B : clé [0, 6, 10, 14, 12, 0]
+2026-11-23 17:50:02   début déchiffré : STAFF WHOM ?? HIS ???????? ???????? ??????? WENT ?????? ?? THE FACE NOT ??????? THAT ??????? WAS ?? BLAME FOR THE ??????? BUT ??????? ?? WAS ?? ?????? ?? ?????????? ?????????? FOR AND ?? CILL HIS WRATH ?? ????????? AND
+2026-11-23 17:50:02   clair réel : STAFF WHOM HE HAD SUMMONED APPEARED CUTUSOU WENT PURPLE IN THE FACE NOT BECAUSE THAT OFFICER WAS TO BLAME FOR THE MISTACE BUT BECAUSE HE WAS AN OBJECT OF SUFFICIENT IMPORTANCE FOR HIM TO UENT HIS WRATH ON TREMBLING AND
+2026-11-23 17:50:02 CONTRÔLE planté 3 (orthographe L)
+2026-11-23 17:50:03        48 chaînes par clé | meilleur par clé : médiane -2831, trois premiers -1704 -2178 -2647 | 1 s
+2026-11-23 17:50:04        96 chaînes par clé | meilleur par clé : médiane -2823, trois premiers -1704 -2089 -2146 | 2 s
+2026-11-23 17:50:05       144 chaînes par clé | meilleur par clé : médiane -2821, trois premiers -1704 -2089 -2146 | 3 s
+2026-11-23 17:50:06       192 chaînes par clé | meilleur par clé : médiane -2818, trois premiers -1704 -2089 -2146 | 4 s
+2026-11-23 17:50:07       240 chaînes par clé | meilleur par clé : médiane -2816, trois premiers -1704 -2089 -2146 | 5 s
+2026-11-23 17:50:08       288 chaînes par clé | meilleur par clé : médiane -2814, trois premiers -1704 -1984 -2089 | 7 s
+2026-11-23 17:50:09       336 chaînes par clé | meilleur par clé : médiane -2814, trois premiers -1704 -1984 -2089 | 8 s
+2026-11-23 17:50:10       384 chaînes par clé | meilleur par clé : médiane -2813, trois premiers -1704 -1984 -2089 | 9 s
+2026-11-23 17:50:12       432 chaînes par clé | meilleur par clé : médiane -2812, trois premiers -1704 -1984 -2089 | 10 s
+2026-11-23 17:50:13       480 chaînes par clé | meilleur par clé : médiane -2812, trois premiers -1704 -1984 -2089 | 11 s
+2026-11-23 17:50:14       528 chaînes par clé | meilleur par clé : médiane -2811, trois premiers -1704 -1984 -2089 | 12 s
+2026-11-23 17:50:15       576 chaînes par clé | meilleur par clé : médiane -2811, trois premiers -1704 -1984 -2089 | 13 s
+2026-11-23 17:50:16       624 chaînes par clé | meilleur par clé : médiane -2810, trois premiers -1704 -1984 -2089 | 14 s
+2026-11-23 17:50:17       672 chaînes par clé | meilleur par clé : médiane -2810, trois premiers -1704 -1984 -2089 | 15 s
+2026-11-23 17:50:18       720 chaînes par clé | meilleur par clé : médiane -2809, trois premiers -1704 -1984 -2089 | 16 s
+2026-11-23 17:50:19       768 chaînes par clé | meilleur par clé : médiane -2808, trois premiers -1704 -1984 -2089 | 17 s
+2026-11-23 17:50:20       816 chaînes par clé | meilleur par clé : médiane -2808, trois premiers -1704 -1984 -2089 | 18 s
+2026-11-23 17:50:21       864 chaînes par clé | meilleur par clé : médiane -2808, trois premiers -1704 -1984 -2089 | 19 s
+2026-11-23 17:50:22       912 chaînes par clé | meilleur par clé : médiane -2807, trois premiers -1704 -1984 -2089 | 20 s
+2026-11-23 17:50:23       960 chaînes par clé | meilleur par clé : médiane -2807, trois premiers -1704 -1984 -2089 | 21 s
+2026-11-23 17:50:24      1008 chaînes par clé | meilleur par clé : médiane -2806, trois premiers -1704 -1984 -2089 | 22 s
+2026-11-23 17:50:25      1056 chaînes par clé | meilleur par clé : médiane -2806, trois premiers -1704 -1984 -2089 | 23 s
+2026-11-23 17:50:26      1104 chaînes par clé | meilleur par clé : médiane -2806, trois premiers -1704 -1984 -2089 | 24 s
+2026-11-23 17:50:27      1152 chaînes par clé | meilleur par clé : médiane -2806, trois premiers -1704 -1984 -2089 | 25 s
+2026-11-23 17:50:28      1200 chaînes par clé | meilleur par clé : médiane -2805, trois premiers -1704 -1984 -2089 | 26 s
+2026-11-23 17:50:29      1248 chaînes par clé | meilleur par clé : médiane -2805, trois premiers -1704 -1984 -2089 | 27 s
+2026-11-23 17:50:30      1296 chaînes par clé | meilleur par clé : médiane -2805, trois premiers -1704 -1984 -2089 | 28 s
+2026-11-23 17:50:31      1344 chaînes par clé | meilleur par clé : médiane -2805, trois premiers -1704 -1984 -2089 | 29 s
+2026-11-23 17:50:32      1392 chaînes par clé | meilleur par clé : médiane -2804, trois premiers -1704 -1984 -2089 | 30 s
+2026-11-23 17:50:33      1440 chaînes par clé | meilleur par clé : médiane -2804, trois premiers -1704 -1984 -2089 | 31 s
+2026-11-23 17:50:34      1488 chaînes par clé | meilleur par clé : médiane -2804, trois premiers -1704 -1984 -2089 | 32 s
+2026-11-23 17:50:35      1536 chaînes par clé | meilleur par clé : médiane -2804, trois premiers -1704 -1984 -2089 | 33 s
+2026-11-23 17:50:35   étape A : meilleur -1704 (clé k1=16 k2=0) ; médiane des clés -2804 ; écart 1100
+2026-11-23 17:50:35   contrôle : runes justes à une affine près 29 / 29 ; clé juste : True
+2026-11-23 17:50:43     clé position 3 : 5 (score -4025, second -5809)
+2026-11-23 17:50:51     clé position 4 : 0 (score -12984, second -19505)
+2026-11-23 17:50:51   étape B : clé [0, 16, 0, 5, 0, 0]
+2026-11-23 17:50:51   début déchiffré : ?????? ALL WITH ? LOOC ?? THE ?????? ?? THE ??????? ??????? HIS ???????? ??????? ?? STICC AND BALL THE BALL ??????????? THE ??????????? ????? AND THE STICC ?? HIS OTHER HAND ? ??????? ?????? ?? HIS NOT CLEAR WHAT
+2026-11-23 17:50:51   clair réel : HEADED BOY WITH A LOOC OF THE CHRIST IN THE SISTINE MADONNA WAS DEPICTED PLAYING AT STICC AND BALL THE BALL REPRESENTED THE TERRESTRIAL GLOBE AND THE STICC IN HIS OTHER HAND A SCEPTER THOUGH IT WAS NOT CLEAR WHAT
+2026-11-23 17:51:10 CONTRÔLE planté 0 (orthographe T)
+2026-11-23 17:51:11        48 chaînes par clé | meilleur par clé : médiane -2809, trois premiers -2370 -2653 -2663 | 1 s
+2026-11-23 17:51:12        96 chaînes par clé | meilleur par clé : médiane -2804, trois premiers -2370 -2650 -2653 | 2 s
+2026-11-23 17:51:13       144 chaînes par clé | meilleur par clé : médiane -2801, trois premiers -2370 -2639 -2650 | 3 s
+2026-11-23 17:51:14       192 chaînes par clé | meilleur par clé : médiane -2800, trois premiers -2370 -2639 -2650 | 4 s
+2026-11-23 17:51:15       240 chaînes par clé | meilleur par clé : médiane -2797, trois premiers -2370 -2639 -2650 | 5 s
+2026-11-23 17:51:16       288 chaînes par clé | meilleur par clé : médiane -2795, trois premiers -2370 -2639 -2650 | 6 s
+2026-11-23 17:51:17       336 chaînes par clé | meilleur par clé : médiane -2794, trois premiers -2228 -2639 -2650 | 7 s
+2026-11-23 17:51:18       384 chaînes par clé | meilleur par clé : médiane -2793, trois premiers -2228 -2639 -2650 | 8 s
+2026-11-23 17:51:19       432 chaînes par clé | meilleur par clé : médiane -2792, trois premiers -2228 -2639 -2650 | 9 s
+2026-11-23 17:51:20       480 chaînes par clé | meilleur par clé : médiane -2791, trois premiers -2228 -2423 -2639 | 10 s
+2026-11-23 17:51:21       528 chaînes par clé | meilleur par clé : médiane -2791, trois premiers -2228 -2423 -2639 | 11 s
+2026-11-23 17:51:22       576 chaînes par clé | meilleur par clé : médiane -2791, trois premiers -2228 -2423 -2639 | 12 s
+2026-11-23 17:51:23       624 chaînes par clé | meilleur par clé : médiane -2790, trois premiers -2228 -2423 -2639 | 13 s
+2026-11-23 17:51:24       672 chaînes par clé | meilleur par clé : médiane -2790, trois premiers -2228 -2423 -2637 | 14 s
+2026-11-23 17:51:25       720 chaînes par clé | meilleur par clé : médiane -2790, trois premiers -1957 -2423 -2637 | 15 s
+2026-11-23 17:51:26       768 chaînes par clé | meilleur par clé : médiane -2789, trois premiers -1957 -2423 -2637 | 16 s
+2026-11-23 17:51:27       816 chaînes par clé | meilleur par clé : médiane -2789, trois premiers -1957 -2423 -2637 | 17 s
+2026-11-23 17:51:28       864 chaînes par clé | meilleur par clé : médiane -2788, trois premiers -1957 -2423 -2637 | 18 s
+2026-11-23 17:51:29       912 chaînes par clé | meilleur par clé : médiane -2788, trois premiers -1957 -2423 -2637 | 19 s
+2026-11-23 17:51:29       960 chaînes par clé | meilleur par clé : médiane -2787, trois premiers -1957 -2423 -2637 | 20 s
+2026-11-23 17:51:30      1008 chaînes par clé | meilleur par clé : médiane -2787, trois premiers -1957 -2423 -2637 | 20 s
+2026-11-23 17:51:31      1056 chaînes par clé | meilleur par clé : médiane -2787, trois premiers -1957 -2423 -2637 | 21 s
+2026-11-23 17:51:32      1104 chaînes par clé | meilleur par clé : médiane -2786, trois premiers -1957 -2423 -2637 | 22 s
+2026-11-23 17:51:33      1152 chaînes par clé | meilleur par clé : médiane -2786, trois premiers -1957 -2423 -2637 | 23 s
+2026-11-23 17:51:34      1200 chaînes par clé | meilleur par clé : médiane -2786, trois premiers -1957 -2423 -2637 | 24 s
+2026-11-23 17:51:35      1248 chaînes par clé | meilleur par clé : médiane -2786, trois premiers -1957 -2423 -2637 | 25 s
+2026-11-23 17:51:36      1296 chaînes par clé | meilleur par clé : médiane -2786, trois premiers -1957 -2423 -2637 | 26 s
+2026-11-23 17:51:37      1344 chaînes par clé | meilleur par clé : médiane -2786, trois premiers -1957 -2423 -2637 | 27 s
+2026-11-23 17:51:38      1392 chaînes par clé | meilleur par clé : médiane -2786, trois premiers -1957 -2423 -2637 | 28 s
+2026-11-23 17:51:39      1440 chaînes par clé | meilleur par clé : médiane -2786, trois premiers -1957 -2423 -2637 | 29 s
+2026-11-23 17:51:40      1488 chaînes par clé | meilleur par clé : médiane -2786, trois premiers -1957 -2423 -2637 | 30 s
+2026-11-23 17:51:41      1536 chaînes par clé | meilleur par clé : médiane -2786, trois premiers -1957 -2423 -2637 | 31 s
+2026-11-23 17:51:41   étape A : meilleur -1957 (clé k1=21 k2=26) ; médiane des clés -2786 ; écart 829
+2026-11-23 17:51:41   contrôle : runes justes à une affine près 29 / 29 ; clé juste : True
+2026-11-23 17:51:50     clé position 3 : 25 (score -4669, second -6887)
+2026-11-23 17:51:58     clé position 4 : 10 (score -12472, second -19096)
+2026-11-23 17:51:58   étape B : clé [0, 21, 26, 25, 10, 0]
+2026-11-23 17:51:58   début déchiffré : ? ???????? ??????? SHE WENT ?? ??????? HER USUAL ??????? LOOC ANNA ?????????? SHE ADDED ?? HER ???????? SHE WHAT ? MEN FOR CARDS ?? OUT HAS ??????? ?? ?????? ??????? THE ???????? AND WAS ????????? WITH HER DRESS ???????
+2026-11-23 17:51:58   clair réel : T REMEMBER ANYTHING SHE WENT ON REPEATING HER USUAL PHRASES LOOC ANNA TIMOFEEUNA SHE ADDED TO HER COMPANION SEE WHAT A BOX FOR CARDS MY SON HAS BROUGHT US BELOUA ADMIRED THE PRESENTS AND WAS DELIGHTED WITH HER DRESS MATERIOL
+2026-11-23 17:51:58 CONTRÔLE planté 1 (orthographe T)
+2026-11-23 17:51:59        48 chaînes par clé | meilleur par clé : médiane -2755, trois premiers -2178 -2181 -2186 | 1 s
+2026-11-23 17:52:00        96 chaînes par clé | meilleur par clé : médiane -2749, trois premiers -2177 -2180 -2181 | 2 s
+2026-11-23 17:52:01       144 chaînes par clé | meilleur par clé : médiane -2747, trois premiers -2164 -2166 -2180 | 3 s
+2026-11-23 17:52:02       192 chaînes par clé | meilleur par clé : médiane -2745, trois premiers -2164 -2166 -2179 | 4 s
+2026-11-23 17:52:03       240 chaînes par clé | meilleur par clé : médiane -2744, trois premiers -2164 -2166 -2179 | 5 s
+2026-11-23 17:52:04       288 chaînes par clé | meilleur par clé : médiane -2739, trois premiers -2164 -2166 -2179 | 6 s
+2026-11-23 17:52:04       336 chaînes par clé | meilleur par clé : médiane -2739, trois premiers -2164 -2166 -2175 | 6 s
+2026-11-23 17:52:05       384 chaînes par clé | meilleur par clé : médiane -2738, trois premiers -2164 -2166 -2175 | 7 s
+2026-11-23 17:52:06       432 chaînes par clé | meilleur par clé : médiane -2738, trois premiers -2164 -2166 -2175 | 8 s
+2026-11-23 17:52:07       480 chaînes par clé | meilleur par clé : médiane -2738, trois premiers -2164 -2166 -2175 | 9 s
+2026-11-23 17:52:08       528 chaînes par clé | meilleur par clé : médiane -2738, trois premiers -2164 -2166 -2175 | 10 s
+2026-11-23 17:52:09       576 chaînes par clé | meilleur par clé : médiane -2738, trois premiers -2164 -2166 -2175 | 11 s
+2026-11-23 17:52:10       624 chaînes par clé | meilleur par clé : médiane -2738, trois premiers -2164 -2166 -2175 | 12 s
+2026-11-23 17:52:11       672 chaînes par clé | meilleur par clé : médiane -2736, trois premiers -2164 -2166 -2175 | 12 s
+2026-11-23 17:52:11       720 chaînes par clé | meilleur par clé : médiane -2736, trois premiers -2164 -2166 -2175 | 13 s
+2026-11-23 17:52:12       768 chaînes par clé | meilleur par clé : médiane -2736, trois premiers -2164 -2166 -2175 | 14 s
+2026-11-23 17:52:13       816 chaînes par clé | meilleur par clé : médiane -2736, trois premiers -2164 -2166 -2175 | 15 s
+2026-11-23 17:52:14       864 chaînes par clé | meilleur par clé : médiane -2736, trois premiers -2164 -2166 -2175 | 16 s
+2026-11-23 17:52:15       912 chaînes par clé | meilleur par clé : médiane -2736, trois premiers -2164 -2166 -2175 | 17 s
+2026-11-23 17:52:16       960 chaînes par clé | meilleur par clé : médiane -2735, trois premiers -2164 -2166 -2175 | 18 s
+2026-11-23 17:52:17      1008 chaînes par clé | meilleur par clé : médiane -2735, trois premiers -2164 -2166 -2175 | 19 s
+2026-11-23 17:52:17      1056 chaînes par clé | meilleur par clé : médiane -2735, trois premiers -2164 -2166 -2175 | 19 s
+2026-11-23 17:52:18      1104 chaînes par clé | meilleur par clé : médiane -2734, trois premiers -2164 -2166 -2175 | 20 s
+2026-11-23 17:52:19      1152 chaînes par clé | meilleur par clé : médiane -2734, trois premiers -2164 -2166 -2175 | 21 s
+2026-11-23 17:52:20      1200 chaînes par clé | meilleur par clé : médiane -2734, trois premiers -2164 -2166 -2170 | 22 s
+2026-11-23 17:52:21      1248 chaînes par clé | meilleur par clé : médiane -2734, trois premiers -2164 -2166 -2170 | 23 s
+2026-11-23 17:52:22      1296 chaînes par clé | meilleur par clé : médiane -2734, trois premiers -2164 -2166 -2170 | 24 s
+2026-11-23 17:52:23      1344 chaînes par clé | meilleur par clé : médiane -2734, trois premiers -2164 -2166 -2170 | 25 s
+2026-11-23 17:52:23      1392 chaînes par clé | meilleur par clé : médiane -2734, trois premiers -2164 -2166 -2170 | 25 s
+2026-11-23 17:52:24      1440 chaînes par clé | meilleur par clé : médiane -2734, trois premiers -2164 -2166 -2170 | 26 s
+2026-11-23 17:52:25      1488 chaînes par clé | meilleur par clé : médiane -2731, trois premiers -2164 -2166 -2170 | 27 s
+2026-11-23 17:52:26      1536 chaînes par clé | meilleur par clé : médiane -2731, trois premiers -1804 -2164 -2170 | 28 s
+2026-11-23 17:52:26   étape A : meilleur -1804 (clé k1=2 k2=21) ; médiane des clés -2731 ; écart 928
+2026-11-23 17:52:26   contrôle : runes justes à une affine près 29 / 29 ; clé juste : True
+2026-11-23 17:52:34     clé position 3 : 26 (score -4552, second -6549)
+2026-11-23 17:52:43     clé position 4 : 18 (score -13478, second -19728)
+2026-11-23 17:52:43   étape B : clé [0, 2, 21, 26, 18, 0]
+2026-11-23 17:52:43   début déchiffré : ????????? AND WAS ONLY ?? ALL ?? CERTAIN PEOPLE WHO FORMED PART ?? THAT ???????????? AND UNDER PRETEXT ?? ????????? ORDER ?????? MOSCOW ?? SAUED THEIR ONE ???????? FROM BEING ?????? WITH REGARD ?? RELIGION ?? ?? WHICH ?? ?????
+2026-11-23 17:52:43   clair réel : ROBBERIES AND WAS ONLY OF USE TO CERTAIN PEOPLE WHO FORMED PART OF THAT MUNICIPALITY AND UNDER PRETEXT OF PRESERUING ORDER LOOTED MOSCOW OR SAUED THEIR OWN PROPERTY FROM BEING LOOTED WITH REGARD TO RELIGION AS TO WHICH IN EGYPT
+2026-11-23 17:52:43 CONTRÔLE planté 2 (orthographe T)
+2026-11-23 17:52:44        48 chaînes par clé | meilleur par clé : médiane -2443, trois premiers -2307 -2311 -2313 | 1 s
+2026-11-23 17:52:47       192 chaînes par clé | meilleur par clé : médiane -2433, trois premiers -1649 -2299 -2303 | 4 s
+2026-11-23 17:52:47       240 chaînes par clé | meilleur par clé : médiane -2430, trois premiers -1649 -2298 -2299 | 4 s
+2026-11-23 17:52:48       288 chaînes par clé | meilleur par clé : médiane -2429, trois premiers -1649 -2298 -2299 | 5 s
+2026-11-23 17:52:49       336 chaînes par clé | meilleur par clé : médiane -2428, trois premiers -1649 -2298 -2299 | 6 s
+2026-11-23 17:52:50       384 chaînes par clé | meilleur par clé : médiane -2427, trois premiers -1649 -2298 -2299 | 7 s
+2026-11-23 17:52:51       432 chaînes par clé | meilleur par clé : médiane -2427, trois premiers -1649 -2298 -2299 | 8 s
+2026-11-23 17:52:52       480 chaînes par clé | meilleur par clé : médiane -2426, trois premiers -1649 -2298 -2299 | 9 s
+2026-11-23 17:52:53       528 chaînes par clé | meilleur par clé : médiane -2426, trois premiers -1649 -2298 -2299 | 10 s
+2026-11-23 17:52:53       576 chaînes par clé | meilleur par clé : médiane -2426, trois premiers -1649 -2298 -2299 | 10 s
+2026-11-23 17:52:54       624 chaînes par clé | meilleur par clé : médiane -2425, trois premiers -1649 -2295 -2296 | 11 s
+2026-11-23 17:52:55       672 chaînes par clé | meilleur par clé : médiane -2425, trois premiers -1649 -2295 -2296 | 12 s
+2026-11-23 17:52:56       720 chaînes par clé | meilleur par clé : médiane -2424, trois premiers -1649 -2295 -2296 | 13 s
+2026-11-23 17:52:57       768 chaînes par clé | meilleur par clé : médiane -2424, trois premiers -1649 -2274 -2295 | 14 s
+2026-11-23 17:52:58       816 chaînes par clé | meilleur par clé : médiane -2423, trois premiers -1649 -2274 -2291 | 15 s
+2026-11-23 17:52:59       864 chaînes par clé | meilleur par clé : médiane -2422, trois premiers -1649 -2274 -2291 | 16 s
+2026-11-23 17:52:59       912 chaînes par clé | meilleur par clé : médiane -2422, trois premiers -1649 -2274 -2290 | 16 s
+2026-11-23 17:53:00       960 chaînes par clé | meilleur par clé : médiane -2422, trois premiers -1649 -2274 -2290 | 17 s
+2026-11-23 17:53:01      1008 chaînes par clé | meilleur par clé : médiane -2422, trois premiers -1649 -2274 -2290 | 18 s
+2026-11-23 17:53:02      1056 chaînes par clé | meilleur par clé : médiane -2422, trois premiers -1649 -2274 -2290 | 19 s
+2026-11-23 17:53:03      1104 chaînes par clé | meilleur par clé : médiane -2422, trois premiers -1649 -2274 -2290 | 20 s
+2026-11-23 17:53:04      1152 chaînes par clé | meilleur par clé : médiane -2422, trois premiers -1649 -2274 -2290 | 21 s
+2026-11-23 17:53:04      1200 chaînes par clé | meilleur par clé : médiane -2422, trois premiers -1649 -2274 -2290 | 21 s
+2026-11-23 17:53:05      1248 chaînes par clé | meilleur par clé : médiane -2421, trois premiers -1649 -2274 -2290 | 22 s
+2026-11-23 17:53:06      1296 chaînes par clé | meilleur par clé : médiane -2421, trois premiers -1649 -2274 -2290 | 23 s
+2026-11-23 17:53:07      1344 chaînes par clé | meilleur par clé : médiane -2421, trois premiers -1649 -2274 -2290 | 24 s
+2026-11-23 17:53:08      1392 chaînes par clé | meilleur par clé : médiane -2421, trois premiers -1649 -2274 -2290 | 25 s
+2026-11-23 17:53:09      1440 chaînes par clé | meilleur par clé : médiane -2420, trois premiers -1649 -2274 -2290 | 26 s
+2026-11-23 17:53:10      1488 chaînes par clé | meilleur par clé : médiane -2420, trois premiers -1649 -2274 -2290 | 26 s
+2026-11-23 17:53:10      1536 chaînes par clé | meilleur par clé : médiane -2420, trois premiers -1649 -2274 -2290 | 27 s
+2026-11-23 17:53:10   étape A : meilleur -1649 (clé k1=6 k2=10) ; médiane des clés -2420 ; écart 772
+2026-11-23 17:53:10   contrôle : runes justes à une affine près 29 / 29 ; clé juste : True
+2026-11-23 17:53:19     clé position 3 : 14 (score -4269, second -6416)
+2026-11-23 17:53:27     clé position 4 : 12 (score -13219, second -20275)
+2026-11-23 17:53:27   étape B : clé [0, 6, 10, 14, 12, 0]
+2026-11-23 17:53:27   début déchiffré : STAFF WHOM ?? HIS ???????? ??????? ??????? WENT ?????? ?? THE FACE NOT ??????? THAT ??????? WAS ?? BLAME FOR THE ??????? BUT ??????? ?? WAS ?? ?????? ?? ?????????? ?????????? FOR AND ?? CILL HIS WRATH ?? ???????? AND
+2026-11-23 17:53:27   clair réel : STAFF WHOM HE HAD SUMMONED APPEARED CUTUSOU WENT PURPLE IN THE FACE NOT BECAUSE THAT OFFICER WAS TO BLAME FOR THE MISTACE BUT BECAUSE HE WAS AN OBJECT OF SUFFICIENT IMPORTANCE FOR HIM TO UENT HIS WRATH ON TREMBLING AND
+2026-11-23 17:53:27 CONTRÔLE planté 3 (orthographe T)
+2026-11-23 17:53:28        48 chaînes par clé | meilleur par clé : médiane -2861, trois premiers -1794 -2042 -2422 | 1 s
+2026-11-23 17:53:29        96 chaînes par clé | meilleur par clé : médiane -2856, trois premiers -1794 -2042 -2422 | 2 s
+2026-11-23 17:53:30       144 chaînes par clé | meilleur par clé : médiane -2852, trois premiers -1794 -2042 -2422 | 3 s
+2026-11-23 17:53:31       192 chaînes par clé | meilleur par clé : médiane -2851, trois premiers -1794 -2042 -2422 | 4 s
+2026-11-23 17:53:32       240 chaînes par clé | meilleur par clé : médiane -2848, trois premiers -1794 -2042 -2422 | 5 s
+2026-11-23 17:53:33       288 chaînes par clé | meilleur par clé : médiane -2847, trois premiers -1794 -2042 -2252 | 6 s
+2026-11-23 17:53:35       336 chaînes par clé | meilleur par clé : médiane -2846, trois premiers -1794 -2042 -2252 | 7 s
+2026-11-23 17:53:36       384 chaînes par clé | meilleur par clé : médiane -2846, trois premiers -1794 -2042 -2252 | 8 s
+2026-11-23 17:53:37       432 chaînes par clé | meilleur par clé : médiane -2845, trois premiers -1794 -2042 -2252 | 9 s
+2026-11-23 17:53:38       480 chaînes par clé | meilleur par clé : médiane -2844, trois premiers -1794 -2042 -2252 | 10 s
+2026-11-23 17:53:39       528 chaînes par clé | meilleur par clé : médiane -2842, trois premiers -1794 -2042 -2252 | 11 s
+2026-11-23 17:53:40       576 chaînes par clé | meilleur par clé : médiane -2842, trois premiers -1794 -2042 -2252 | 12 s
+2026-11-23 17:53:41       624 chaînes par clé | meilleur par clé : médiane -2842, trois premiers -1794 -2042 -2252 | 14 s
+2026-11-23 17:53:42       672 chaînes par clé | meilleur par clé : médiane -2841, trois premiers -1794 -2042 -2252 | 15 s
+2026-11-23 17:53:43       720 chaînes par clé | meilleur par clé : médiane -2841, trois premiers -1794 -2042 -2252 | 16 s
+2026-11-23 17:53:44       768 chaînes par clé | meilleur par clé : médiane -2841, trois premiers -1794 -2042 -2246 | 17 s
+2026-11-23 17:53:45       816 chaînes par clé | meilleur par clé : médiane -2840, trois premiers -1794 -2042 -2246 | 18 s
+2026-11-23 17:53:46       864 chaînes par clé | meilleur par clé : médiane -2839, trois premiers -1794 -2042 -2238 | 19 s
+2026-11-23 17:53:47       912 chaînes par clé | meilleur par clé : médiane -2839, trois premiers -1794 -2042 -2238 | 20 s
+2026-11-23 17:53:48       960 chaînes par clé | meilleur par clé : médiane -2838, trois premiers -1794 -2042 -2238 | 21 s
+2026-11-23 17:53:49      1008 chaînes par clé | meilleur par clé : médiane -2838, trois premiers -1794 -2042 -2238 | 22 s
+2026-11-23 17:53:50      1056 chaînes par clé | meilleur par clé : médiane -2838, trois premiers -1794 -2042 -2238 | 23 s
+2026-11-23 17:53:51      1104 chaînes par clé | meilleur par clé : médiane -2838, trois premiers -1794 -2042 -2238 | 24 s
+2026-11-23 17:53:52      1152 chaînes par clé | meilleur par clé : médiane -2838, trois premiers -1794 -2042 -2238 | 25 s
+2026-11-23 17:53:53      1200 chaînes par clé | meilleur par clé : médiane -2838, trois premiers -1794 -2042 -2238 | 26 s
+2026-11-23 17:53:54      1248 chaînes par clé | meilleur par clé : médiane -2838, trois premiers -1794 -2042 -2238 | 27 s
+2026-11-23 17:53:55      1296 chaînes par clé | meilleur par clé : médiane -2838, trois premiers -1794 -2042 -2238 | 28 s
+2026-11-23 17:53:56      1344 chaînes par clé | meilleur par clé : médiane -2837, trois premiers -1794 -2042 -2238 | 29 s
+2026-11-23 17:53:57      1392 chaînes par clé | meilleur par clé : médiane -2837, trois premiers -1794 -2042 -2238 | 30 s
+2026-11-23 17:53:58      1440 chaînes par clé | meilleur par clé : médiane -2836, trois premiers -1794 -2042 -2238 | 31 s
+2026-11-23 17:53:59      1488 chaînes par clé | meilleur par clé : médiane -2836, trois premiers -1794 -2042 -2238 | 32 s
+2026-11-23 17:54:00      1536 chaînes par clé | meilleur par clé : médiane -2836, trois premiers -1794 -2042 -2238 | 33 s
+2026-11-23 17:54:00   étape A : meilleur -1794 (clé k1=16 k2=0) ; médiane des clés -2836 ; écart 1042
+2026-11-23 17:54:00   contrôle : runes justes à une affine près 29 / 29 ; clé juste : True
+2026-11-23 17:54:08     clé position 3 : 5 (score -4174, second -5875)
+2026-11-23 17:54:17     clé position 4 : 0 (score -12917, second -19255)
+2026-11-23 17:54:17   étape B : clé [0, 16, 0, 5, 0, 0]
+2026-11-23 17:54:17   début déchiffré : ADDED ALL WITH ? LOOC ?? THE ?????? ?? THE ??????? ??????? HIS ???????? ?????? ?? STICC AND BALL THE BALL ??????????? THE ?????????? ????? AND THE STICC ?? HIS OTHER HAND ? ??????? ?????? ?? HIS NOT FINE WHAT
+2026-11-23 17:54:17   clair réel : HEADED BOY WITH A LOOC OF THE CHRIST IN THE SISTINE MADONNA WAS DEPICTED PLAYING AT STICC AND BALL THE BALL REPRESENTED THE TERRESTRIOL GLOBE AND THE STICC IN HIS OTHER HAND A SCEPTER THOUGH IT WAS NOT CLEAR WHAT
+2026-11-23 17:54:30 CONTRÔLE planté 0 (orthographe A)
+2026-11-23 17:54:32        48 chaînes par clé | meilleur par clé : médiane -2834, trois premiers -2403 -2416 -2417 | 1 s
+2026-11-23 17:54:32        96 chaînes par clé | meilleur par clé : médiane -2832, trois premiers -1986 -2399 -2416 | 2 s
+2026-11-23 17:54:33       144 chaînes par clé | meilleur par clé : médiane -2829, trois premiers -1986 -2399 -2414 | 3 s
+2026-11-23 17:54:34       192 chaînes par clé | meilleur par clé : médiane -2827, trois premiers -1986 -2399 -2409 | 4 s
+2026-11-23 17:54:35       240 chaînes par clé | meilleur par clé : médiane -2824, trois premiers -1986 -2398 -2409 | 4 s
+2026-11-23 17:54:36       288 chaînes par clé | meilleur par clé : médiane -2824, trois premiers -1986 -2398 -2409 | 5 s
+2026-11-23 17:54:37       336 chaînes par clé | meilleur par clé : médiane -2823, trois premiers -1986 -2396 -2409 | 6 s
+2026-11-23 17:54:38       384 chaînes par clé | meilleur par clé : médiane -2821, trois premiers -1986 -2396 -2409 | 7 s
+2026-11-23 17:54:39       432 chaînes par clé | meilleur par clé : médiane -2821, trois premiers -1986 -2392 -2399 | 8 s
+2026-11-23 17:54:39       480 chaînes par clé | meilleur par clé : médiane -2821, trois premiers -1986 -2392 -2399 | 9 s
+2026-11-23 17:54:40       528 chaînes par clé | meilleur par clé : médiane -2817, trois premiers -1986 -2392 -2399 | 10 s
+2026-11-23 17:54:41       576 chaînes par clé | meilleur par clé : médiane -2817, trois premiers -1986 -2392 -2399 | 11 s
+2026-11-23 17:54:42       624 chaînes par clé | meilleur par clé : médiane -2815, trois premiers -1986 -2392 -2399 | 12 s
+2026-11-23 17:54:43       672 chaînes par clé | meilleur par clé : médiane -2815, trois premiers -1986 -2392 -2399 | 12 s
+2026-11-23 17:54:44       720 chaînes par clé | meilleur par clé : médiane -2815, trois premiers -1986 -2392 -2399 | 13 s
+2026-11-23 17:54:45       768 chaînes par clé | meilleur par clé : médiane -2815, trois premiers -1986 -2392 -2399 | 14 s
+2026-11-23 17:54:46       816 chaînes par clé | meilleur par clé : médiane -2814, trois premiers -1986 -2392 -2399 | 15 s
+2026-11-23 17:54:47       864 chaînes par clé | meilleur par clé : médiane -2814, trois premiers -1986 -2392 -2399 | 16 s
+2026-11-23 17:54:47       912 chaînes par clé | meilleur par clé : médiane -2814, trois premiers -1986 -2385 -2399 | 17 s
+2026-11-23 17:54:48       960 chaînes par clé | meilleur par clé : médiane -2814, trois premiers -1986 -2385 -2399 | 18 s
+2026-11-23 17:54:49      1008 chaînes par clé | meilleur par clé : médiane -2814, trois premiers -1986 -2385 -2399 | 19 s
+2026-11-23 17:54:50      1056 chaînes par clé | meilleur par clé : médiane -2814, trois premiers -1986 -2385 -2399 | 20 s
+2026-11-23 17:54:51      1104 chaînes par clé | meilleur par clé : médiane -2814, trois premiers -1986 -2385 -2399 | 20 s
+2026-11-23 17:54:52      1152 chaînes par clé | meilleur par clé : médiane -2814, trois premiers -1986 -2385 -2399 | 21 s
+2026-11-23 17:54:53      1200 chaînes par clé | meilleur par clé : médiane -2813, trois premiers -1986 -2380 -2399 | 22 s
+2026-11-23 17:54:54      1248 chaînes par clé | meilleur par clé : médiane -2813, trois premiers -1986 -2380 -2399 | 23 s
+2026-11-23 17:54:55      1296 chaînes par clé | meilleur par clé : médiane -2813, trois premiers -1986 -2380 -2399 | 24 s
+2026-11-23 17:54:55      1344 chaînes par clé | meilleur par clé : médiane -2811, trois premiers -1986 -2380 -2399 | 25 s
+2026-11-23 17:54:56      1392 chaînes par clé | meilleur par clé : médiane -2811, trois premiers -1986 -2380 -2399 | 26 s
+2026-11-23 17:54:57      1440 chaînes par clé | meilleur par clé : médiane -2811, trois premiers -1986 -2380 -2399 | 27 s
+2026-11-23 17:54:58      1488 chaînes par clé | meilleur par clé : médiane -2811, trois premiers -1986 -2380 -2399 | 28 s
+2026-11-23 17:54:59      1536 chaînes par clé | meilleur par clé : médiane -2811, trois premiers -1986 -2380 -2399 | 28 s
+2026-11-23 17:54:59   étape A : meilleur -1986 (clé k1=21 k2=26) ; médiane des clés -2811 ; écart 825
+2026-11-23 17:54:59   contrôle : runes justes à une affine près 29 / 29 ; clé juste : True
+2026-11-23 17:55:07     clé position 3 : 25 (score -4555, second -6868)
+2026-11-23 17:55:15     clé position 4 : 10 (score -12594, second -19012)
+2026-11-23 17:55:15   étape B : clé [0, 21, 26, 25, 10, 0]
+2026-11-23 17:55:15   début déchiffré : ? ???????? ???????? OEFE OERPM ?? ????????? WRB LELFJ ??????? JXXI FPPF ?????????? OEFE FOORO ?? WRB ????????? ERR OEWFM ? MWR CXB THFBOE ?? ARE FBR ??????? ?? ?????? ??????? MWR ???????? FPO OEFE ????????? OEHMW WRB OBREE ????????
+2026-11-23 17:55:15   clair réel : T REMEMBER ANYTHING SHE WENT ON REPEATING HER USUAL PHRASES LOOK ANNA TIMOFEEVNA SHE ADDED TO HER COMPANION SEE WHAT A BOX FOR CARDS MY SON HAS BROUGHT US BELOVA ADMIRED THE PRESENTS AND WAS DELIGHTED WITH HER DRESS MATERIAL
+2026-11-23 17:55:15 CONTRÔLE planté 1 (orthographe A)
+2026-11-23 17:55:17        48 chaînes par clé | meilleur par clé : médiane -2652, trois premiers -2459 -2462 -2474 | 1 s
+2026-11-23 17:55:17        96 chaînes par clé | meilleur par clé : médiane -2644, trois premiers -1670 -2443 -2455 | 2 s
+2026-11-23 17:55:18       144 chaînes par clé | meilleur par clé : médiane -2640, trois premiers -1670 -2208 -2443 | 3 s
+2026-11-23 17:55:19       192 chaînes par clé | meilleur par clé : médiane -2640, trois premiers -1670 -2208 -2443 | 4 s
+2026-11-23 17:55:20       240 chaînes par clé | meilleur par clé : médiane -2637, trois premiers -1670 -2208 -2229 | 5 s
+2026-11-23 17:55:21       288 chaînes par clé | meilleur par clé : médiane -2637, trois premiers -1670 -2208 -2229 | 6 s
+2026-11-23 17:55:22       336 chaînes par clé | meilleur par clé : médiane -2635, trois premiers -1670 -2208 -2229 | 7 s
+2026-11-23 17:55:23       384 chaînes par clé | meilleur par clé : médiane -2635, trois premiers -1670 -2117 -2208 | 8 s
+2026-11-23 17:55:24       432 chaînes par clé | meilleur par clé : médiane -2635, trois premiers -1670 -2030 -2117 | 8 s
+2026-11-23 17:55:25       480 chaînes par clé | meilleur par clé : médiane -2634, trois premiers -1670 -2030 -2117 | 9 s
+2026-11-23 17:55:26       528 chaînes par clé | meilleur par clé : médiane -2633, trois premiers -1670 -2030 -2117 | 10 s
+2026-11-23 17:55:27       576 chaînes par clé | meilleur par clé : médiane -2631, trois premiers -1670 -2030 -2117 | 11 s
+2026-11-23 17:55:27       624 chaînes par clé | meilleur par clé : médiane -2631, trois premiers -1670 -2030 -2117 | 12 s
+2026-11-23 17:55:28       672 chaînes par clé | meilleur par clé : médiane -2630, trois premiers -1670 -2030 -2117 | 13 s
+2026-11-23 17:55:29       720 chaînes par clé | meilleur par clé : médiane -2630, trois premiers -1670 -2030 -2117 | 14 s
+2026-11-23 17:55:30       768 chaînes par clé | meilleur par clé : médiane -2630, trois premiers -1670 -2030 -2117 | 15 s
+2026-11-23 17:55:31       816 chaînes par clé | meilleur par clé : médiane -2630, trois premiers -1670 -2030 -2117 | 16 s
+2026-11-23 17:55:32       864 chaînes par clé | meilleur par clé : médiane -2630, trois premiers -1670 -2030 -2117 | 17 s
+2026-11-23 17:55:33       912 chaînes par clé | meilleur par clé : médiane -2629, trois premiers -1670 -2030 -2117 | 18 s
+2026-11-23 17:55:34       960 chaînes par clé | meilleur par clé : médiane -2629, trois premiers -1670 -2030 -2117 | 19 s
+2026-11-23 17:55:35      1008 chaînes par clé | meilleur par clé : médiane -2628, trois premiers -1670 -2030 -2117 | 19 s
+2026-11-23 17:55:36      1056 chaînes par clé | meilleur par clé : médiane -2628, trois premiers -1670 -2030 -2117 | 20 s
+2026-11-23 17:55:37      1104 chaînes par clé | meilleur par clé : médiane -2627, trois premiers -1670 -2030 -2117 | 21 s
+2026-11-23 17:55:38      1152 chaînes par clé | meilleur par clé : médiane -2627, trois premiers -1670 -2030 -2117 | 22 s
+2026-11-23 17:55:38      1200 chaînes par clé | meilleur par clé : médiane -2627, trois premiers -1670 -2030 -2117 | 23 s
+2026-11-23 17:55:39      1248 chaînes par clé | meilleur par clé : médiane -2626, trois premiers -1670 -2030 -2117 | 24 s
+2026-11-23 17:55:40      1296 chaînes par clé | meilleur par clé : médiane -2626, trois premiers -1670 -2030 -2117 | 25 s
+2026-11-23 17:55:41      1344 chaînes par clé | meilleur par clé : médiane -2626, trois premiers -1670 -2030 -2117 | 26 s
+2026-11-23 17:55:42      1392 chaînes par clé | meilleur par clé : médiane -2626, trois premiers -1670 -2030 -2117 | 27 s
+2026-11-23 17:55:43      1440 chaînes par clé | meilleur par clé : médiane -2626, trois premiers -1670 -2030 -2117 | 28 s
+2026-11-23 17:55:44      1488 chaînes par clé | meilleur par clé : médiane -2626, trois premiers -1670 -2030 -2117 | 29 s
+2026-11-23 17:55:45      1536 chaînes par clé | meilleur par clé : médiane -2625, trois premiers -1670 -2030 -2117 | 29 s
+2026-11-23 17:55:45   étape A : meilleur -1670 (clé k1=2 k2=21) ; médiane des clés -2625 ; écart 956
+2026-11-23 17:55:45   contrôle : runes justes à une affine près 29 / 29 ; clé juste : True
+2026-11-23 17:55:53     clé position 3 : 26 (score -4283, second -6364)
+2026-11-23 17:56:01     clé position 4 : 18 (score -13377, second -19826)
+2026-11-23 17:56:01   étape B : clé [0, 2, 21, 26, 18, 0]
+2026-11-23 17:56:01   début déchiffré : ????????? FPO OEFE XPJA ?? THFP ?? THRBMFHP SRXSJR WHEO CXBEORO SFBM ?? MWFM ???????????? FPO LPORB SBRMRDM ?? ?????????? XBORB ?????? EOXETHXOE ?? EFNGRO MWRHB XOEP ???????? CBXEO URHPG ?????? OEHMW BRGFBO ?? ???????? ?? ?? OEWHTHW ?? ?????
+2026-11-23 17:56:01   clair réel : ROBBERIES AND WAS ONLY OF USE TO CERTAIN PEOPLE WHO FORMED PART OF THAT MUNICIPALITY AND UNDER PRETEXT OF PRESERVING ORDER LOOTED MOSCOW OR SAVED THEIR OWN PROPERTY FROM BEING LOOTED WITH REGARD TO RELIGION AS TO WHICH IN EGYPT
+2026-11-23 17:56:01 CONTRÔLE planté 2 (orthographe A)
+2026-11-23 17:56:02        48 chaînes par clé | meilleur par clé : médiane -2427, trois premiers -1992 -2268 -2269 | 1 s
+2026-11-23 17:56:03        96 chaînes par clé | meilleur par clé : médiane -2422, trois premiers -1560 -1992 -2268 | 2 s
+2026-11-23 17:56:04       144 chaînes par clé | meilleur par clé : médiane -2419, trois premiers -1560 -1992 -2268 | 3 s
+2026-11-23 17:56:05       192 chaînes par clé | meilleur par clé : médiane -2417, trois premiers -1560 -1992 -2259 | 4 s
+2026-11-23 17:56:05       240 chaînes par clé | meilleur par clé : médiane -2416, trois premiers -1560 -1992 -2259 | 5 s
+2026-11-23 17:56:06       288 chaînes par clé | meilleur par clé : médiane -2415, trois premiers -1560 -1992 -2259 | 5 s
+2026-11-23 17:56:07       336 chaînes par clé | meilleur par clé : médiane -2415, trois premiers -1560 -1992 -2259 | 6 s
+2026-11-23 17:56:08       384 chaînes par clé | meilleur par clé : médiane -2413, trois premiers -1560 -1992 -2259 | 7 s
+2026-11-23 17:56:09       432 chaînes par clé | meilleur par clé : médiane -2413, trois premiers -1560 -1820 -2259 | 8 s
+2026-11-23 17:56:10       480 chaînes par clé | meilleur par clé : médiane -2411, trois premiers -1560 -1820 -2259 | 9 s
+2026-11-23 17:56:11       528 chaînes par clé | meilleur par clé : médiane -2409, trois premiers -1560 -1797 -1820 | 10 s
+2026-11-23 17:56:12       576 chaînes par clé | meilleur par clé : médiane -2409, trois premiers -1560 -1797 -1820 | 11 s
+2026-11-23 17:56:12       624 chaînes par clé | meilleur par clé : médiane -2408, trois premiers -1560 -1797 -1820 | 11 s
+2026-11-23 17:56:13       672 chaînes par clé | meilleur par clé : médiane -2408, trois premiers -1560 -1797 -1820 | 12 s
+2026-11-23 17:56:14       720 chaînes par clé | meilleur par clé : médiane -2408, trois premiers -1560 -1797 -1820 | 13 s
+2026-11-23 17:56:15       768 chaînes par clé | meilleur par clé : médiane -2406, trois premiers -1560 -1797 -1820 | 14 s
+2026-11-23 17:56:16       816 chaînes par clé | meilleur par clé : médiane -2404, trois premiers -1560 -1797 -1820 | 15 s
+2026-11-23 17:56:17       864 chaînes par clé | meilleur par clé : médiane -2403, trois premiers -1560 -1797 -1820 | 16 s
+2026-11-23 17:56:18       912 chaînes par clé | meilleur par clé : médiane -2403, trois premiers -1560 -1797 -1820 | 17 s
+2026-11-23 17:56:18       960 chaînes par clé | meilleur par clé : médiane -2403, trois premiers -1560 -1797 -1820 | 17 s
+2026-11-23 17:56:19      1008 chaînes par clé | meilleur par clé : médiane -2403, trois premiers -1560 -1797 -1820 | 18 s
+2026-11-23 17:56:20      1056 chaînes par clé | meilleur par clé : médiane -2403, trois premiers -1560 -1797 -1820 | 19 s
+2026-11-23 17:56:21      1104 chaînes par clé | meilleur par clé : médiane -2403, trois premiers -1560 -1797 -1820 | 20 s
+2026-11-23 17:56:22      1152 chaînes par clé | meilleur par clé : médiane -2403, trois premiers -1560 -1797 -1820 | 21 s
+2026-11-23 17:56:23      1200 chaînes par clé | meilleur par clé : médiane -2402, trois premiers -1560 -1797 -1820 | 22 s
+2026-11-23 17:56:24      1248 chaînes par clé | meilleur par clé : médiane -2402, trois premiers -1560 -1797 -1820 | 23 s
+2026-11-23 17:56:24      1296 chaînes par clé | meilleur par clé : médiane -2402, trois premiers -1560 -1797 -1820 | 23 s
+2026-11-23 17:56:25      1344 chaînes par clé | meilleur par clé : médiane -2402, trois premiers -1560 -1797 -1820 | 24 s
+2026-11-23 17:56:26      1392 chaînes par clé | meilleur par clé : médiane -2401, trois premiers -1560 -1797 -1820 | 25 s
+2026-11-23 17:56:27      1440 chaînes par clé | meilleur par clé : médiane -2400, trois premiers -1560 -1797 -1820 | 26 s
+2026-11-23 17:56:28      1488 chaînes par clé | meilleur par clé : médiane -2400, trois premiers -1560 -1797 -1820 | 27 s
+2026-11-23 17:56:29      1536 chaînes par clé | meilleur par clé : médiane -2400, trois premiers -1560 -1797 -1820 | 28 s
+2026-11-23 17:56:29   étape A : meilleur -1560 (clé k1=6 k2=10) ; médiane des clés -2400 ; écart 840
+2026-11-23 17:56:29   contrôle : runes justes à une affine près 29 / 29 ; clé juste : True
+2026-11-23 17:56:37     clé position 3 : 14 (score -4034, second -6135)
+2026-11-23 17:56:45     clé position 4 : 12 (score -13199, second -20414)
+2026-11-23 17:56:45   étape B : clé [0, 6, 10, 14, 12, 0]
+2026-11-23 17:56:45   début déchiffré : EMFCC OEWXEO ?? WFO ???????? ???????? ??????? OERPM ?????? ?? MWR CFTHR WFO ??????? MWFM ??????? MWR ?? UJFEOR CXB MWR ??????? ULM ??????? ?? MWR ?? ?????? ?? ?????????? ?????????? CXB WHEO ?? AXLB WHE OEBFMW ?? ????????? FPO
+2026-11-23 17:56:45   clair réel : STAFF WHOM HE HAD SUMMONED APPEARED KUTUZOV WENT PURPLE IN THE FACE NOT BECAUSE THAT OFFICER WAS TO BLAME FOR THE MISTAKE BUT BECAUSE HE WAS AN OBJECT OF SUFFICIENT IMPORTANCE FOR HIM TO VENT HIS WRATH ON TREMBLING AND
+2026-11-23 17:56:45 CONTRÔLE planté 3 (orthographe A)
+2026-11-23 17:56:46        48 chaînes par clé | meilleur par clé : médiane -2868, trois premiers -2003 -2328 -2511 | 1 s
+2026-11-23 17:56:47        96 chaînes par clé | meilleur par clé : médiane -2864, trois premiers -2003 -2328 -2511 | 2 s
+2026-11-23 17:56:48       144 chaînes par clé | meilleur par clé : médiane -2860, trois premiers -2003 -2272 -2328 | 3 s
+2026-11-23 17:56:49       192 chaînes par clé | meilleur par clé : médiane -2859, trois premiers -2003 -2272 -2328 | 4 s
+2026-11-23 17:56:50       240 chaînes par clé | meilleur par clé : médiane -2858, trois premiers -1789 -2272 -2328 | 5 s
+2026-11-23 17:56:51       288 chaînes par clé | meilleur par clé : médiane -2857, trois premiers -1789 -2240 -2272 | 6 s
+2026-11-23 17:56:52       336 chaînes par clé | meilleur par clé : médiane -2855, trois premiers -1789 -2240 -2272 | 7 s
+2026-11-23 17:56:53       384 chaînes par clé | meilleur par clé : médiane -2853, trois premiers -1789 -2240 -2272 | 8 s
+2026-11-23 17:56:54       432 chaînes par clé | meilleur par clé : médiane -2853, trois premiers -1789 -2240 -2272 | 9 s
+2026-11-23 17:56:55       480 chaînes par clé | meilleur par clé : médiane -2852, trois premiers -1789 -2240 -2272 | 10 s
+2026-11-23 17:56:56       528 chaînes par clé | meilleur par clé : médiane -2852, trois premiers -1789 -2240 -2272 | 11 s
+2026-11-23 17:56:57       576 chaînes par clé | meilleur par clé : médiane -2852, trois premiers -1789 -2195 -2240 | 12 s
+2026-11-23 17:56:58       624 chaînes par clé | meilleur par clé : médiane -2852, trois premiers -1789 -2195 -2240 | 13 s
+2026-11-23 17:56:59       672 chaînes par clé | meilleur par clé : médiane -2852, trois premiers -1789 -2195 -2240 | 14 s
+2026-11-23 17:57:00       720 chaînes par clé | meilleur par clé : médiane -2850, trois premiers -1789 -2195 -2240 | 15 s
+2026-11-23 17:57:01       768 chaînes par clé | meilleur par clé : médiane -2849, trois premiers -1789 -2195 -2240 | 16 s
+2026-11-23 17:57:02       816 chaînes par clé | meilleur par clé : médiane -2849, trois premiers -1789 -2195 -2240 | 17 s
+2026-11-23 17:57:03       864 chaînes par clé | meilleur par clé : médiane -2849, trois premiers -1789 -2195 -2240 | 18 s
+2026-11-23 17:57:04       912 chaînes par clé | meilleur par clé : médiane -2849, trois premiers -1789 -2195 -2240 | 19 s
+2026-11-23 17:57:05       960 chaînes par clé | meilleur par clé : médiane -2849, trois premiers -1789 -2195 -2240 | 20 s
+2026-11-23 17:57:06      1008 chaînes par clé | meilleur par clé : médiane -2849, trois premiers -1789 -2195 -2240 | 21 s
+2026-11-23 17:57:06      1056 chaînes par clé | meilleur par clé : médiane -2849, trois premiers -1789 -2195 -2240 | 22 s
+2026-11-23 17:57:07      1104 chaînes par clé | meilleur par clé : médiane -2848, trois premiers -1789 -2195 -2240 | 22 s
+2026-11-23 17:57:08      1152 chaînes par clé | meilleur par clé : médiane -2848, trois premiers -1789 -2195 -2240 | 23 s
+2026-11-23 17:57:09      1200 chaînes par clé | meilleur par clé : médiane -2848, trois premiers -1789 -2195 -2240 | 24 s
+2026-11-23 17:57:10      1248 chaînes par clé | meilleur par clé : médiane -2848, trois premiers -1789 -2195 -2240 | 25 s
+2026-11-23 17:57:11      1296 chaînes par clé | meilleur par clé : médiane -2848, trois premiers -1789 -2195 -2240 | 26 s
+2026-11-23 17:57:12      1344 chaînes par clé | meilleur par clé : médiane -2847, trois premiers -1789 -2195 -2240 | 27 s
+2026-11-23 17:57:13      1392 chaînes par clé | meilleur par clé : médiane -2847, trois premiers -1789 -2195 -2240 | 28 s
+2026-11-23 17:57:14      1440 chaînes par clé | meilleur par clé : médiane -2847, trois premiers -1789 -2195 -2240 | 29 s
+2026-11-23 17:57:15      1488 chaînes par clé | meilleur par clé : médiane -2845, trois premiers -1789 -2195 -2240 | 30 s
+2026-11-23 17:57:16      1536 chaînes par clé | meilleur par clé : médiane -2845, trois premiers -1789 -2195 -2240 | 31 s
+2026-11-23 17:57:16   étape A : meilleur -1789 (clé k1=16 k2=0) ; médiane des clés -2845 ; écart 1056
+2026-11-23 17:57:16   contrôle : runes justes à une affine près 29 / 29 ; clé juste : True
+2026-11-23 17:57:24     clé position 3 : 5 (score -4082, second -5965)
+2026-11-23 17:57:32     clé position 4 : 0 (score -13049, second -19332)
+2026-11-23 17:57:32   étape B : clé [0, 16, 0, 5, 0, 0]
+2026-11-23 17:57:32   début déchiffré : ?????? FPO OEHMW ? CBXEO ?? MWR ?????? ?? MWR ??????? ??????? OEFE ???????? ??????? ?? EMHTHI FPO UFJJ MWR UFJJ ??????????? MWR ??????????? ????? FPO MWR EMHTHI ?? WHE XMWRB WFPO ? ??????? ?????? ?? OEFE PXM THJRFB OEWFM
+2026-11-23 17:57:32   clair réel : HEADED BOY WITH A LOOK OF THE CHRIST IN THE SISTINE MADONNA WAS DEPICTED PLAYING AT STICK AND BALL THE BALL REPRESENTED THE TERRESTRIAL GLOBE AND THE STICK IN HIS OTHER HAND A SCEPTER THOUGH IT WAS NOT CLEAR WHAT

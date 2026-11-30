@@ -1,0 +1,6 @@
+2026-11-27 13:10 M4 R4 (R) : somme des z des 5 cases prédites -0.38, P = 0.5834 | T4,2 obs 50 att 62.1 z -1.5 ; T3,3 obs 0 att 0.0 z +0.0 ; T5,1 obs 307 att 254.1 z +3.4 ; E4,1 obs 280 att 270.7 z +0.6 ; E3,2 obs 24 att 21.3 z +0.6 ; E2,3 obs 0 att 0.0 z +0.0
+M5 R4+echo5 (R) : somme des z des 5 cases prédites -0.39, P = 0.5860 | T4,2 obs 50 att 61.9 z -1.5 ; T3,3 obs 0 att 0.0 z +0.0 ; T5,1 obs 307 att 253.5 z +3.4 ; E4,1 obs 280 att 270.7 z +0.6 ; E3,2 obs 24 att 21.4 z +0.6 ; E2,3 obs 0 att 0.0 z +0.0
+M7 torsion+nul+echo5 (R) : somme des z des 5 cases prédites -0.39, P = 0.5882 | T4,2 obs 50 att 61.8 z -1.6 ; T3,3 obs 0 att 0.0 z +0.0 ; T5,1 obs 307 att 253.7 z +3.4 ; E4,1 obs 280 att 270.6 z +0.6 ; E3,2 obs 24 att 21.4 z +0.6 ; E2,3 obs 0 att 0.0 z +0.0
+M6 torsion+echo5 (L) : somme des z des 5 cases prédites -0.39, P = 0.5688 | T4,2 obs 50 att 62.1 z -1.5 ; T3,3 obs 0 att 0.0 z +0.0 ; T5,1 obs 307 att 253.2 z +3.4 ; E4,1 obs 280 att 270.6 z +0.6 ; E3,2 obs 24 att 21.4 z +0.6 ; E2,3 obs 0 att 0.0 z +0.0
+M5 R4+echo5 (L) : somme des z des 5 cases prédites -0.38, P = 0.5828 | T4,2 obs 50 att 62.0 z -1.5 ; T3,3 obs 0 att 0.0 z +0.0 ; T5,1 obs 307 att 253.8 z +3.5 ; E4,1 obs 280 att 270.8 z +0.6 ; E3,2 obs 24 att 21.4 z +0.6 ; E2,3 obs 0 att 0.0 z +0.0
+contrôle positif (mémoire à travers les coupures) : somme des z médiane +8.8, part > seuil 5 % : 1.00

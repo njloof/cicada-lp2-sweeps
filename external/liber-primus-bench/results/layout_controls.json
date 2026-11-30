@@ -1,0 +1,30 @@
+[
+ {
+  "mode": "mot",
+  "p_ligne": 0.106529,
+  "p_mot": 0.0,
+  "t3_meilleur": "position dans le mot (0..5+) | delta",
+  "t3_p_bonf": 0.015984015984015984
+ },
+ {
+  "mode": "ligne",
+  "p_ligne": 0.0,
+  "p_mot": 0.10302,
+  "t3_meilleur": "position dans la ligne (0,1,2,milieu,avant-dernière,dernière) | delta",
+  "t3_p_bonf": 0.015984015984015984
+ },
+ {
+  "mode": "debut_ligne",
+  "p_ligne": 0.0,
+  "p_mot": 0.001642,
+  "t3_meilleur": "position dans la ligne (0,1,2,milieu,avant-dernière,dernière) | delta",
+  "t3_p_bonf": 0.015984015984015984
+ },
+ {
+  "mode": "aucune",
+  "p_ligne": 0.172093,
+  "p_mot": 0.352893,
+  "t3_meilleur": "position dans le mot × longueur (≤ 6) | c",
+  "t3_p_bonf": 0.25574425574425574
+ }
+]
