@@ -1,0 +1,5 @@
+2026-11-26 10:21:15 réglages : --spell R --planted 1 --null 0 --rounds 1 --steps 500 --cpk 64
+2026-11-26 10:21:35 R : tables prêtes (15 s)
+2026-11-26 10:21:35 R | planté 0 : 2620 mots
+2026-11-26 10:22:30        64 chaînes par clé | médiane -77.0 | trois premiers 8.7 3.5 -6.2 | écart 85.7 | 55 s
+2026-11-26 10:22:30 R | planté 0     : écart 85.7 (2e : 80.5, dispersion 22.7, z 3.8) | runes justes 5/29, clé juste False (rang de la vraie clé 205)

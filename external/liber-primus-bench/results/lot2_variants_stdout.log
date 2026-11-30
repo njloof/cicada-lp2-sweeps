@@ -1,0 +1,16 @@
+2026-11-23 18:02:17 bourrage 10 % : faux textes : écart [130.0, 119.0, 310.0, 82.0], runes justes [6, 5, 29, 5] (le vrai texte et les textes au hasard sont ceux du calcul principal)
+2026-11-23 18:12:05 découpage factice : faux textes : écart [9.0, 15.0, 11.0, 14.0], runes justes [7, 6, 5, 6] | au hasard : [14.0, 11.0, 12.0]
+2026-11-23 18:14:45 découpage factice : LIBER PRIMUS : écart 20 (720 mots de 3 runes)
+2026-11-23 18:16:07 sections : faux texte de 700 mots : écart [29.0, 18.0, 43.0, 33.0], runes justes [5, 6, 5, 6] | au hasard : écart [21.0, 17.0, 22.0]
+2026-11-23 18:16:52 sections : faux texte de 450 mots : écart [15.0, 17.0, 20.0, 48.0], runes justes [5, 5, 5, 5] | au hasard : écart [14.0, 17.0, 15.0]
+2026-11-23 18:17:27 sections : faux texte de 300 mots : écart [16.0, 11.0, 13.0, 10.0], runes justes [5, 5, 5, 5] | au hasard : écart [14.0, 16.0, 16.0]
+2026-11-23 18:17:55 sections : faux texte de 200 mots : écart [19.0, 16.0, 13.0, 13.0], runes justes [6, 5, 6, 6] | au hasard : écart [9.0, 16.0, 13.0]
+2026-11-23 18:18:02 sections : p0-2     158 mots dont  36 de 3 runes : écart 11
+2026-11-23 18:18:13 sections : p3-7     256 mots dont  69 de 3 runes : écart 14
+2026-11-23 18:18:25 sections : p8-14    383 mots dont  96 de 3 runes : écart 13
+2026-11-23 18:18:38 sections : p15-22   438 mots dont 103 de 3 runes : écart 13
+2026-11-23 18:18:47 sections : p23-26   224 mots dont  53 de 3 runes : écart 15
+2026-11-23 18:18:58 sections : p27-32   326 mots dont  83 de 3 runes : écart 17
+2026-11-23 18:19:10 sections : p33-39   379 mots dont  95 de 3 runes : écart 20
+2026-11-23 18:19:29 sections : p40-53   670 mots dont 171 de 3 runes : écart 18
+2026-11-23 18:19:32 sections : p54-55    66 mots dont  14 de 3 runes : écart 8

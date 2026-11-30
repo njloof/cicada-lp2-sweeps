@@ -1,0 +1,14 @@
+P=5 essai 0 : vraie -38343.7 | σ au hasard -51837.5 ± 59.9 (max -51711.6) | vraie σ, clé au hasard -51932.5 ± 272.4 | vraie σ, 2 runes échangées -42798.6 ± 173.0 | 10 s
+    montée locale (clé connue) : score -51304.1 (vraie -38343.7) ; runes justes à une affine près : 7 / 29 | 62 s
+P=5 essai 1 : vraie -38369.5 | σ au hasard -49607.6 ± 73.5 (max -49438.9) | vraie σ, clé au hasard -49799.9 ± 218.7 | vraie σ, 2 runes échangées -41988.7 ± 168.6 | 63 s
+    montée locale (clé connue) : score -49115.7 (vraie -38369.5) ; runes justes à une affine près : 6 / 29 | 115 s
+P=5 essai 2 : vraie -39526.5 | σ au hasard -51645.6 ± 72.2 (max -51519.3) | vraie σ, clé au hasard -51870.5 ± 265.6 | vraie σ, 2 runes échangées -43477.1 ± 125.1 | 117 s
+P=5 essai 3 : vraie -38473.5 | σ au hasard -50244.1 ± 77.9 (max -50095.8) | vraie σ, clé au hasard -50348.0 ± 288.5 | vraie σ, 2 runes échangées -42287.6 ± 165.1 | 118 s
+P=5 : information en faveur de la vraie σ : 12155 ± 834 unités log ; coût du choix de σ et de la clé : 78
+P=6 essai 0 : vraie -39420.4 | σ au hasard -51337.9 ± 61.1 (max -51217.2) | vraie σ, clé au hasard -51477.6 ± 181.5 | vraie σ, 2 runes échangées -43302.2 ± 149.9 | 119 s
+    montée locale (clé connue) : score -50850.4 (vraie -39420.4) ; runes justes à une affine près : 5 / 29 | 171 s
+P=6 essai 1 : vraie -39976.1 | σ au hasard -51682.6 ± 65.6 (max -51526.7) | vraie σ, clé au hasard -51997.3 ± 204.7 | vraie σ, 2 runes échangées -43723.9 ± 176.8 | 173 s
+    montée locale (clé connue) : score -51198.2 (vraie -39976.1) ; runes justes à une affine près : 8 / 29 | 225 s
+P=6 essai 2 : vraie -39826.8 | σ au hasard -51896.6 ± 73.1 (max -51748.7) | vraie σ, clé au hasard -52290.3 ± 282.0 | vraie σ, 2 runes échangées -43706.9 ± 171.5 | 226 s
+P=6 essai 3 : vraie -39179.7 | σ au hasard -51615.8 ± 77.8 (max -51469.2) | vraie σ, clé au hasard -51923.9 ± 204.9 | vraie σ, 2 runes échangées -43385.2 ± 139.3 | 227 s
+P=6 : information en faveur de la vraie σ : 12032 ± 266 unités log ; coût du choix de σ et de la clé : 81

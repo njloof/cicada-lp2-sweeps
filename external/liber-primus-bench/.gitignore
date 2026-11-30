@@ -1,0 +1,9 @@
+untrusted/
+corpora/
+campaign/
+bench/cache/
+__pycache__/
+*.npz
+*.pyc
+STOP
+.venv/

@@ -1,0 +1,26 @@
+2026-11-23 16:56:16 CONTRÔLE planté 0 (m = 8)
+2026-11-23 16:56:30   1829 mots utiles ; ensemble de départ de 8 runes : 58 mots couverts
+2026-11-23 16:56:31     énumération 31.5 % | 1 s
+2026-11-23 16:56:32   énumération : 2.13e+08 cas ; score moyen 62.8 ± 7.9 ; meilleur 151 (+11.1 σ) ; seuil des gardés 95
+2026-11-23 16:56:35      9 runes :   78 mots couverts | meilleur 236, médiane des gardés 171, gardés 200000
+2026-11-23 16:56:35     10 runes :  100 mots couverts | meilleur 361, médiane des gardés 275, gardés 200000
+2026-11-23 16:56:36     11 runes :  129 mots couverts | meilleur 589, médiane des gardés 454, gardés 200000
+2026-11-23 16:56:36     12 runes :  158 mots couverts | meilleur 842, médiane des gardés 663, gardés 200000
+2026-11-23 16:56:37     13 runes :  193 mots couverts | meilleur 1164, médiane des gardés 959, gardés 200000
+2026-11-23 16:56:38     14 runes :  237 mots couverts | meilleur 1733, médiane des gardés 1395, gardés 200000
+2026-11-23 16:56:39     15 runes :  288 mots couverts | meilleur 2293, médiane des gardés 1987, gardés 200000
+2026-11-23 16:56:40     16 runes :  342 mots couverts | meilleur 3084, médiane des gardés 2736, gardés 200000
+2026-11-23 16:56:41     17 runes :  403 mots couverts | meilleur 4085, médiane des gardés 3723, gardés 200000
+2026-11-23 16:56:42     18 runes :  469 mots couverts | meilleur 5541, médiane des gardés 4943, gardés 200000
+2026-11-23 16:56:44     19 runes :  546 mots couverts | meilleur 7154, médiane des gardés 6581, gardés 200000
+2026-11-23 16:56:46     20 runes :  631 mots couverts | meilleur 9265, médiane des gardés 8642, gardés 200000
+2026-11-23 16:56:48     21 runes :  725 mots couverts | meilleur 11872, médiane des gardés 11232, gardés 200000
+2026-11-23 16:56:51     22 runes :  827 mots couverts | meilleur 15204, médiane des gardés 14426, gardés 200000
+2026-11-23 16:56:54     23 runes :  941 mots couverts | meilleur 19402, médiane des gardés 18432, gardés 200000
+2026-11-23 16:56:57     24 runes : 1069 mots couverts | meilleur 24505, médiane des gardés 23474, gardés 200000
+2026-11-23 16:57:01     25 runes : 1205 mots couverts | meilleur 30645, médiane des gardés 29506, gardés 200000
+2026-11-23 16:57:05     26 runes : 1347 mots couverts | meilleur 37780, médiane des gardés 36513, gardés 200000
+2026-11-23 16:57:09     27 runes : 1496 mots couverts | meilleur 46060, médiane des gardés 44628, gardés 200000
+2026-11-23 16:57:14     28 runes : 1657 mots couverts | meilleur 55994, médiane des gardés 54229, gardés 200000
+2026-11-23 16:57:20     29 runes : 1829 mots couverts | meilleur 67615, médiane des gardés 65346, gardés 200000
+2026-11-23 16:57:20   -> runes retrouvées à une affine près : 5 / 29 | score 67615 | formes canoniques {np.int64(4): 158, np.int64(3): 8389, np.int64(6): 2, np.int64(5): 1} (vraie σ : {np.int64(4): 1398, np.int64(3): 17730, np.int64(6): 1886, np.int64(5): 460})

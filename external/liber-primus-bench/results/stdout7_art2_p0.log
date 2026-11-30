@@ -1,0 +1,20 @@
+2026-11-24 01:06:47 [p0] campagne 7 (art2) : n clés, 0 déjà faites, blocs de 300, 115 configurations
+2026-11-24 01:40:55 [p0] 200 clés faites (200 au total) | 2048 s, 10.24 s par clé
+2026-11-24 01:41:27 [p0] *** ALERTE tout z=11.7 (chiffré mélangé : 12.7) krisyotam_cicada3301/archives/cijhho/2017/additional docs/4chan threads/_x_ - Paranormal » Thread #18491379.pdf b29|fwd chain|skip décalage 6944460 : PAS une solution
+2026-11-24 01:41:41 [p0] *** ALERTE tout z=11.9 (chiffré mélangé : 12.0) krisyotam_cicada3301/archives/cijhho/2017/additional docs/4chan threads/_x_ - Paranormal » Thread #18491379.pdf b29|fwd chain|consume décalage 6948782 : PAS une solution
+2026-11-24 01:41:54 [p0] *** ALERTE tout z=12.8 (chiffré mélangé : 12.1) krisyotam_cicada3301/archives/cijhho/2017/additional docs/4chan threads/_x_ - Paranormal » Thread #18491379.pdf b29|fwd z29|skip décalage 6951549 : PAS une solution
+2026-11-24 01:42:22 [p0] *** ALERTE tout z=10.2 (chiffré mélangé : 10.2) krisyotam_cicada3301/archives/cijhho/2017/additional docs/4chan threads/_x_ - Paranormal » Thread #18491379.pdf b29|rev chain|skip décalage 736495 : PAS une solution
+2026-11-24 01:42:35 [p0] *** ALERTE tout z=10.9 (chiffré mélangé : 11.6) krisyotam_cicada3301/archives/cijhho/2017/additional docs/4chan threads/_x_ - Paranormal » Thread #18491379.pdf b29|rev chain|consume décalage 753592 : PAS une solution
+2026-11-24 01:42:49 [p0] *** ALERTE tout z=10.9 (chiffré mélangé : 11.1) krisyotam_cicada3301/archives/cijhho/2017/additional docs/4chan threads/_x_ - Paranormal » Thread #18491379.pdf b29|rev z29|skip décalage 739870 : PAS une solution
+2026-11-24 01:43:15 [p0] *** ALERTE tout z=12.1 (chiffré mélangé : 11.8) krisyotam_cicada3301/archives/cijhho/2017/additional docs/4chan threads/_x_ - Paranormal » Thread #18491379.pdf b28|fwd chain|skip décalage 6931791 : PAS une solution
+2026-11-24 01:43:29 [p0] *** ALERTE tout z=12.0 (chiffré mélangé : 12.4) krisyotam_cicada3301/archives/cijhho/2017/additional docs/4chan threads/_x_ - Paranormal » Thread #18491379.pdf b28|fwd chain|consume décalage 6955667 : PAS une solution
+2026-11-24 01:43:42 [p0] *** ALERTE tout z=12.4 (chiffré mélangé : 11.8) krisyotam_cicada3301/archives/cijhho/2017/additional docs/4chan threads/_x_ - Paranormal » Thread #18491379.pdf b28|fwd z29|skip décalage 6928245 : PAS une solution
+2026-11-24 01:44:08 [p0] *** ALERTE tout z=10.2 (chiffré mélangé : 10.8) krisyotam_cicada3301/archives/cijhho/2017/additional docs/4chan threads/_x_ - Paranormal » Thread #18491379.pdf b28|rev chain|skip décalage 733445 : PAS une solution
+2026-11-24 01:44:21 [p0] *** ALERTE tout z=10.1 (chiffré mélangé : 10.5) krisyotam_cicada3301/archives/cijhho/2017/additional docs/4chan threads/_x_ - Paranormal » Thread #18491379.pdf b28|rev chain|consume décalage 749686 : PAS une solution
+2026-11-24 01:44:34 [p0] *** ALERTE tout z=10.3 (chiffré mélangé : 10.4) krisyotam_cicada3301/archives/cijhho/2017/additional docs/4chan threads/_x_ - Paranormal » Thread #18491379.pdf b28|rev z29|skip décalage 745265 : PAS une solution
+2026-11-24 02:00:10 [p0] 400 clés faites (400 au total) | 3203 s, 8.01 s par clé
+2026-11-24 02:09:00 [p0] *** ALERTE somme=71.9 (z=8.8 ; chiffré mélangé : 84.3) krisyotam_cicada3301/tools/solvers/LiberPrayground/results/ioc/high.html gp|fwd chain|skip : PAS une solution
+2026-11-24 02:09:00 [p0] *** ALERTE somme=76.2 (z=10.1 ; chiffré mélangé : 86.4) krisyotam_cicada3301/tools/solvers/LiberPrayground/results/ioc/high.html gp|fwd chain|consume : PAS une solution
+2026-11-24 02:09:00 [p0] *** ALERTE somme=81.5 (z=12.3 ; chiffré mélangé : 91.8) krisyotam_cicada3301/tools/solvers/LiberPrayground/results/ioc/high.html gp|fwd z29|skip : PAS une solution
+2026-11-24 02:09:26 [p0] campagne 7 (art2) terminée : 561 clés
+écrit campaign\REPORT7_art2.md

@@ -1,0 +1,74 @@
+[
+ {
+  "modele": "R",
+  "form": "z29",
+  "crib": "THE PRIMES ARE SACRED",
+  "suite": "premiers_jumeaux",
+  "trouve": true,
+  "nb_hits": 8,
+  "decalage_cle": 35259
+ },
+ {
+  "modele": "L",
+  "form": "chain",
+  "crib": "ALL THINGS SHOULD BE ENCRYPTED",
+  "suite": "n-totient(n)",
+  "trouve": true,
+  "nb_hits": 17,
+  "decalage_cle": 26771
+ },
+ {
+  "modele": "T",
+  "form": "z29",
+  "crib": "AN INSTRUCTION QUESTION ALL THINGS",
+  "suite": "3^n",
+  "trouve": true,
+  "nb_hits": 54,
+  "decalage_cle": 6
+ },
+ {
+  "modele": "A",
+  "form": "chain",
+  "crib": "THE PRIMES ARE SACRED",
+  "suite": "lucas",
+  "trouve": true,
+  "nb_hits": 9,
+  "decalage_cle": 40
+ },
+ {
+  "modele": "R",
+  "form": "z29",
+  "crib": "ALL THINGS SHOULD BE ENCRYPTED",
+  "suite": "3301n",
+  "trouve": true,
+  "nb_hits": 435,
+  "decalage_cle": 7
+ },
+ {
+  "modele": "L",
+  "form": "chain",
+  "crib": "AN INSTRUCTION QUESTION ALL THINGS",
+  "suite": "n^3",
+  "trouve": true,
+  "nb_hits": 33,
+  "decalage_cle": 13
+ },
+ {
+  "modele": "T",
+  "form": "z29",
+  "crib": "THE PRIMES ARE SACRED",
+  "suite": "fibonacci",
+  "trouve": true,
+  "nb_hits": 9,
+  "decalage_cle": 8
+ },
+ {
+  "modele": "A",
+  "form": "chain",
+  "crib": "ALL THINGS SHOULD BE ENCRYPTED",
+  "suite": "p(p-1)",
+  "trouve": true,
+  "nb_hits": 17,
+  "decalage_cle": 16323
+ }
+]

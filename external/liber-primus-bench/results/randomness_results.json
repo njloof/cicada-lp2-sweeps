@@ -1,0 +1,190 @@
+{
+ "digrammes de delta (chi2)": {
+  "observe": 735.7986752266588,
+  "nul_moyen": 784.0600133594097,
+  "nul_q01": 692.9379523366582,
+  "nul_q99": 878.8191365202545,
+  "p": 0.2318840579710145
+ },
+ "trigrammes de delta, haut/bas (chi2)": {
+  "observe": 7.949466635521296,
+  "nul_moyen": 7.1057905250101285,
+  "nul_q01": 0.5281209228858306,
+  "nul_q99": 24.315361763225145,
+  "p": 0.6876561719140429
+ },
+ "repetitions de 3 runes": {
+  "observe": 3568,
+  "nul_moyen": 3593.97,
+  "nul_q01": 3447.0,
+  "nul_q99": 3727.0,
+  "p": 0.6526736631684158
+ },
+ "repetitions de 3 deltas": {
+  "observe": 3635,
+  "nul_moyen": 3670.9335,
+  "nul_q01": 3534.99,
+  "nul_q99": 3814.01,
+  "p": 0.5757121439280359
+ },
+ "repetitions de 4 runes": {
+  "observe": 127,
+  "nul_moyen": 126.195,
+  "nul_q01": 101.0,
+  "nul_q99": 154.0,
+  "p": 0.9675162418790605
+ },
+ "repetitions de 4 deltas": {
+  "observe": 104,
+  "nul_moyen": 129.1715,
+  "nul_q01": 104.0,
+  "nul_q99": 158.0,
+  "p": 0.0239880059970015
+ },
+ "repetitions de 5 runes": {
+  "observe": 6,
+  "nul_moyen": 4.3795,
+  "nul_q01": 0.0,
+  "nul_q99": 10.0,
+  "p": 0.5717141429285357
+ },
+ "repetitions de 5 deltas": {
+  "observe": 3,
+  "nul_moyen": 4.521,
+  "nul_q01": 1.0,
+  "nul_q99": 10.0,
+  "p": 0.6956521739130435
+ },
+ "repetitions de 6 runes": {
+  "observe": 1,
+  "nul_moyen": 0.1555,
+  "nul_q01": 0.0,
+  "nul_q99": 2.0,
+  "p": 0.2768615692153923
+ },
+ "repetitions de 6 deltas": {
+  "observe": 0,
+  "nul_moyen": 0.161,
+  "nul_q01": 0.0,
+  "nul_q99": 2.0,
+  "p": 1.0
+ },
+ "repetitions de 7 runes": {
+  "observe": 0,
+  "nul_moyen": 0.006,
+  "nul_q01": 0.0,
+  "nul_q99": 0.0,
+  "p": 1.0
+ },
+ "repetitions de 7 deltas": {
+  "observe": 0,
+  "nul_moyen": 0.0055,
+  "nul_q01": 0.0,
+  "nul_q99": 0.0,
+  "p": 1.0
+ },
+ "plus longue repetition (runes)": {
+  "observe": 6,
+  "nul_moyen": 5.1255,
+  "nul_q01": 4.0,
+  "nul_q99": 6.0,
+  "p": 0.2768615692153923
+ },
+ "autocorrelation de delta, max |z| (1..60)": {
+  "observe": 2.4980989205961546,
+  "nul_moyen": 2.5708940296162255,
+  "nul_q01": 1.7910852395380672,
+  "nul_q99": 3.7262899980938977,
+  "p": 0.9395302348825587
+ },
+ "autocorrelation de delta, somme z^2": {
+  "observe": 56.129290648871724,
+  "nul_moyen": 59.78132958337009,
+  "nul_q01": 37.89768185056602,
+  "nul_q99": 87.2474367593808,
+  "p": 0.783608195902049
+ },
+ "nombre de suites montantes/descendantes": {
+  "observe": 8737,
+  "nul_moyen": 8728.8705,
+  "nul_q01": 8619.0,
+  "nul_q99": 8838.01,
+  "p": 0.9035482258870565
+ },
+ "doublons : dispersion des ecarts (var/moy^2)": {
+  "observe": 0.8923528663270024,
+  "nul_moyen": 0.9643465649307659,
+  "nul_q01": 0.5981932906056802,
+  "nul_q99": 1.6233401554267202,
+  "p": 0.816591704147926
+ },
+ "doublons : ecart minimal": {
+  "observe": 6,
+  "nul_moyen": 2.3745,
+  "nul_q01": 1.0,
+  "nul_q99": 9.0,
+  "p": 0.13393303348325838
+ },
+ "doublons par section (chi2)": {
+  "observe": 6.19045092481252,
+  "nul_moyen": 8.054880561150744,
+  "nul_q01": 1.7750069690906303,
+  "nul_q99": 20.008704983494695,
+  "p": 0.7726136931534233
+ },
+ "doublons : quelle rune (chi2)": {
+  "observe": 25.953488372093027,
+  "nul_moyen": 28.68708614930419,
+  "nul_q01": 14.282029411764709,
+  "nul_q99": 49.33381443298969,
+  "p": 0.782608695652174
+ },
+ "delta_i + delta_(i+1) (chi2)": {
+  "observe": 17.906940310198966,
+  "nul_moyen": 28.450530987667324,
+  "nul_q01": 13.821896990319399,
+  "nul_q99": 50.19831420696102,
+  "p": 0.1409295352323838
+ },
+ "delta selon la rune precedente (chi2)": {
+  "observe": 802.1015243448533,
+  "nul_moyen": 785.7013144936396,
+  "nul_q01": 696.6206767242325,
+  "nul_q99": 880.8225096266684,
+  "p": 0.6636681659170415
+ },
+ "frequences des runes (chi2)": {
+  "observe": 26.361685705464648,
+  "nul_moyen": 26.64582795615931,
+  "nul_q01": 12.613411546773696,
+  "nul_q99": 45.132537820314894,
+  "p": 0.9815092453773113
+ },
+ "frequences des deltas non nuls (chi2)": {
+  "observe": 41.23497395225876,
+  "nul_moyen": 27.123352928953608,
+  "nul_q01": 13.216798543507446,
+  "nul_q99": 46.65764727402784,
+  "p": 0.06896551724137931
+ },
+ "taille compressee lzma (octets)": {
+  "observe": 8212,
+  "nul_moyen": 8210.314,
+  "nul_q01": 8200.0,
+  "nul_q99": 8220.0,
+  "p": 0.9975012493753124
+ },
+ "spectre : pic maximal / moyenne": {
+  "observe": 1.823067803031664,
+  "nul_moyen": 1.9010488886031471,
+  "nul_q01": 1.7410254141690742,
+  "nul_q99": 2.1696975066582564,
+  "p": 0.3968015992003998
+ },
+ "_bilan": {
+  "tests": 26,
+  "p_min": 0.0239880059970015,
+  "p_min_bonferroni": 0.623688155922039,
+  "taux_doublons": 0.006642465436008342
+ }
+}

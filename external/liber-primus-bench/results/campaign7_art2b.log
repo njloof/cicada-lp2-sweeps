@@ -1,0 +1,17 @@
+2026-11-24 02:10:25 [p0] campagne 7 (art2b) : n clés, 0 déjà faites, blocs de 300, 115 configurations
+2026-11-24 02:10:30 [p1] campagne 7 (art2b) : n clés, 4 déjà faites, blocs de 300, 115 configurations
+2026-11-24 02:25:00 [p0] *** ALERTE FORTE tout z=16.9 (chiffré mélangé : 4.0) Dukotah_cicada3301/corpus/B-liber-primus/PAGES.json gp|fwd z29|skip décalage 28551 : PAS une solution
+2026-11-24 02:29:10 [p0] 200 clés faites (200 au total) | 1126 s, 5.63 s par clé
+2026-11-24 02:32:19 [p1] 200 clés faites (204 au total) | 1310 s, 6.55 s par clé
+2026-11-24 02:33:59 [p0] *** ALERTE FORTE somme=499.9 (z=262.5 ; chiffré mélangé : 39.2) Dukotah_cicada3301/corpus/C-community/wikis/uncovering-cicada/export_cur_00280.xml num29|fwd z29|skip : PAS une solution
+2026-11-24 02:34:00 [p0] *** ALERTE FORTE somme=499.2 (z=19.3 ; chiffré mélangé : 39.0) Dukotah_cicada3301/corpus/C-community/wikis/uncovering-cicada/export_cur_00280.xml num28|fwd z29|skip : PAS une solution
+2026-11-24 02:41:24 [p0] 400 clés faites (400 au total) | 1860 s, 4.65 s par clé
+2026-11-24 02:44:57 [p1] 400 clés faites (404 au total) | 2067 s, 5.17 s par clé
+2026-11-24 02:44:57 [p0] *** ALERTE FORTE somme=355.9 (z=13.2 ; chiffré mélangé : 38.7) RiskAverseTech_cicada-ioc/data/processed/pages.json num29|fwd z29|skip : PAS une solution
+2026-11-24 02:44:57 [p0] *** ALERTE FORTE somme=354.1 (z=11.8 ; chiffré mélangé : 39.2) RiskAverseTech_cicada-ioc/data/processed/pages.json num28|fwd z29|skip : PAS une solution
+2026-11-24 02:45:47 [p0] campagne 7 (art2b) terminée : 513 clés
+2026-11-24 02:50:25 [p1] campagne 7 (art2b) terminée : 516 clés
+2026-11-24 02:50:39 [p0] campagne 7 (art2b) : n clés, 1025 déjà faites, blocs de 300, 115 configurations
+2026-11-24 02:50:45 [p1] campagne 7 (art2b) : n clés, 1025 déjà faites, blocs de 300, 115 configurations
+2026-11-24 02:51:28 [p0] campagne 7 (art2b) terminée : 1025 clés
+2026-11-24 02:51:34 [p1] campagne 7 (art2b) terminée : 1025 clés

@@ -1,0 +1,104 @@
+2026-11-26 11:14:37 lot2_mix_R_hasard0 : 2363 mots, 9252 termes, 121 clés, 12288 chaînes par clé visées, 0 déjà faites
+2026-11-26 11:19:00     1024 / 12288 chaînes par clé | médiane des clés -87.8 | meilleures clés [637, 28, 322] : 21.1 -2.2 -5.9 | reste ~0.8 h
+2026-11-26 11:23:23     2048 / 12288 chaînes par clé | médiane des clés -85.6 | meilleures clés [637, 322, 28] : 21.1 8.8 1.0 | reste ~0.7 h
+2026-11-26 11:27:45     3072 / 12288 chaînes par clé | médiane des clés -82.9 | meilleures clés [637, 322, 28] : 21.1 8.8 1.0 | reste ~0.7 h
+2026-11-26 11:32:07     4096 / 12288 chaînes par clé | médiane des clés -82.9 | meilleures clés [637, 322, 28] : 21.1 8.8 1.0 | reste ~0.6 h
+2026-11-26 11:36:29     5120 / 12288 chaînes par clé | médiane des clés -81.6 | meilleures clés [637, 322, 28] : 21.1 8.8 1.0 | reste ~0.5 h
+2026-11-26 11:40:52     6144 / 12288 chaînes par clé | médiane des clés -80.6 | meilleures clés [637, 322, 28] : 21.1 8.8 2.1 | reste ~0.4 h
+2026-11-26 11:45:14     7168 / 12288 chaînes par clé | médiane des clés -80.6 | meilleures clés [637, 28, 322] : 21.1 13.4 8.8 | reste ~0.4 h
+2026-11-26 11:49:36     8192 / 12288 chaînes par clé | médiane des clés -79.9 | meilleures clés [637, 28, 322] : 21.1 13.4 8.8 | reste ~0.3 h
+2026-11-26 11:53:58     9216 / 12288 chaînes par clé | médiane des clés -79.8 | meilleures clés [637, 28, 322] : 22.1 13.4 8.8 | reste ~0.2 h
+2026-11-26 11:58:21    10240 / 12288 chaînes par clé | médiane des clés -79.8 | meilleures clés [637, 28, 322] : 22.9 13.4 8.8 | reste ~0.1 h
+2026-11-26 12:02:43    11264 / 12288 chaînes par clé | médiane des clés -79.8 | meilleures clés [637, 28, 322] : 22.9 13.4 8.8 | reste ~0.1 h
+2026-11-26 12:07:05    12288 / 12288 chaînes par clé | médiane des clés -79.4 | meilleures clés [637, 28, 322] : 22.9 13.4 8.8 | reste ~0.0 h
+2026-11-26 12:07:05 bilan : {"texte": "hasard0", "orthographe": "R", "chaines_par_cle": 12288, "cles": 121, "mediane": -79.38990783691406, "top": [[637, 22.889019012451172], [28, 13.3941011428833], [322, 8.829743385314941], [427, -0.34264373779296875], [329, -5.272243499755859], [476, -12.618850708007812], [21, -13.55426025390625], [623, -13.990287780761719], [112, -14.148880958557129], [469, -18.089887619018555]]}
+2026-11-26 12:07:21 lot2_mix_L_hasard0 : 2363 mots, 9252 termes, 121 clés, 12288 chaînes par clé visées, 0 déjà faites
+2026-11-26 12:11:43     1024 / 12288 chaînes par clé | médiane des clés -217.9 | meilleures clés [28, 322, 308] : -90.0 -95.5 -114.0 | reste ~0.8 h
+2026-11-26 12:16:04     2048 / 12288 chaînes par clé | médiane des clés -214.8 | meilleures clés [28, 322, 308] : -90.0 -91.8 -114.0 | reste ~0.7 h
+2026-11-26 12:20:25     3072 / 12288 chaînes par clé | médiane des clés -214.7 | meilleures clés [28, 322, 308] : -85.1 -91.8 -114.0 | reste ~0.7 h
+2026-11-26 12:24:47     4096 / 12288 chaînes par clé | médiane des clés -210.4 | meilleures clés [28, 322, 308] : -85.1 -91.8 -114.0 | reste ~0.6 h
+2026-11-26 12:29:08     5120 / 12288 chaînes par clé | médiane des clés -208.5 | meilleures clés [28, 322, 308] : -85.1 -87.0 -114.0 | reste ~0.5 h
+2026-11-26 12:33:29     6144 / 12288 chaînes par clé | médiane des clés -208.5 | meilleures clés [322, 28, 308] : -84.6 -85.1 -107.9 | reste ~0.4 h
+2026-11-26 12:37:50     7168 / 12288 chaînes par clé | médiane des clés -208.5 | meilleures clés [322, 28, 308] : -84.6 -85.1 -107.9 | reste ~0.4 h
+2026-11-26 12:42:12     8192 / 12288 chaînes par clé | médiane des clés -208.1 | meilleures clés [322, 28, 308] : -84.6 -85.1 -107.9 | reste ~0.3 h
+2026-11-26 12:46:33     9216 / 12288 chaînes par clé | médiane des clés -207.6 | meilleures clés [322, 28, 329] : -84.6 -85.1 -105.9 | reste ~0.2 h
+2026-11-26 12:50:54    10240 / 12288 chaînes par clé | médiane des clés -207.6 | meilleures clés [322, 28, 329] : -84.6 -85.1 -105.9 | reste ~0.1 h
+2026-11-26 12:55:16    11264 / 12288 chaînes par clé | médiane des clés -206.1 | meilleures clés [322, 28, 329] : -80.2 -85.1 -105.9 | reste ~0.1 h
+2026-11-26 12:59:37    12288 / 12288 chaînes par clé | médiane des clés -206.1 | meilleures clés [322, 28, 329] : -80.2 -85.1 -105.9 | reste ~0.0 h
+2026-11-26 12:59:37 bilan : {"texte": "hasard0", "orthographe": "L", "chaines_par_cle": 12288, "cles": 121, "mediane": -206.13169860839844, "top": [[322, -80.20623779296875], [28, -85.14287567138672], [329, -105.88809967041016], [308, -107.89202117919922], [637, -124.32847595214844], [21, -126.86941528320312], [427, -128.69024658203125], [609, -128.81275939941406], [112, -129.973388671875], [231, -137.857421875]]}
+2026-11-26 12:59:53 lot2_mix_L_plante1 : 2002 mots, 8441 termes, 841 clés, 4096 chaînes par clé visées, 0 déjà faites
+2026-11-26 13:01:39   !!! ALERTE : clé 260, score 271.2 (seuil 120) — à vérifier, ce n'est PAS une solution
+2026-11-26 13:28:09     1024 / 4096 chaînes par clé | médiane des clés -184.9 | meilleures clés [260, 249, 255] : 273.4 272.6 268.1 | reste ~1.4 h
+2026-11-26 13:57:36     2048 / 4096 chaînes par clé | médiane des clés -182.9 | meilleures clés [249, 260, 255] : 281.3 273.4 268.1 | reste ~1.0 h
+2026-11-26 14:26:10     3072 / 4096 chaînes par clé | médiane des clés -181.7 | meilleures clés [249, 260, 255] : 281.3 274.8 270.3 | reste ~0.5 h
+2026-11-26 14:54:30     4096 / 4096 chaînes par clé | médiane des clés -180.4 | meilleures clés [249, 260, 255] : 287.2 277.0 270.3 | reste ~0.0 h
+2026-11-26 14:54:30 bilan : {"texte": "plante1", "orthographe": "L", "chaines_par_cle": 4096, "cles": 841, "mediane": -180.4421844482422, "top": [[249, 287.1532287597656], [260, 276.9695739746094], [255, 270.27508544921875], [242, 258.6377258300781], [254, 257.4675598144531], [240, 254.63087463378906], [241, 251.31053161621094], [235, 243.01654052734375], [256, 241.82479858398438], [239, 237.78700256347656]], "vraie_cle": 249, "runes_justes": 6, "score_vraie_cle": 287.1532287597656}
+2026-11-26 14:54:47 lot2_mix_L_lp : 2363 mots, 9252 termes, 841 clés, 16384 chaînes par clé visées, 0 déjà faites
+2026-11-26 15:27:42     1024 / 16384 chaînes par clé | médiane des clés -223.3 | meilleures clés [322, 340, 319] : -83.6 -90.4 -91.5 | reste ~8.2 h
+2026-11-26 16:00:36     2048 / 16384 chaînes par clé | médiane des clés -220.3 | meilleures clés [322, 25, 28] : -83.6 -86.2 -88.2 | reste ~7.7 h
+2026-11-26 16:33:30     3072 / 16384 chaînes par clé | médiane des clés -218.8 | meilleures clés [322, 25, 18] : -83.6 -86.2 -88.0 | reste ~7.1 h
+2026-11-26 17:07:33     4096 / 16384 chaînes par clé | médiane des clés -218.0 | meilleures clés [28, 322, 25] : -82.0 -83.6 -86.2 | reste ~6.6 h
+2026-11-26 17:42:28     5120 / 16384 chaînes par clé | médiane des clés -217.0 | meilleures clés [28, 322, 319] : -82.0 -83.6 -83.8 | reste ~6.1 h
+2026-11-26 18:18:19     6144 / 16384 chaînes par clé | médiane des clés -215.2 | meilleures clés [28, 322, 319] : -79.3 -83.6 -83.8 | reste ~5.7 h
+2026-11-26 18:54:08     7168 / 16384 chaînes par clé | médiane des clés -214.8 | meilleures clés [28, 319, 322] : -79.3 -82.7 -83.5 | reste ~5.1 h
+2026-11-26 19:30:06     8192 / 16384 chaînes par clé | médiane des clés -214.2 | meilleures clés [28, 322, 319] : -79.3 -82.0 -82.7 | reste ~4.6 h
+2026-11-26 20:06:04     9216 / 16384 chaînes par clé | médiane des clés -214.2 | meilleures clés [322, 28, 319] : -73.5 -79.3 -82.7 | reste ~4.0 h
+2026-11-26 20:42:00    10240 / 16384 chaînes par clé | médiane des clés -214.2 | meilleures clés [322, 28, 319] : -73.5 -79.3 -80.6 | reste ~3.5 h
+2026-11-26 21:15:58    11264 / 16384 chaînes par clé | médiane des clés -214.1 | meilleures clés [322, 28, 18] : -73.5 -79.3 -80.0 | reste ~2.9 h
+2026-11-26 21:48:57    12288 / 16384 chaînes par clé | médiane des clés -213.2 | meilleures clés [322, 25, 28] : -73.5 -78.8 -79.3 | reste ~2.3 h
+2026-11-26 22:21:51    13312 / 16384 chaînes par clé | médiane des clés -211.8 | meilleures clés [322, 25, 28] : -73.5 -78.8 -79.3 | reste ~1.7 h
+2026-11-26 22:54:45    14336 / 16384 chaînes par clé | médiane des clés -211.0 | meilleures clés [322, 25, 28] : -73.5 -78.8 -79.3 | reste ~1.1 h
+2026-11-26 23:27:45    15360 / 16384 chaînes par clé | médiane des clés -211.0 | meilleures clés [322, 25, 28] : -73.5 -78.8 -79.3 | reste ~0.6 h
+2026-11-27 00:01:24    16384 / 16384 chaînes par clé | médiane des clés -210.9 | meilleures clés [322, 25, 28] : -73.5 -78.8 -79.3 | reste ~0.0 h
+2026-11-27 00:01:24 bilan : {"texte": "lp", "orthographe": "L", "chaines_par_cle": 16384, "cles": 841, "mediane": -210.86093139648438, "top": [[322, -73.47747039794922], [25, -78.80998992919922], [28, -79.2774658203125], [18, -80.01996612548828], [319, -80.59283447265625], [340, -90.43962860107422], [101, -95.3323974609375], [430, -96.00150299072266], [622, -98.10892486572266], [3, -98.96000671386719]]}
+2026-11-27 00:01:47 lot2_mix_R_lp : 2363 mots, 9252 termes, 841 clés, 49152 chaînes par clé visées, 0 déjà faites
+2026-11-27 00:34:18     1024 / 49152 chaînes par clé | médiane des clés -91.7 | meilleures clés [340, 258, 3] : 42.1 32.4 29.8 | reste ~25.5 h
+2026-11-27 01:06:48     2048 / 49152 chaînes par clé | médiane des clés -89.1 | meilleures clés [340, 258, 3] : 42.1 32.4 29.8 | reste ~24.9 h
+2026-11-27 01:39:19     3072 / 49152 chaînes par clé | médiane des clés -87.8 | meilleures clés [340, 258, 3] : 42.1 32.4 29.8 | reste ~24.4 h
+2026-11-27 02:11:50     4096 / 49152 chaînes par clé | médiane des clés -85.0 | meilleures clés [340, 258, 3] : 42.1 32.4 31.0 | reste ~23.8 h
+2026-11-27 02:44:21     5120 / 49152 chaînes par clé | médiane des clés -84.9 | meilleures clés [340, 637, 258] : 42.1 32.6 32.4 | reste ~23.3 h
+2026-11-27 03:16:51     6144 / 49152 chaînes par clé | médiane des clés -84.7 | meilleures clés [340, 637, 258] : 42.1 32.6 32.4 | reste ~22.8 h
+2026-11-27 03:49:24     7168 / 49152 chaînes par clé | médiane des clés -84.7 | meilleures clés [340, 258, 637] : 42.1 33.5 32.6 | reste ~22.2 h
+2026-11-27 04:21:56     8192 / 49152 chaînes par clé | médiane des clés -84.3 | meilleures clés [340, 258, 637] : 42.1 33.5 32.6 | reste ~21.7 h
+2026-11-27 04:54:27     9216 / 49152 chaînes par clé | médiane des clés -83.7 | meilleures clés [340, 258, 637] : 42.1 33.5 32.6 | reste ~21.1 h
+2026-11-27 05:26:58    10240 / 49152 chaînes par clé | médiane des clés -83.7 | meilleures clés [340, 258, 637] : 42.1 33.5 32.6 | reste ~20.6 h
+2026-11-27 05:59:27    11264 / 49152 chaînes par clé | médiane des clés -83.0 | meilleures clés [340, 3, 258] : 51.3 37.4 33.5 | reste ~20.1 h
+2026-11-27 06:32:00    12288 / 49152 chaînes par clé | médiane des clés -82.4 | meilleures clés [340, 3, 258] : 51.3 37.4 33.5 | reste ~19.5 h
+2026-11-27 07:04:32    13312 / 49152 chaînes par clé | médiane des clés -81.9 | meilleures clés [340, 3, 258] : 51.3 37.4 33.5 | reste ~19.0 h
+2026-11-27 07:37:03    14336 / 49152 chaînes par clé | médiane des clés -81.7 | meilleures clés [340, 3, 258] : 51.3 37.4 35.5 | reste ~18.4 h
+2026-11-27 08:09:35    15360 / 49152 chaînes par clé | médiane des clés -81.5 | meilleures clés [340, 3, 258] : 51.3 37.4 35.5 | reste ~17.9 h
+2026-11-27 08:42:06    16384 / 49152 chaînes par clé | médiane des clés -81.0 | meilleures clés [340, 3, 258] : 51.3 37.4 35.5 | reste ~17.3 h
+2026-11-27 09:14:36    17408 / 49152 chaînes par clé | médiane des clés -80.4 | meilleures clés [340, 3, 258] : 51.3 37.4 35.5 | reste ~16.8 h
+2026-11-27 09:47:05    18432 / 49152 chaînes par clé | médiane des clés -80.3 | meilleures clés [340, 3, 258] : 51.3 37.4 35.5 | reste ~16.3 h
+2026-11-27 10:19:35    19456 / 49152 chaînes par clé | médiane des clés -79.6 | meilleures clés [340, 3, 258] : 51.3 37.4 35.5 | reste ~15.7 h
+2026-11-27 10:52:08    20480 / 49152 chaînes par clé | médiane des clés -79.6 | meilleures clés [340, 3, 258] : 51.3 37.4 35.5 | reste ~15.2 h
+2026-11-27 11:24:37    21504 / 49152 chaînes par clé | médiane des clés -79.6 | meilleures clés [340, 3, 258] : 51.3 37.4 35.5 | reste ~14.6 h
+2026-11-27 11:57:07    22528 / 49152 chaînes par clé | médiane des clés -79.6 | meilleures clés [340, 3, 258] : 51.3 37.4 35.5 | reste ~14.1 h
+2026-11-27 12:29:38    23552 / 49152 chaînes par clé | médiane des clés -79.4 | meilleures clés [340, 3, 258] : 51.3 37.4 36.5 | reste ~13.5 h
+2026-11-27 13:02:09    24576 / 49152 chaînes par clé | médiane des clés -79.4 | meilleures clés [340, 3, 258] : 51.3 37.4 36.5 | reste ~13.0 h
+2026-11-27 13:42:51    25600 / 49152 chaînes par clé | médiane des clés -79.3 | meilleures clés [340, 3, 258] : 51.3 37.4 36.5 | reste ~12.6 h
+2026-11-27 14:18:17    26624 / 49152 chaînes par clé | médiane des clés -79.3 | meilleures clés [340, 3, 258] : 51.3 37.4 36.5 | reste ~12.1 h
+2026-11-27 14:50:51    27648 / 49152 chaînes par clé | médiane des clés -79.1 | meilleures clés [340, 3, 258] : 51.3 37.4 36.5 | reste ~11.5 h
+2026-11-27 15:23:24    28672 / 49152 chaînes par clé | médiane des clés -79.1 | meilleures clés [340, 3, 258] : 51.3 37.4 36.5 | reste ~11.0 h
+2026-11-27 15:55:56    29696 / 49152 chaînes par clé | médiane des clés -79.1 | meilleures clés [340, 3, 258] : 51.3 37.4 36.5 | reste ~10.4 h
+2026-11-27 16:28:29    30720 / 49152 chaînes par clé | médiane des clés -79.1 | meilleures clés [340, 3, 258] : 51.3 37.4 36.5 | reste ~9.9 h
+2026-11-27 17:01:01    31744 / 49152 chaînes par clé | médiane des clés -79.0 | meilleures clés [340, 3, 258] : 51.3 37.4 36.5 | reste ~9.3 h
+2026-11-27 17:33:35    32768 / 49152 chaînes par clé | médiane des clés -79.0 | meilleures clés [340, 3, 258] : 51.3 37.4 36.5 | reste ~8.8 h
+2026-11-27 18:06:07    33792 / 49152 chaînes par clé | médiane des clés -79.0 | meilleures clés [340, 3, 258] : 51.3 37.4 36.5 | reste ~8.2 h
+2026-11-27 18:38:38    34816 / 49152 chaînes par clé | médiane des clés -79.0 | meilleures clés [340, 3, 258] : 51.3 37.4 36.5 | reste ~7.7 h
+2026-11-27 19:11:10    35840 / 49152 chaînes par clé | médiane des clés -78.6 | meilleures clés [340, 3, 258] : 51.3 37.4 36.5 | reste ~7.1 h
+2026-11-27 19:43:42    36864 / 49152 chaînes par clé | médiane des clés -78.6 | meilleures clés [340, 3, 258] : 51.3 37.4 36.5 | reste ~6.6 h
+2026-11-27 20:16:14    37888 / 49152 chaînes par clé | médiane des clés -78.6 | meilleures clés [340, 3, 258] : 51.3 37.4 36.5 | reste ~6.0 h
+2026-11-27 20:48:48    38912 / 49152 chaînes par clé | médiane des clés -78.6 | meilleures clés [340, 258, 3] : 51.3 40.3 37.4 | reste ~5.5 h
+2026-11-27 21:21:21    39936 / 49152 chaînes par clé | médiane des clés -78.6 | meilleures clés [340, 258, 3] : 51.3 40.3 37.4 | reste ~4.9 h
+2026-11-27 21:53:52    40960 / 49152 chaînes par clé | médiane des clés -78.5 | meilleures clés [340, 258, 641] : 51.3 40.3 38.2 | reste ~4.4 h
+2026-11-27 22:26:23    41984 / 49152 chaînes par clé | médiane des clés -78.5 | meilleures clés [340, 258, 641] : 51.3 40.3 38.2 | reste ~3.8 h
+2026-11-27 22:58:54    43008 / 49152 chaînes par clé | médiane des clés -78.5 | meilleures clés [340, 258, 641] : 51.3 40.3 38.2 | reste ~3.3 h
+2026-11-27 23:31:26    44032 / 49152 chaînes par clé | médiane des clés -78.5 | meilleures clés [340, 258, 641] : 51.3 40.3 38.2 | reste ~2.7 h
+2026-11-28 00:03:57    45056 / 49152 chaînes par clé | médiane des clés -78.5 | meilleures clés [340, 641, 258] : 51.3 41.4 40.3 | reste ~2.2 h
+2026-11-28 00:36:28    46080 / 49152 chaînes par clé | médiane des clés -78.5 | meilleures clés [340, 641, 258] : 51.3 41.4 40.3 | reste ~1.6 h
+2026-11-28 01:09:01    47104 / 49152 chaînes par clé | médiane des clés -78.5 | meilleures clés [340, 641, 258] : 51.3 41.4 40.3 | reste ~1.1 h
+2026-11-28 01:41:31    48128 / 49152 chaînes par clé | médiane des clés -78.5 | meilleures clés [340, 641, 258] : 51.3 41.4 40.3 | reste ~0.5 h
+2026-11-28 02:14:02    49152 / 49152 chaînes par clé | médiane des clés -78.3 | meilleures clés [340, 641, 258] : 51.3 41.4 40.3 | reste ~0.0 h
+2026-11-28 02:14:02 bilan : {"texte": "lp", "orthographe": "R", "chaines_par_cle": 49152, "cles": 841, "mediane": -78.27188873291016, "top": [[340, 51.303462982177734], [641, 41.44865798950195], [258, 40.25149154663086], [3, 37.41734313964844], [637, 35.794036865234375], [251, 33.662628173828125], [25, 30.973913192749023], [319, 30.582374572753906], [18, 27.583778381347656], [250, 26.51260757446289]]}
+LOT2MIX FINI

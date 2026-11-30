@@ -1,0 +1,218 @@
+.venv\Lib\site-packages\cupy\_environment.py:286: UserWarning: CUDA path could not be detected. Set CUDA_PATH environment variable if CuPy fails to load.
+  warnings.warn(
+2026-11-21 19:34:21 démarrage / reprise (noyau v3) : 0 tâches déjà faites
+2026-11-21 19:34:22 rapide : 0 livres déjà terminés, sautés sans relecture
+2026-11-21 19:37:46 rapide : 200 livres (200 prêts au total) | 20800 tâches, 204 s
+2026-11-21 19:40:45 rapide : 400 livres (400 prêts au total) | 41600 tâches, 384 s
+2026-11-21 19:43:46 rapide : 600 livres (600 prêts au total) | 62400 tâches, 564 s
+2026-11-21 19:46:40 rapide : 800 livres (800 prêts au total) | 83200 tâches, 738 s
+2026-11-21 19:49:39 rapide : 1000 livres (1000 prêts au total) | 104000 tâches, 917 s
+2026-11-21 19:52:32 rapide : 1200 livres (1200 prêts au total) | 124800 tâches, 1090 s
+2026-11-21 19:55:47 rapide : 1400 livres (1400 prêts au total) | 145600 tâches, 1285 s
+2026-11-21 19:58:46 rapide : 1600 livres (1600 prêts au total) | 166400 tâches, 1464 s
+Traceback (most recent call last):
+  File "bench\campaign4.py", line 333, in <module>
+    report() if '--report' in sys.argv else main()
+                                            ^^^^^^
+  File "bench\campaign4.py", line 280, in main
+    if not run_phase(cp, keyscan, pool, pname, cfgs, rank, follow_download=True):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "bench\campaign4.py", line 255, in run_phase
+    n = process_book(cp, keyscan, cfgs, preps, done, path, runes)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "bench\campaign4.py", line 201, in process_book
+    summ = keyscan.scan_summarize(kg, prep)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "bench\keyscan.py", line 287, in scan_summarize
+    return summarize(scan_multi(key_gpu, prep, wpb), k)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "bench\keyscan.py", line 268, in summarize
+    i = work.argmax(axis=1)
+        ^^^^^^^^^^^^^^^^^^^
+  File "cupy/_core/core.pyx", line 1298, in cupy._core.core._ndarray_base.argmax
+  File "cupy/_core/core.pyx", line 1315, in cupy._core.core._ndarray_base.argmax
+  File "cupy/_core/_routines_statistics.pyx", line 112, in cupy._core._routines_statistics._ndarray_argmax
+  File "cupy/_core/_reduction.pyx", line 617, in cupy._core._reduction._SimpleReductionKernel.__call__
+  File "cupy/_core/_reduction.pyx", line 353, in cupy._core._reduction._AbstractReductionKernel._call
+ValueError: zero-size array to reduction operation cupy_argmax which has no identity
+.venv\Lib\site-packages\cupy\_environment.py:286: UserWarning: CUDA path could not be detected. Set CUDA_PATH environment variable if CuPy fails to load.
+  warnings.warn(
+2026-11-21 20:01:16 démarrage / reprise (noyau v3) : 0 tâches déjà faites
+2026-11-21 20:01:16 rapide : 1745 livres déjà terminés, sautés sans relecture
+2026-11-21 20:03:53 rapide : 200 livres (1945 prêts au total) | 20800 tâches, 157 s
+2026-11-21 20:06:25 rapide : 400 livres (2145 prêts au total) | 41600 tâches, 310 s
+2026-11-21 20:09:03 rapide : 600 livres (2345 prêts au total) | 62400 tâches, 467 s
+2026-11-21 20:11:33 rapide : 800 livres (2545 prêts au total) | 83200 tâches, 617 s
+2026-11-21 20:13:58 rapide : 1000 livres (2745 prêts au total) | 104000 tâches, 762 s
+2026-11-21 20:15:34 *** ALERTE z=9.5 73490d4bfad088e1|letters|rev|consume|p0-2 (66167.txt) décalage 365600 | moitiés [(2.47, 6635), (5.59, 5)] | clé anormal : ce n'est PAS une solution
+2026-11-21 20:16:31 rapide : 1200 livres (2945 prêts au total) | 124800 tâches, 915 s
+2026-11-21 20:18:50 rapide : 1400 livres (3145 prêts au total) | 145600 tâches, 1055 s
+2026-11-21 20:21:14 rapide : 1600 livres (3345 prêts au total) | 166400 tâches, 1198 s
+2026-11-21 20:23:38 rapide : 1800 livres (3545 prêts au total) | 187200 tâches, 1342 s
+2026-11-21 20:26:01 rapide : 2000 livres (3745 prêts au total) | 208000 tâches, 1486 s
+2026-11-21 20:28:23 rapide : 2200 livres (3945 prêts au total) | 228800 tâches, 1627 s
+2026-11-21 20:30:35 rapide : 2400 livres (4145 prêts au total) | 249600 tâches, 1759 s
+2026-11-21 20:32:56 rapide : 2600 livres (4345 prêts au total) | 270400 tâches, 1900 s
+2026-11-21 20:35:17 rapide : 2800 livres (4545 prêts au total) | 291200 tâches, 2041 s
+2026-11-21 20:37:17 rapide : 3000 livres (4745 prêts au total) | 312000 tâches, 2161 s
+2026-11-21 20:39:15 rapide : 3200 livres (4945 prêts au total) | 332800 tâches, 2280 s
+2026-11-21 20:41:09 rapide : 3400 livres (5145 prêts au total) | 353600 tâches, 2393 s
+2026-11-21 20:42:27 *** ALERTE z=9.0 b9ba40a6c5c31725|gp|rev|skip|p23-26 (75721.txt) décalage 220868 | moitiés [(6.29, 1), (2.71, 2125)] | clé anormal : ce n'est PAS une solution
+2026-11-21 20:43:18 rapide : 3600 livres (5345 prêts au total) | 374400 tâches, 2522 s
+2026-11-21 20:45:16 rapide : 3800 livres (5545 prêts au total) | 395200 tâches, 2640 s
+2026-11-21 20:47:18 rapide : 4000 livres (5745 prêts au total) | 416000 tâches, 2762 s
+2026-11-21 20:49:20 rapide : 4200 livres (5945 prêts au total) | 436800 tâches, 2885 s
+2026-11-21 20:51:27 rapide : 4400 livres (6145 prêts au total) | 457600 tâches, 3011 s
+2026-11-21 20:53:20 rapide : 4600 livres (6345 prêts au total) | 478400 tâches, 3124 s
+2026-11-21 20:55:10 rapide : 4800 livres (6545 prêts au total) | 499200 tâches, 3234 s
+2026-11-21 20:57:01 rapide : 5000 livres (6745 prêts au total) | 520000 tâches, 3345 s
+2026-11-21 20:58:56 rapide : 5200 livres (6945 prêts au total) | 540800 tâches, 3460 s
+2026-11-21 21:00:40 rapide : 5400 livres (7145 prêts au total) | 561600 tâches, 3564 s
+2026-11-21 21:02:32 rapide : 5600 livres (7345 prêts au total) | 582400 tâches, 3676 s
+2026-11-21 21:04:28 rapide : 5800 livres (7545 prêts au total) | 603200 tâches, 3792 s
+2026-11-21 21:06:20 rapide : 6000 livres (7745 prêts au total) | 624000 tâches, 3904 s
+2026-11-21 21:08:13 rapide : 6200 livres (7945 prêts au total) | 644800 tâches, 4017 s
+2026-11-21 21:09:58 rapide : 6400 livres (8145 prêts au total) | 665600 tâches, 4122 s
+2026-11-21 21:11:44 rapide : 6600 livres (8345 prêts au total) | 686400 tâches, 4228 s
+2026-11-21 21:13:24 rapide : 6800 livres (8545 prêts au total) | 707200 tâches, 4328 s
+2026-11-21 21:15:10 rapide : 7000 livres (8745 prêts au total) | 728000 tâches, 4434 s
+2026-11-21 21:16:43 rapide : 7200 livres (8945 prêts au total) | 748800 tâches, 4527 s
+2026-11-21 21:18:21 rapide : 7400 livres (9145 prêts au total) | 769600 tâches, 4625 s
+2026-11-21 21:20:04 rapide : 7600 livres (9345 prêts au total) | 790400 tâches, 4728 s
+2026-11-21 21:21:48 rapide : 7800 livres (9545 prêts au total) | 811200 tâches, 4832 s
+2026-11-21 21:23:29 rapide : 8000 livres (9745 prêts au total) | 832000 tâches, 4933 s
+2026-11-21 21:25:04 rapide : 8200 livres (9945 prêts au total) | 852800 tâches, 5028 s
+2026-11-21 21:26:36 rapide : 8400 livres (10145 prêts au total) | 873600 tâches, 5121 s
+2026-11-21 21:28:20 rapide : 8600 livres (10345 prêts au total) | 894400 tâches, 5224 s
+2026-11-21 21:29:52 rapide : 8800 livres (10545 prêts au total) | 915200 tâches, 5316 s
+2026-11-21 21:31:26 rapide : 9000 livres (10745 prêts au total) | 936000 tâches, 5410 s
+2026-11-21 21:32:58 rapide : 9200 livres (10945 prêts au total) | 956800 tâches, 5503 s
+2026-11-21 21:34:32 rapide : 9400 livres (11145 prêts au total) | 977600 tâches, 5596 s
+2026-11-21 21:36:00 rapide : 9600 livres (11345 prêts au total) | 998400 tâches, 5684 s
+2026-11-21 21:37:38 rapide : 9800 livres (11545 prêts au total) | 1019200 tâches, 5782 s
+2026-11-21 21:39:23 rapide : 10000 livres (11745 prêts au total) | 1040000 tâches, 5888 s
+2026-11-21 21:40:57 rapide : 10200 livres (11945 prêts au total) | 1060800 tâches, 5981 s
+2026-11-21 21:42:27 rapide : 10400 livres (12145 prêts au total) | 1081600 tâches, 6071 s
+2026-11-21 21:44:03 rapide : 10600 livres (12345 prêts au total) | 1102400 tâches, 6168 s
+2026-11-21 21:45:33 rapide : 10800 livres (12545 prêts au total) | 1123200 tâches, 6258 s
+2026-11-21 21:47:04 rapide : 11000 livres (12745 prêts au total) | 1144000 tâches, 6348 s
+2026-11-21 21:48:29 rapide : 11200 livres (12945 prêts au total) | 1164800 tâches, 6433 s
+2026-11-21 21:50:01 rapide : 11400 livres (13145 prêts au total) | 1185600 tâches, 6526 s
+2026-11-21 21:51:33 rapide : 11600 livres (13345 prêts au total) | 1206400 tâches, 6617 s
+2026-11-21 21:53:06 rapide : 11800 livres (13545 prêts au total) | 1227200 tâches, 6710 s
+2026-11-21 21:54:33 rapide : 12000 livres (13745 prêts au total) | 1248000 tâches, 6797 s
+2026-11-21 21:56:00 rapide : 12200 livres (13945 prêts au total) | 1268800 tâches, 6884 s
+2026-11-21 21:57:32 rapide : 12400 livres (14145 prêts au total) | 1289600 tâches, 6976 s
+2026-11-21 21:59:10 rapide : 12600 livres (14345 prêts au total) | 1310400 tâches, 7074 s
+2026-11-21 22:00:31 rapide : 12800 livres (14545 prêts au total) | 1331200 tâches, 7156 s
+2026-11-21 22:01:56 rapide : 13000 livres (14745 prêts au total) | 1352000 tâches, 7240 s
+2026-11-21 22:03:19 rapide : 13200 livres (14945 prêts au total) | 1372800 tâches, 7323 s
+2026-11-21 22:04:49 rapide : 13400 livres (15145 prêts au total) | 1393600 tâches, 7413 s
+2026-11-21 22:06:03 rapide : 13600 livres (15345 prêts au total) | 1414400 tâches, 7487 s
+2026-11-21 22:07:20 rapide : 13800 livres (15545 prêts au total) | 1435200 tâches, 7564 s
+2026-11-21 22:08:49 rapide : 14000 livres (15745 prêts au total) | 1456000 tâches, 7653 s
+2026-11-21 22:09:09 rapide terminée : 14034 livres, 1459536 tâches
+2026-11-21 22:09:10 decimee : 0 livres déjà terminés, sautés sans relecture
+2026-11-21 22:10:42 *** ALERTE z=9.1 60dd4ff5bf9ec86e|letters|fwd|dec9|chain|skip|p0-2 (20228.txt) décalage 680973 | moitiés [(4.68, 67), (5.11, 23)] | clé anormal : ce n'est PAS une solution
+2026-11-21 22:18:03 decimee : 200 livres (200 prêts au total) | 115200 tâches, 533 s
+2026-11-21 22:21:58 *** ALERTE z=9.4 2187b2a9b207a312|gp|rev|dec10|chain|skip|p0-2 (36708.txt) décalage 309926 | moitiés [(5.22, 8), (7.03, 1)] | clé anormal : ce n'est PAS une solution
+2026-11-21 22:22:13 *** ALERTE z=9.1 86263c43fb85d158|letters|fwd|dec6|chain|consume|p23-26 (15532.txt) décalage 204716 | moitiés [(3.23, 445), (5.06, 4)] | clé texte : ce n'est PAS une solution
+2026-11-21 22:25:54 decimee : 400 livres (400 prêts au total) | 230400 tâches, 1004 s
+2026-11-21 22:33:37 decimee : 600 livres (600 prêts au total) | 345600 tâches, 1467 s
+2026-11-21 22:41:06 decimee : 800 livres (800 prêts au total) | 460800 tâches, 1917 s
+2026-11-21 22:48:51 decimee : 1000 livres (1000 prêts au total) | 576000 tâches, 2381 s
+2026-11-21 22:52:57 *** ALERTE z=9.0 268dfc3dde0c9cb9|gp|fwd|dec5|chain|consume|p27-32 (14158.txt) décalage 343418 | moitiés [(5.24, 13), (4.16, 182)] | clé anormal : ce n'est PAS une solution
+2026-11-21 22:56:23 decimee : 1200 livres (1200 prêts au total) | 691200 tâches, 2833 s
+2026-11-21 23:04:53 decimee : 1400 livres (1400 prêts au total) | 806400 tâches, 3344 s
+2026-11-21 23:12:40 decimee : 1600 livres (1600 prêts au total) | 921600 tâches, 3810 s
+2026-11-21 23:13:45 *** ALERTE z=9.3 ec967082f579dc09|gp|rev|dec5|chain|consume|p8-14 (79346.txt) décalage 80741 | moitiés [(3.75, 138), (5.52, 1)] | clé texte : ce n'est PAS une solution
+2026-11-21 23:20:26 decimee : 1800 livres (1800 prêts au total) | 1036800 tâches, 4277 s
+2026-11-21 23:20:34 *** ALERTE z=9.0 220e42e609554683|gp|rev|dec10|chain|consume|p3-7 (41382.txt) décalage 389654 | moitiés [(4.96, 13), (3.43, 728)] | clé anormal : ce n'est PAS une solution
+2026-11-21 23:27:15 decimee : 2000 livres (2000 prêts au total) | 1152000 tâches, 4685 s
+2026-11-21 23:33:47 decimee : 2200 livres (2200 prêts au total) | 1267200 tâches, 5077 s
+2026-11-21 23:40:54 decimee : 2400 livres (2400 prêts au total) | 1382400 tâches, 5505 s
+2026-11-21 23:48:05 decimee : 2600 livres (2600 prêts au total) | 1497600 tâches, 5935 s
+2026-11-21 23:54:47 decimee : 2800 livres (2800 prêts au total) | 1612800 tâches, 6337 s
+2026-11-21 23:55:21 *** ALERTE z=9.1 8e3fee6e99c77dd9|letters|fwd|dec6|chain|skip|p0-2 (75971.txt) décalage 488836 | moitiés [(4.39, 66), (4.0, 219)] | clé anormal : ce n'est PAS une solution
+2026-11-22 00:01:24 decimee : 3000 livres (3000 prêts au total) | 1728000 tâches, 6735 s
+2026-11-22 00:07:45 decimee : 3200 livres (3200 prêts au total) | 1843200 tâches, 7116 s
+2026-11-22 00:14:31 decimee : 3400 livres (3400 prêts au total) | 1958400 tâches, 7521 s
+2026-11-22 00:21:08 decimee : 3600 livres (3600 prêts au total) | 2073600 tâches, 7919 s
+2026-11-22 00:27:20 decimee : 3800 livres (3800 prêts au total) | 2188800 tâches, 8291 s
+2026-11-22 00:33:36 decimee : 4000 livres (4000 prêts au total) | 2304000 tâches, 8667 s
+2026-11-22 00:39:33 decimee : 4200 livres (4200 prêts au total) | 2419200 tâches, 9024 s
+2026-11-22 00:41:13 *** ALERTE z=9.3 6da1df4149ef9cb1|letters|fwd|dec4|chain|consume|p0-2 (49592.txt) décalage 282359 | moitiés [(4.91, 17), (6.94, 1)] | clé anormal : ce n'est PAS une solution
+2026-11-22 00:45:45 *** ALERTE z=9.1 662719346acad118|gp|rev|dec7|chain|skip|p0-2 (77701.txt) décalage 418131 | moitiés [(4.4, 60), (5.52, 6)] | clé anormal : ce n'est PAS une solution
+2026-11-22 00:46:00 decimee : 4400 livres (4400 prêts au total) | 2534400 tâches, 9410 s
+2026-11-22 00:52:16 decimee : 4600 livres (4600 prêts au total) | 2649600 tâches, 9787 s
+2026-11-22 00:57:24 decimee : 4800 livres (4800 prêts au total) | 2764800 tâches, 10095 s
+2026-11-22 01:02:30 decimee : 5000 livres (5000 prêts au total) | 2880000 tâches, 10400 s
+2026-11-22 01:07:50 decimee : 5200 livres (5200 prêts au total) | 2995200 tâches, 10721 s
+2026-11-22 01:13:31 *** ALERTE z=9.2 0336bd9f42c41ec6|letters|fwd|dec2|chain|consume|p0-2 (39679.txt) décalage 262295 | moitiés [(4.84, 20), (3.74, 340)] | clé anormal : ce n'est PAS une solution
+2026-11-22 01:13:35 decimee : 5400 livres (5400 prêts au total) | 3110400 tâches, 11066 s
+2026-11-22 01:16:23 *** ALERTE z=9.4 f48fda514b6e4c17|letters|fwd|dec8|chain|consume|p33-39 (22192.txt) décalage 79709 | moitiés [(2.44, 1052), (6.62, 1)] | clé anormal : ce n'est PAS une solution
+2026-11-22 01:18:31 decimee : 5600 livres (5600 prêts au total) | 3225600 tâches, 11361 s
+2026-11-22 01:23:53 decimee : 5800 livres (5800 prêts au total) | 3340800 tâches, 11684 s
+2026-11-22 01:29:19 decimee : 6000 livres (6000 prêts au total) | 3456000 tâches, 12009 s
+2026-11-22 01:34:55 decimee : 6200 livres (6200 prêts au total) | 3571200 tâches, 12346 s
+2026-11-22 01:37:16 *** ALERTE z=9.1 c76d9b9733301746|gp|rev|dec8|chain|consume|p23-26 (47946.txt) décalage 1234010 | moitiés [(5.71, 3), (3.78, 570)] | clé anormal : ce n'est PAS une solution
+2026-11-22 01:39:38 decimee : 6400 livres (6400 prêts au total) | 3686400 tâches, 12628 s
+2026-11-22 01:44:41 decimee : 6600 livres (6600 prêts au total) | 3801600 tâches, 12932 s
+2026-11-22 01:49:25 decimee : 6800 livres (6800 prêts au total) | 3916800 tâches, 13215 s
+2026-11-22 01:54:22 decimee : 7000 livres (7000 prêts au total) | 4032000 tâches, 13512 s
+2026-11-22 01:59:03 decimee : 7200 livres (7200 prêts au total) | 4147200 tâches, 13794 s
+2026-11-22 02:03:47 decimee : 7400 livres (7400 prêts au total) | 4262400 tâches, 14077 s
+2026-11-22 02:08:52 decimee : 7600 livres (7600 prêts au total) | 4377600 tâches, 14383 s
+2026-11-22 02:13:52 decimee : 7800 livres (7800 prêts au total) | 4492800 tâches, 14683 s
+2026-11-22 02:18:32 decimee : 8000 livres (8000 prêts au total) | 4608000 tâches, 14962 s
+2026-11-22 02:23:06 decimee : 8200 livres (8200 prêts au total) | 4723200 tâches, 15236 s
+2026-11-22 02:27:24 decimee : 8400 livres (8400 prêts au total) | 4838400 tâches, 15495 s
+2026-11-22 02:31:40 decimee : 8600 livres (8600 prêts au total) | 4953600 tâches, 15751 s
+2026-11-22 02:31:44 *** ALERTE z=9.1 fd22074743f57f03|gp|rev|dec9|chain|skip|p0-2 (67054.txt) décalage 433592 | moitiés [(4.49, 97), (5.64, 3)] | clé anormal : ce n'est PAS une solution
+2026-11-22 02:36:16 decimee : 8800 livres (8800 prêts au total) | 5068800 tâches, 16027 s
+2026-11-22 02:40:17 decimee : 9000 livres (9000 prêts au total) | 5184000 tâches, 16267 s
+2026-11-22 02:44:24 decimee : 9200 livres (9200 prêts au total) | 5299200 tâches, 16515 s
+2026-11-22 02:49:01 decimee : 9400 livres (9400 prêts au total) | 5414400 tâches, 16792 s
+2026-11-22 02:53:31 decimee : 9600 livres (9600 prêts au total) | 5529600 tâches, 17062 s
+2026-11-22 02:57:47 decimee : 9800 livres (9800 prêts au total) | 5644800 tâches, 17317 s
+2026-11-22 03:01:39 decimee : 10000 livres (10000 prêts au total) | 5760000 tâches, 17550 s
+2026-11-22 03:02:07 *** ALERTE z=9.4 0a5370b47817d1af|gp|fwd|dec6|chain|consume|p0-2 (49164.txt) décalage 162584 | moitiés [(4.34, 39), (3.47, 271)] | clé anormal : ce n'est PAS une solution
+2026-11-22 03:03:10 *** ALERTE z=9.0 ed259aef58e83c38|letters|fwd|dec6|chain|skip|p0-2 (39404.txt) décalage 277078 | moitiés [(4.74, 29), (5.23, 6)] | clé anormal : ce n'est PAS une solution
+2026-11-22 03:05:07 *** ALERTE z=9.2 82df211afb919ba8|gp|rev|dec7|chain|skip|p0-2 (51934.txt) décalage 1411 | moitiés [(4.9, 9), (4.05, 71)] | clé anormal : ce n'est PAS une solution
+2026-11-22 03:05:47 decimee : 10200 livres (10200 prêts au total) | 5875200 tâches, 17797 s
+2026-11-22 03:09:58 *** ALERTE z=9.2 0538ec212379a037|gp|fwd|dec3|chain|consume|p8-14 (22262.txt) décalage 72863 | moitiés [(3.22, 774), (5.11, 4)] | clé anormal : ce n'est PAS une solution
+2026-11-22 03:10:28 decimee : 10400 livres (10400 prêts au total) | 5990400 tâches, 18079 s
+2026-11-22 03:11:23 *** ALERTE z=9.1 7d616ed075622a62|gp|fwd|dec8|chain|skip|p0-2 (38988.txt) décalage 29017 | moitiés [(3.67, 86), (4.76, 5)] | clé anormal : ce n'est PAS une solution
+2026-11-22 03:14:11 decimee : 10600 livres (10600 prêts au total) | 6105600 tâches, 18302 s
+2026-11-22 03:18:21 decimee : 10800 livres (10800 prêts au total) | 6220800 tâches, 18552 s
+2026-11-22 03:22:16 decimee : 11000 livres (11000 prêts au total) | 6336000 tâches, 18787 s
+2026-11-22 03:23:28 *** ALERTE z=9.3 1369ec54aeb2cb7a|letters|fwd|dec10|chain|consume|p0-2 (13769.txt) décalage 270746 | moitiés [(4.23, 49), (4.64, 12)] | clé anormal : ce n'est PAS une solution
+2026-11-22 03:26:13 decimee : 11200 livres (11200 prêts au total) | 6451200 tâches, 19024 s
+2026-11-22 03:30:02 decimee : 11400 livres (11400 prêts au total) | 6566400 tâches, 19252 s
+2026-11-22 03:34:37 decimee : 11600 livres (11600 prêts au total) | 6681600 tâches, 19527 s
+2026-11-22 03:38:45 decimee : 11800 livres (11800 prêts au total) | 6796800 tâches, 19775 s
+2026-11-22 03:42:39 decimee : 12000 livres (12000 prêts au total) | 6912000 tâches, 20009 s
+2026-11-22 03:43:09 *** ALERTE z=9.0 8a623cd3a6bfcce8|gp|fwd|dec9|chain|skip|p3-7 (67220.txt) décalage 132049 | moitiés [(6.84, 1), (3.17, 559)] | clé texte : ce n'est PAS une solution
+2026-11-22 03:46:30 decimee : 12200 livres (12200 prêts au total) | 7027200 tâches, 20241 s
+2026-11-22 03:50:40 decimee : 12400 livres (12400 prêts au total) | 7142400 tâches, 20490 s
+2026-11-22 03:54:28 decimee : 12600 livres (12600 prêts au total) | 7257600 tâches, 20718 s
+2026-11-22 03:58:15 decimee : 12800 livres (12800 prêts au total) | 7372800 tâches, 20946 s
+2026-11-22 04:02:01 decimee : 13000 livres (13000 prêts au total) | 7488000 tâches, 21172 s
+2026-11-22 04:05:41 decimee : 13200 livres (13200 prêts au total) | 7603200 tâches, 21392 s
+2026-11-22 04:09:39 decimee : 13400 livres (13400 prêts au total) | 7718400 tâches, 21629 s
+2026-11-22 04:13:18 decimee : 13600 livres (13600 prêts au total) | 7833600 tâches, 21849 s
+2026-11-22 04:16:58 decimee : 13800 livres (13800 prêts au total) | 7948800 tâches, 22068 s
+2026-11-22 04:20:39 decimee : 14000 livres (14000 prêts au total) | 8064000 tâches, 22289 s
+2026-11-22 04:23:12 *** ALERTE z=9.0 7a0b7e1495e259d0|gp|rev|dec8|chain|consume|p0-2 (57115.txt) décalage 118276 | moitiés [(5.22, 6), (2.98, 707)] | clé anormal : ce n'est PAS une solution
+2026-11-22 04:24:37 decimee : 14200 livres (14200 prêts au total) | 8179200 tâches, 22528 s
+2026-11-22 04:28:21 decimee : 14400 livres (14400 prêts au total) | 8294400 tâches, 22751 s
+2026-11-22 04:31:41 decimee : 14600 livres (14600 prêts au total) | 8409600 tâches, 22951 s
+2026-11-22 04:35:13 decimee : 14800 livres (14800 prêts au total) | 8524800 tâches, 23163 s
+2026-11-22 04:38:47 decimee : 15000 livres (15000 prêts au total) | 8640000 tâches, 23378 s
+2026-11-22 04:42:15 decimee : 15200 livres (15200 prêts au total) | 8755200 tâches, 23585 s
+2026-11-22 04:44:11 *** ALERTE z=9.4 2a98a0388c8be1c4|letters|fwd|dec8|chain|consume|p0-2 (76908.txt) décalage 96757 | moitiés [(5.57, 2), (4.52, 7)] | clé anormal : ce n'est PAS une solution
+2026-11-22 04:45:07 decimee : 15400 livres (15400 prêts au total) | 8870400 tâches, 23758 s
+2026-11-22 04:48:23 decimee : 15600 livres (15600 prêts au total) | 8985600 tâches, 23953 s
+2026-11-22 04:52:04 decimee terminée : 15779 livres, 9088704 tâches
+2026-11-22 04:52:04 campagne 4 terminée
+écrit campaign\REPORT5.md

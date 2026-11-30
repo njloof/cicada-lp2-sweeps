@@ -1,0 +1,26 @@
+A1  loi de S = c(i) + 2c(i-6) dans le mot : N = 1290 ; χ² total 64.9 (28 ddl) ; sans la valeur 24 : 36.5 (27 ddl)
+    comptes par valeur : 0:51 1:49 2:54 3:37 4:44 5:25 6:36 7:36 8:36 9:44 10:50 11:57 12:51 13:48 14:39 15:52 16:49 17:34 18:38 19:53 20:38 21:41 22:36 23:40 24:80 25:47 26:35 27:44 28:46
+A2  les 80 paires par valeur de c(i-6) : χ² contre « proportionnel » 36.5 (28 ddl) ; max 7
+A3  par section            0:6/79(7.6%) 1:6/106(5.7%) 2:10/184(5.4%) 3:13/178(7.3%) 4:5/100(5.0%) 5:11/144(7.6%) 6:9/162(5.6%) 7:20/302(6.6%) 8:0/35(0.0%)
+A3  par longueur de mot    7:8/216(3.7%) 8:21/312(6.7%) 9:20/234(8.5%) 10:7/208(3.4%) 11:14/160(8.8%) 12:8/108(7.4%) 13:2/52(3.8%)
+A3  par position de départ 0:33/559(5.9%) 1:19/343(5.5%) 2:12/187(6.4%) 3:6/109(5.5%) 4:8/57(14.0%) 5:2/35(5.7%)
+A3  coupure de ligne entre 0:58/965(6.0%) 1:22/325(6.8%)
+A3  position de fin = fin de mot 0:48/731(6.6%) 1:32/559(5.7%)
+A4  paires voisines toutes deux vraies : 3 (attendu si indépendantes 2.8 sur 731 couples)
+A3  doublon entre les deux 0:78/1241(6.3%) 1:2/49(4.1%)
+B   T à 6 d'écart : 1290 paires, 80 vraies (6.20 %) ; 36 cases (longueur, position)
+    log-vraisemblance : hasard (1/29) -311.8 | taux plat -299.9 (1 paramètre)
+    anglais R : attendu 123.6 vraies (observé 80 sur ces cases) | logV -309.7 (plat -299.9, hasard -311.8) | forme : corrélation +0.16 (nul -0.01 ± 0.19, p = 0.175)
+    anglais L : attendu 120.6 vraies (observé 80 sur ces cases) | logV -310.5 (plat -299.9, hasard -311.8) | forme : corrélation +0.00 (nul -0.01 ± 0.17, p = 0.464)
+    anglais T : attendu 127.4 vraies (observé 80 sur ces cases) | logV -312.8 (plat -299.9, hasard -311.8) | forme : corrélation +0.04 (nul -0.01 ± 0.18, p = 0.424)
+    anglais A : attendu 118.8 vraies (observé 80 sur ces cases) | logV -310.1 (plat -299.9, hasard -311.8) | forme : corrélation -0.02 (nul -0.01 ± 0.17, p = 0.524)
+    par longueur (observé %) : 7:3.7 8:6.7 9:8.5 10:3.4 11:8.8 12:7.4 13:3.6 14:4.2
+    anglais R par longueur (%) : 7:5.0 8:4.6 9:7.4 10:6.4 11:8.6 12:7.3 13:10.2 14:8.5
+B   égalité à 5 d'écart : 2105 paires, 104 vraies (4.94 %) ; 45 cases (longueur, position)
+    log-vraisemblance : hasard (1/29) -420.4 | taux plat -414.2 (1 paramètre)
+    anglais R : attendu 187.9 vraies (observé 104 sur ces cases) | logV -441.1 (plat -414.2, hasard -420.4) | forme : corrélation +0.09 (nul +0.00 ± 0.15, p = 0.277)
+    anglais L : attendu 201.8 vraies (observé 104 sur ces cases) | logV -448.9 (plat -414.2, hasard -420.4) | forme : corrélation +0.07 (nul -0.01 ± 0.15, p = 0.272)
+    anglais T : attendu 189.0 vraies (observé 104 sur ces cases) | logV -441.1 (plat -414.2, hasard -420.4) | forme : corrélation +0.11 (nul +0.00 ± 0.16, p = 0.267)
+    anglais A : attendu 197.4 vraies (observé 104 sur ces cases) | logV -446.0 (plat -414.2, hasard -420.4) | forme : corrélation +0.09 (nul -0.00 ± 0.14, p = 0.244)
+    par longueur (observé %) : 6:3.5 7:4.4 8:4.7 9:4.8 10:7.7 11:4.2 12:4.8 13:9.4 14:7.4
+    anglais R par longueur (%) : 6:2.7 7:6.4 8:6.8 9:5.8 10:5.1 11:5.4 12:6.3 13:5.6 14:6.9

@@ -1,0 +1,53 @@
+2026-11-22 12:03:11 départ : 38 suites, 1000000 décalages, préfixe 256, dérive ±4
+2026-11-22 12:05:00 premiers                   fait | 27 lancements, 110 s
+2026-11-22 12:07:55 premiers-1                 fait | 54 lancements, 284 s
+2026-11-22 12:11:26 premiers+1                 fait | 81 lancements, 495 s
+2026-11-22 12:14:55 premiers^2                 fait | 108 lancements, 704 s
+2026-11-22 12:18:24 p(p-1)                     fait | 135 lancements, 913 s
+2026-11-22 12:21:02 ecarts_premiers            fait | 162 lancements, 1071 s
+2026-11-22 12:23:04 somme_premiers             fait | 189 lancements, 1193 s
+2026-11-22 12:26:09 n*premier                  fait | 216 lancements, 1378 s
+2026-11-22 12:29:22 premier-n                  fait | 243 lancements, 1571 s
+2026-11-22 12:32:59 pi(n)                      fait | 270 lancements, 1788 s
+2026-11-22 12:36:32 premiers_d_indice_premier  fait | 297 lancements, 2001 s
+2026-11-22 12:40:13 emirps                     fait | 324 lancements, 2222 s
+2026-11-22 12:43:05 premiers_jumeaux           fait | 351 lancements, 2394 s
+2026-11-22 12:45:09 composes                   fait | 378 lancements, 2518 s
+2026-11-22 12:47:46 totient(n)                 fait | 405 lancements, 2675 s
+2026-11-22 12:50:45 sigma(n)                   fait | 432 lancements, 2854 s
+2026-11-22 12:54:00 nb_diviseurs(n)            fait | 459 lancements, 3050 s
+2026-11-22 12:57:11 n-totient(n)               fait | 486 lancements, 3240 s
+2026-11-22 13:00:11 somme_totient              fait | 513 lancements, 3421 s
+2026-11-22 13:03:13 n                          fait | 540 lancements, 3602 s
+2026-11-22 13:06:14 n^2                        fait | 567 lancements, 3783 s
+2026-11-22 13:09:17 n^3                        fait | 594 lancements, 3967 s
+2026-11-22 13:12:20 triangulaires              fait | 621 lancements, 4149 s
+2026-11-22 13:15:22 3301n                      fait | 648 lancements, 4331 s
+2026-11-22 13:18:24 1033n                      fait | 675 lancements, 4513 s
+2026-11-22 13:21:25 fibonacci                  fait | 702 lancements, 4694 s
+2026-11-22 13:24:24 lucas                      fait | 729 lancements, 4873 s
+2026-11-22 13:27:27 2^n                        fait | 756 lancements, 5056 s
+2026-11-22 13:30:27 3^n                        fait | 783 lancements, 5236 s
+2026-11-22 13:33:32 factorielle                fait | 810 lancements, 5421 s
+2026-11-22 13:36:36 pi_base10                  fait | 837 lancements, 5606 s
+2026-11-22 13:39:43 pi_base29                  fait | 864 lancements, 5792 s
+2026-11-22 13:42:50 e_base10                   fait | 891 lancements, 5979 s
+2026-11-22 13:45:56 e_base29                   fait | 918 lancements, 6165 s
+2026-11-22 13:49:02 sqrt2_base10               fait | 945 lancements, 6351 s
+2026-11-22 13:52:09 sqrt2_base29               fait | 972 lancements, 6538 s
+2026-11-22 13:55:15 phi_base10                 fait | 999 lancements, 6724 s
+2026-11-22 13:58:19 phi_base29                 fait | 1026 lancements, 6908 s
+2026-11-22 14:11:17 fini : z max 7.50 | meilleur quad -1.640 (anglais ≈ -0.8, hasard ≈ -1.5)
+2026-11-22 14:11:17 {'z': 5.81, 'suite': 'pi(n)', 'section': 'p27-32', 'forme': 'chain_skip', 'decalage': 616360, 'var': 14, 'modele': 'L', 'quad': -1.64, 'interruptions': 22, 'debut': 'SCSTNPLOOEXEFLSIIOTMESBUPWOPWNGEIOLUFCGEOBTHFGHIAEGDF'}
+2026-11-22 14:11:17 {'z': 5.67, 'suite': 'pi(n)', 'section': 'p27-32', 'forme': 'chain_skip', 'decalage': 616359, 'var': 14, 'modele': 'L', 'quad': -1.641, 'interruptions': 23, 'debut': 'TCSTNPLOOEXEFLSIIOTMESBUPWOPWNGEIOLUFCGEOBTHFGHIAEGDF'}
+2026-11-22 14:11:17 {'z': 5.63, 'suite': 'pi(n)', 'section': 'p27-32', 'forme': 'chain_cons', 'decalage': 826529, 'var': 5, 'modele': 'L', 'quad': -1.644, 'interruptions': 19, 'debut': 'SCSTNPNGRRMSEFLSIIOTEBXTFEOGTHPWHCBNOLUFCGEOTUIOCWNACDF'}
+2026-11-22 14:11:17 {'z': 5.86, 'suite': 'e_base29', 'section': 'p54-55', 'forme': 'chain_cons', 'decalage': 812395, 'var': 21, 'modele': 'L', 'quad': -1.645, 'interruptions': 28, 'debut': 'YHMUSDNINIREGHHIFWTWYSHBLPHNREIDTUULIERSCDWAWODEMO'}
+2026-11-22 14:11:17 {'z': 5.68, 'suite': 'premiers+1', 'section': 'p54-55', 'forme': 'z29', 'decalage': 84895, 'var': 46, 'modele': 'A', 'quad': -1.65, 'interruptions': 19, 'debut': 'RODLAUAARMOEHHRNULERIWUSHGDKTWRCFMCRRWMHPDLADW?LTP'}
+2026-11-22 14:11:54 départ : 1 suites, 1000000 décalages, préfixe 256, dérive ±4
+2026-11-22 14:17:54 premiers_d_indice_premier  fait | 27 lancements, 360 s
+2026-11-22 14:31:07 fini : z max 7.00 | meilleur quad -1.630 (anglais ≈ -0.8, hasard ≈ -1.5)
+2026-11-22 14:31:07 {'z': 4.77, 'suite': 'premiers_d_indice_premier', 'section': 'p54-55', 'forme': 'chain_skip', 'decalage': 428445, 'var': 26, 'modele': 'L', 'quad': -1.63, 'interruptions': 22, 'debut': 'IHHHGHUCEDSLCIDAHERAODHATHYGSIATRHYDIPGUHIHCGIDDNHI'}
+2026-11-22 14:31:07 {'z': 4.86, 'suite': 'premiers_d_indice_premier', 'section': 'p54-55', 'forme': 'chain_skip', 'decalage': 428447, 'var': 26, 'modele': 'L', 'quad': -1.631, 'interruptions': 20, 'debut': 'GHGOEGHUCEDSLCIDAHERAODHATHYGSIATRHYDIPGUHIHCGIDDNHI'}
+2026-11-22 14:31:07 {'z': 5.12, 'suite': 'premiers_d_indice_premier', 'section': 'p54-55', 'forme': 'z29', 'decalage': 794789, 'var': 79, 'modele': 'R', 'quad': -1.635, 'interruptions': 16, 'debut': 'UFWLHPOTHFWEANSHUARLINSTTEISISYRRULEAISENANHCTOMYDBFA'}
+2026-11-22 14:31:07 {'z': 4.87, 'suite': 'premiers_d_indice_premier', 'section': 'p54-55', 'forme': 'chain_skip', 'decalage': 88100, 'var': 52, 'modele': 'R', 'quad': -1.641, 'interruptions': 14, 'debut': 'ALEAAEPWFSDGWECFLTHEIOUAGRFHDYATHTEORPTHBHJTHIGCYRUNDEG'}
+2026-11-22 14:31:07 {'z': 4.96, 'suite': 'premiers_d_indice_premier', 'section': 'p54-55', 'forme': 'chain_skip', 'decalage': 88099, 'var': 52, 'modele': 'R', 'quad': -1.643, 'interruptions': 13, 'debut': 'YTHLLAEPWFSDGWECFLTHEIOUAGRFHDYATHTEORPTHBHJTHIGCYRUNDEG'}

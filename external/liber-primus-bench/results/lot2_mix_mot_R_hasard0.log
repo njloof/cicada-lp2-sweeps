@@ -1,0 +1,14 @@
+2026-11-29 03:28:28 lot2_mix_mot_R_hasard0 : 2363 mots, 9252 termes, 121 clés, 12288 chaînes par clé visées, 0 déjà faites
+2026-11-29 03:32:47     1024 / 12288 chaînes par clé | médiane des clés -51.9 | meilleures clés [637, 28, 322] : 35.5 28.0 24.7 | reste ~0.8 h
+2026-11-29 03:37:07     2048 / 12288 chaînes par clé | médiane des clés -50.3 | meilleures clés [637, 28, 322] : 39.1 28.0 24.7 | reste ~0.7 h
+2026-11-29 03:41:26     3072 / 12288 chaînes par clé | médiane des clés -48.6 | meilleures clés [637, 28, 322] : 39.1 28.0 25.5 | reste ~0.6 h
+2026-11-29 03:45:46     4096 / 12288 chaînes par clé | médiane des clés -45.2 | meilleures clés [637, 322, 28] : 39.1 30.1 28.0 | reste ~0.6 h
+2026-11-29 03:50:05     5120 / 12288 chaînes par clé | médiane des clés -45.2 | meilleures clés [637, 322, 28] : 39.1 35.1 28.0 | reste ~0.5 h
+2026-11-29 03:54:25     6144 / 12288 chaînes par clé | médiane des clés -44.5 | meilleures clés [637, 322, 28] : 39.1 35.1 30.5 | reste ~0.4 h
+2026-11-29 03:58:45     7168 / 12288 chaînes par clé | médiane des clés -44.3 | meilleures clés [637, 322, 28] : 39.1 35.1 30.5 | reste ~0.4 h
+2026-11-29 04:03:04     8192 / 12288 chaînes par clé | médiane des clés -44.1 | meilleures clés [637, 322, 28] : 39.1 35.1 30.5 | reste ~0.3 h
+2026-11-29 04:07:24     9216 / 12288 chaînes par clé | médiane des clés -44.1 | meilleures clés [637, 322, 28] : 39.1 35.1 30.5 | reste ~0.2 h
+2026-11-29 04:11:43    10240 / 12288 chaînes par clé | médiane des clés -44.1 | meilleures clés [637, 322, 28] : 39.1 35.1 30.5 | reste ~0.1 h
+2026-11-29 04:16:03    11264 / 12288 chaînes par clé | médiane des clés -43.7 | meilleures clés [28, 637, 322] : 47.7 39.1 35.1 | reste ~0.1 h
+2026-11-29 04:20:22    12288 / 12288 chaînes par clé | médiane des clés -43.7 | meilleures clés [28, 637, 322] : 47.7 39.1 35.1 | reste ~0.0 h
+2026-11-29 04:20:22 bilan : {"texte": "hasard0", "orthographe": "R", "chaines_par_cle": 12288, "cles": 121, "mediane": -43.694496154785156, "top": [[28, 47.66901779174805], [637, 39.14521026611328], [322, 35.0918083190918], [21, 24.77065086364746], [329, 23.25804328918457], [7, 23.106338500976562], [427, 22.65119171142578], [469, 16.093050003051758], [112, 13.562614440917969], [623, 10.019368171691895]]}

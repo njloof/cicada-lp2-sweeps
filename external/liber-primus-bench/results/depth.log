@@ -1,0 +1,5 @@
+inc_skip p_famille 0.7461420475743283 fwd_800
+inc_consume p_famille 1.0 rev_6400
+raw p_famille 1.0 fwd_100
+pages {"inc_skip": [0.40056, 0.156311], "inc_consume": [0.600569, 0.157929], "raw": [0.023677, 0.497407]}
+sections {"inc_skip": [0.266738, 0.306099], "inc_consume": [0.90894, 0.829136], "raw": [0.610685, 0.467923]}

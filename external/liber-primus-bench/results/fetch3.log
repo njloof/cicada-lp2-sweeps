@@ -1,0 +1,167 @@
+lot3 56677 livres
+500 {'skip': 19, 'ok': 480, 'absent': 1}
+1000 {'skip': 19, 'ok': 979, 'absent': 2}
+1500 {'skip': 19, 'ok': 1478, 'absent': 3}
+2000 {'skip': 19, 'ok': 1976, 'absent': 5}
+2500 {'skip': 19, 'ok': 2476, 'absent': 5}
+3000 {'skip': 19, 'ok': 2976, 'absent': 5}
+3500 {'skip': 19, 'ok': 3474, 'absent': 7}
+4000 {'skip': 19, 'ok': 3974, 'absent': 7}
+4500 {'skip': 19, 'ok': 4473, 'absent': 8}
+5000 {'skip': 19, 'ok': 4973, 'absent': 8}
+5500 {'skip': 19, 'ok': 5471, 'absent': 10}
+6000 {'skip': 19, 'ok': 5971, 'absent': 10}
+6500 {'skip': 19, 'ok': 6470, 'absent': 11}
+7000 {'skip': 19, 'ok': 6965, 'absent': 16}
+7500 {'skip': 19, 'ok': 7464, 'absent': 17}
+8000 {'skip': 19, 'ok': 7964, 'absent': 17}
+8500 {'skip': 19, 'ok': 8463, 'absent': 18}
+9000 {'skip': 19, 'ok': 8963, 'absent': 18}
+9500 {'skip': 19, 'ok': 9462, 'absent': 19}
+10000 {'skip': 19, 'ok': 9961, 'absent': 20}
+10500 {'skip': 19, 'ok': 10461, 'absent': 20}
+11000 {'skip': 19, 'ok': 10959, 'absent': 22}
+11500 {'skip': 19, 'ok': 11458, 'absent': 23}
+12000 {'skip': 19, 'ok': 11957, 'absent': 24}
+12500 {'skip': 19, 'ok': 12456, 'absent': 25}
+13000 {'skip': 19, 'ok': 12956, 'absent': 25}
+13500 {'skip': 19, 'ok': 13455, 'absent': 26}
+14000 {'skip': 19, 'ok': 13954, 'absent': 27}
+14500 {'skip': 19, 'ok': 14453, 'absent': 28}
+15000 {'skip': 19, 'ok': 14952, 'absent': 29}
+15500 {'skip': 19, 'ok': 15452, 'absent': 29}
+16000 {'skip': 19, 'ok': 15951, 'absent': 30}
+16500 {'skip': 19, 'ok': 16449, 'absent': 32}
+17000 {'skip': 19, 'ok': 16949, 'absent': 32}
+17500 {'skip': 19, 'ok': 17445, 'absent': 36}
+18000 {'skip': 19, 'ok': 17945, 'absent': 36}
+18500 {'skip': 19, 'ok': 18445, 'absent': 36}
+19000 {'skip': 19, 'ok': 18945, 'absent': 36}
+19500 {'skip': 19, 'ok': 19444, 'absent': 37}
+20000 {'skip': 19, 'ok': 19944, 'absent': 37}
+20500 {'skip': 19, 'ok': 20444, 'absent': 37}
+21000 {'skip': 19, 'ok': 20943, 'absent': 38}
+21500 {'skip': 19, 'ok': 21443, 'absent': 38}
+22000 {'skip': 19, 'ok': 21943, 'absent': 38}
+22500 {'skip': 19, 'ok': 22443, 'absent': 38}
+23000 {'skip': 19, 'ok': 22942, 'absent': 39}
+23500 {'skip': 19, 'ok': 23442, 'absent': 39}
+24000 {'skip': 19, 'ok': 23941, 'absent': 40}
+24500 {'skip': 19, 'ok': 24441, 'absent': 40}
+25000 {'skip': 19, 'ok': 24941, 'absent': 40}
+25500 {'skip': 19, 'ok': 25441, 'absent': 40}
+lot3 56677 livres
+500 {'skip': 499, 'absent': 1}
+1000 {'skip': 998, 'absent': 2}
+1500 {'skip': 1497, 'absent': 3}
+2000 {'skip': 1995, 'absent': 5}
+2500 {'skip': 2495, 'absent': 5}
+3000 {'skip': 2995, 'absent': 5}
+3500 {'skip': 3493, 'absent': 7}
+4000 {'skip': 3993, 'absent': 7}
+4500 {'skip': 4492, 'absent': 8}
+5000 {'skip': 4992, 'absent': 8}
+5500 {'skip': 5490, 'absent': 10}
+6000 {'skip': 5990, 'absent': 10}
+6500 {'skip': 6489, 'absent': 11}
+7000 {'skip': 6984, 'absent': 16}
+7500 {'skip': 7483, 'absent': 17}
+8000 {'skip': 7983, 'absent': 17}
+8500 {'skip': 8482, 'absent': 18}
+9000 {'skip': 8982, 'absent': 18}
+9500 {'skip': 9481, 'absent': 19}
+10000 {'skip': 9980, 'absent': 20}
+10500 {'skip': 10480, 'absent': 20}
+11000 {'skip': 10978, 'absent': 22}
+11500 {'skip': 11477, 'absent': 23}
+12000 {'skip': 11976, 'absent': 24}
+12500 {'skip': 12475, 'absent': 25}
+13000 {'skip': 12975, 'absent': 25}
+13500 {'skip': 13474, 'absent': 26}
+14000 {'skip': 13973, 'absent': 27}
+14500 {'skip': 14472, 'absent': 28}
+15000 {'skip': 14971, 'absent': 29}
+15500 {'skip': 15471, 'absent': 29}
+16000 {'skip': 15970, 'absent': 30}
+16500 {'skip': 16468, 'absent': 32}
+17000 {'skip': 16968, 'absent': 32}
+17500 {'skip': 17464, 'absent': 36}
+18000 {'skip': 17964, 'absent': 36}
+18500 {'skip': 18464, 'absent': 36}
+19000 {'skip': 18964, 'absent': 36}
+19500 {'skip': 19463, 'absent': 37}
+20000 {'skip': 19963, 'absent': 37}
+20500 {'skip': 20463, 'absent': 37}
+21000 {'skip': 20962, 'absent': 38}
+21500 {'skip': 21462, 'absent': 38}
+22000 {'skip': 21962, 'absent': 38}
+22500 {'skip': 22462, 'absent': 38}
+23000 {'skip': 22961, 'absent': 39}
+23500 {'skip': 23461, 'absent': 39}
+24000 {'skip': 23960, 'absent': 40}
+24500 {'skip': 24460, 'absent': 40}
+25000 {'skip': 24960, 'absent': 40}
+25500 {'skip': 25460, 'absent': 40}
+26000 {'skip': 25598, 'absent': 43, 'ok': 359}
+26500 {'skip': 25598, 'absent': 44, 'ok': 858}
+27000 {'skip': 25598, 'absent': 44, 'ok': 1358}
+27500 {'skip': 25598, 'absent': 45, 'ok': 1857}
+28000 {'skip': 25598, 'absent': 46, 'ok': 2356}
+28500 {'skip': 25598, 'absent': 46, 'ok': 2856}
+29000 {'skip': 25598, 'absent': 48, 'ok': 3354}
+29500 {'skip': 25598, 'absent': 49, 'ok': 3853}
+30000 {'skip': 25598, 'absent': 49, 'ok': 4353}
+30500 {'skip': 25598, 'absent': 50, 'ok': 4852}
+31000 {'skip': 25598, 'absent': 51, 'ok': 5351}
+31500 {'skip': 25598, 'absent': 51, 'ok': 5851}
+32000 {'skip': 25598, 'absent': 52, 'ok': 6350}
+32500 {'skip': 25598, 'absent': 52, 'ok': 6850}
+33000 {'skip': 25598, 'absent': 52, 'ok': 7350}
+33500 {'skip': 25598, 'absent': 52, 'ok': 7850}
+34000 {'skip': 25598, 'absent': 53, 'ok': 8349}
+34500 {'skip': 25598, 'absent': 53, 'ok': 8849}
+35000 {'skip': 25598, 'absent': 55, 'ok': 9347}
+35500 {'skip': 25598, 'absent': 55, 'ok': 9847}
+36000 {'skip': 25598, 'absent': 56, 'ok': 10346}
+36500 {'skip': 25598, 'absent': 57, 'ok': 10845}
+37000 {'skip': 25598, 'absent': 58, 'ok': 11344}
+37500 {'skip': 25598, 'absent': 59, 'ok': 11843}
+38000 {'skip': 25598, 'absent': 59, 'ok': 12343}
+38500 {'skip': 25598, 'absent': 60, 'ok': 12842}
+39000 {'skip': 25598, 'absent': 60, 'ok': 13342}
+39500 {'skip': 25598, 'absent': 61, 'ok': 13841}
+40000 {'skip': 25598, 'absent': 61, 'ok': 14341}
+40500 {'skip': 25598, 'absent': 61, 'ok': 14840, 'erreur': 1}
+41000 {'skip': 25598, 'absent': 61, 'ok': 15338, 'erreur': 3}
+41500 {'skip': 25598, 'absent': 62, 'ok': 15834, 'erreur': 6}
+42000 {'skip': 25598, 'absent': 64, 'ok': 16332, 'erreur': 6}
+42500 {'skip': 25598, 'absent': 64, 'ok': 16832, 'erreur': 6}
+43000 {'skip': 25598, 'absent': 65, 'ok': 17331, 'erreur': 6}
+43500 {'skip': 25598, 'absent': 66, 'ok': 17830, 'erreur': 6}
+44000 {'skip': 25598, 'absent': 66, 'ok': 18330, 'erreur': 6}
+44500 {'skip': 25598, 'absent': 69, 'ok': 18827, 'erreur': 6}
+45000 {'skip': 25598, 'absent': 69, 'ok': 19327, 'erreur': 6}
+45500 {'skip': 25598, 'absent': 69, 'ok': 19827, 'erreur': 6}
+46000 {'skip': 25598, 'absent': 70, 'ok': 20326, 'erreur': 6}
+46500 {'skip': 25598, 'absent': 70, 'ok': 20826, 'erreur': 6}
+47000 {'skip': 25598, 'absent': 71, 'ok': 21325, 'erreur': 6}
+47500 {'skip': 25598, 'absent': 71, 'ok': 21825, 'erreur': 6}
+48000 {'skip': 25598, 'absent': 72, 'ok': 22324, 'erreur': 6}
+48500 {'skip': 25598, 'absent': 75, 'ok': 22821, 'erreur': 6}
+49000 {'skip': 25598, 'absent': 75, 'ok': 23321, 'erreur': 6}
+49500 {'skip': 25598, 'absent': 75, 'ok': 23821, 'erreur': 6}
+50000 {'skip': 25598, 'absent': 78, 'ok': 24318, 'erreur': 6}
+50500 {'skip': 25598, 'absent': 80, 'ok': 24816, 'erreur': 6}
+51000 {'skip': 25598, 'absent': 80, 'ok': 25316, 'erreur': 6}
+51500 {'skip': 25598, 'absent': 81, 'ok': 25815, 'erreur': 6}
+52000 {'skip': 25598, 'absent': 86, 'ok': 26310, 'erreur': 6}
+52500 {'skip': 25598, 'absent': 87, 'ok': 26809, 'erreur': 6}
+53000 {'skip': 25598, 'absent': 90, 'ok': 27306, 'erreur': 6}
+53500 {'skip': 25598, 'absent': 93, 'ok': 27803, 'erreur': 6}
+54000 {'skip': 25598, 'absent': 95, 'ok': 28301, 'erreur': 6}
+54500 {'skip': 25598, 'absent': 100, 'ok': 28796, 'erreur': 6}
+55000 {'skip': 25598, 'absent': 105, 'ok': 29291, 'erreur': 6}
+55500 {'skip': 25598, 'absent': 109, 'ok': 29787, 'erreur': 6}
+56000 {'skip': 25598, 'absent': 115, 'ok': 30281, 'erreur': 6}
+56500 {'skip': 25598, 'absent': 140, 'ok': 30756, 'erreur': 6}
+fini {'skip': 25598, 'absent': 140, 'ok': 30933, 'erreur': 6}

@@ -1,0 +1,6 @@
+2026-11-29 04:20:41 lot2_mix_mot_R_plante1 : 1941 mots, 7916 termes, 841 clés, 4096 chaînes par clé visées, 0 déjà faites
+2026-11-29 04:48:35     1024 / 4096 chaînes par clé | médiane des clés -31.1 | meilleures clés [249, 255, 640] : 63.4 61.7 53.3 | reste ~1.4 h
+2026-11-29 05:16:25     2048 / 4096 chaînes par clé | médiane des clés -29.1 | meilleures clés [249, 255, 9] : 63.4 61.7 55.3 | reste ~0.9 h
+2026-11-29 05:44:17     3072 / 4096 chaînes par clé | médiane des clés -28.1 | meilleures clés [249, 255, 9] : 63.4 61.7 55.3 | reste ~0.5 h
+2026-11-29 06:12:07     4096 / 4096 chaînes par clé | médiane des clés -26.7 | meilleures clés [249, 255, 9] : 63.4 61.7 59.9 | reste ~0.0 h
+2026-11-29 06:12:07 bilan : {"texte": "plante1", "orthographe": "R", "chaines_par_cle": 4096, "cles": 841, "mediane": -26.70098114013672, "top": [[249, 63.38890075683594], [255, 61.68787384033203], [9, 59.88189697265625], [640, 53.333160400390625], [466, 52.0612678527832], [248, 50.208003997802734], [28, 48.7230110168457], [321, 48.57182312011719], [655, 48.35638427734375], [325, 47.33272171020508]], "vraie_cle": 249, "runes_justes": 5, "score_vraie_cle": 63.38890075683594}

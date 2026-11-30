@@ -1,0 +1,16 @@
+B   T à 6 d'écart : 1290 paires, 80 vraies (6.20 %) ; 36 cases (longueur, position)
+    log-vraisemblance : hasard (1/29) -311.8 | taux plat -299.9 (1 paramètre)
+    anglais R : attendu 82.0 vraies (observé 80 sur ces cases) | logV -302.0 (plat -299.9, hasard -311.8) | forme : corrélation +0.16 (nul -0.01 ± 0.19, p = 0.175)
+    anglais L : attendu 78.8 vraies (observé 80 sur ces cases) | logV -305.0 (plat -299.9, hasard -311.8) | forme : corrélation +0.00 (nul -0.01 ± 0.17, p = 0.464)
+    anglais T : attendu 85.9 vraies (observé 80 sur ces cases) | logV -304.2 (plat -299.9, hasard -311.8) | forme : corrélation +0.04 (nul -0.01 ± 0.18, p = 0.424)
+    anglais A : attendu 77.0 vraies (observé 80 sur ces cases) | logV -305.6 (plat -299.9, hasard -311.8) | forme : corrélation -0.02 (nul -0.01 ± 0.17, p = 0.524)
+    par longueur (observé %) : 7:3.7 8:6.7 9:8.5 10:3.4 11:8.8 12:7.4 13:3.6 14:4.2
+    anglais R par longueur (%) : 7:5.0 8:4.6 9:7.4 10:6.4 11:8.6 12:7.3 13:10.2 14:8.5
+B   égalité à 5 d'écart : 2105 paires, 104 vraies (4.94 %) ; 45 cases (longueur, position)
+    log-vraisemblance : hasard (1/29) -420.4 | taux plat -414.2 (1 paramètre)
+    anglais R : attendu 119.4 vraies (observé 104 sur ces cases) | logV -423.0 (plat -414.2, hasard -420.4) | forme : corrélation +0.09 (nul +0.00 ± 0.15, p = 0.277)
+    anglais L : attendu 133.8 vraies (observé 104 sur ces cases) | logV -425.8 (plat -414.2, hasard -420.4) | forme : corrélation +0.07 (nul -0.01 ± 0.15, p = 0.272)
+    anglais T : attendu 120.5 vraies (observé 104 sur ces cases) | logV -422.1 (plat -414.2, hasard -420.4) | forme : corrélation +0.11 (nul +0.00 ± 0.16, p = 0.267)
+    anglais A : attendu 129.3 vraies (observé 104 sur ces cases) | logV -423.8 (plat -414.2, hasard -420.4) | forme : corrélation +0.09 (nul -0.00 ± 0.14, p = 0.244)
+    par longueur (observé %) : 6:3.5 7:4.4 8:4.7 9:4.8 10:7.7 11:4.2 12:4.8 13:9.4 14:7.4
+    anglais R par longueur (%) : 6:2.7 7:6.4 8:6.8 9:5.8 10:5.1 11:5.4 12:6.3 13:5.6 14:6.9

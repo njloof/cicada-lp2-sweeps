@@ -1,0 +1,20 @@
+2026-11-26 14:54:47 lot2_mix_L_lp : 2363 mots, 9252 termes, 841 clés, 16384 chaînes par clé visées, 0 déjà faites
+2026-11-26 15:27:42     1024 / 16384 chaînes par clé | médiane des clés -223.3 | meilleures clés [322, 340, 319] : -83.6 -90.4 -91.5 | reste ~8.2 h
+2026-11-26 16:00:36     2048 / 16384 chaînes par clé | médiane des clés -220.3 | meilleures clés [322, 25, 28] : -83.6 -86.2 -88.2 | reste ~7.7 h
+2026-11-26 16:33:30     3072 / 16384 chaînes par clé | médiane des clés -218.8 | meilleures clés [322, 25, 18] : -83.6 -86.2 -88.0 | reste ~7.1 h
+2026-11-26 17:07:33     4096 / 16384 chaînes par clé | médiane des clés -218.0 | meilleures clés [28, 322, 25] : -82.0 -83.6 -86.2 | reste ~6.6 h
+2026-11-26 17:42:28     5120 / 16384 chaînes par clé | médiane des clés -217.0 | meilleures clés [28, 322, 319] : -82.0 -83.6 -83.8 | reste ~6.1 h
+2026-11-26 18:18:19     6144 / 16384 chaînes par clé | médiane des clés -215.2 | meilleures clés [28, 322, 319] : -79.3 -83.6 -83.8 | reste ~5.7 h
+2026-11-26 18:54:08     7168 / 16384 chaînes par clé | médiane des clés -214.8 | meilleures clés [28, 319, 322] : -79.3 -82.7 -83.5 | reste ~5.1 h
+2026-11-26 19:30:06     8192 / 16384 chaînes par clé | médiane des clés -214.2 | meilleures clés [28, 322, 319] : -79.3 -82.0 -82.7 | reste ~4.6 h
+2026-11-26 20:06:04     9216 / 16384 chaînes par clé | médiane des clés -214.2 | meilleures clés [322, 28, 319] : -73.5 -79.3 -82.7 | reste ~4.0 h
+2026-11-26 20:42:00    10240 / 16384 chaînes par clé | médiane des clés -214.2 | meilleures clés [322, 28, 319] : -73.5 -79.3 -80.6 | reste ~3.5 h
+2026-11-26 21:15:58    11264 / 16384 chaînes par clé | médiane des clés -214.1 | meilleures clés [322, 28, 18] : -73.5 -79.3 -80.0 | reste ~2.9 h
+2026-11-26 21:48:57    12288 / 16384 chaînes par clé | médiane des clés -213.2 | meilleures clés [322, 25, 28] : -73.5 -78.8 -79.3 | reste ~2.3 h
+2026-11-26 22:21:51    13312 / 16384 chaînes par clé | médiane des clés -211.8 | meilleures clés [322, 25, 28] : -73.5 -78.8 -79.3 | reste ~1.7 h
+2026-11-26 22:54:45    14336 / 16384 chaînes par clé | médiane des clés -211.0 | meilleures clés [322, 25, 28] : -73.5 -78.8 -79.3 | reste ~1.1 h
+2026-11-26 23:27:45    15360 / 16384 chaînes par clé | médiane des clés -211.0 | meilleures clés [322, 25, 28] : -73.5 -78.8 -79.3 | reste ~0.6 h
+2026-11-27 00:01:24    16384 / 16384 chaînes par clé | médiane des clés -210.9 | meilleures clés [322, 25, 28] : -73.5 -78.8 -79.3 | reste ~0.0 h
+2026-11-27 00:01:24 bilan : {"texte": "lp", "orthographe": "L", "chaines_par_cle": 16384, "cles": 841, "mediane": -210.86093139648438, "top": [[322, -73.47747039794922], [25, -78.80998992919922], [28, -79.2774658203125], [18, -80.01996612548828], [319, -80.59283447265625], [340, -90.43962860107422], [101, -95.3323974609375], [430, -96.00150299072266], [622, -98.10892486572266], [3, -98.96000671386719]]}
+2026-11-28 02:18:36 lot2_mix_L_lp : 2363 mots, 9252 termes, 841 clés, 16384 chaînes par clé visées, 16384 déjà faites
+2026-11-28 02:18:36 bilan : {"texte": "lp", "orthographe": "L", "chaines_par_cle": 16384, "cles": 841, "mediane": -210.86093139648438, "top": [[322, -73.47747039794922], [25, -78.80998992919922], [28, -79.2774658203125], [18, -80.01996612548828], [319, -80.59283447265625], [340, -90.43962860107422], [101, -95.3323974609375], [430, -96.00150299072266], [622, -98.10892486572266], [3, -98.96000671386719]]}

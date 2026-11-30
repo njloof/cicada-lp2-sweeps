@@ -1,0 +1,43 @@
+C   balayage réel : 25 s, 154 jeux d'écarts
+    nul 1 / 20 | 46 s
+    nul 2 / 20 | 67 s
+    nul 3 / 20 | 88 s
+    nul 4 / 20 | 109 s
+    nul 5 / 20 | 130 s
+    nul 6 / 20 | 151 s
+    nul 7 / 20 | 172 s
+    nul 8 / 20 | 193 s
+    nul 9 / 20 | 214 s
+    nul 10 / 20 | 236 s
+    nul 11 / 20 | 256 s
+    nul 12 / 20 | 278 s
+    nul 13 / 20 | 299 s
+    nul 14 / 20 | 320 s
+    nul 15 / 20 | 341 s
+    nul 16 / 20 | 362 s
+    nul 17 / 20 | 383 s
+    nul 18 / 20 | 404 s
+    nul 19 / 20 | 425 s
+    nul 20 / 20 | 446 s
+C   les 12 relations les plus au-dessus de leur propre nul (max du z) :
+    2 runes, écarts [3, 8], N=388 : z 5.74 (nul 4.65, max 5.74 ; +3.1 σ) coef (24, 26) d=10 compte 34
+    4 runes, écarts [1, 3, 5, 7], N=731 : z 6.85 (nul 6.15, max 6.65 ; +3.0 σ) coef (16, 5, 25, 20) d=9 compte 59
+    2 runes, écarts [1, 2], N=7243 : z 5.17 (nul 4.18, max 5.36 ; +2.5 σ) coef (25, 23) d=22 compte 330
+    4 runes, écarts [1, 4, 6, 8], N=388 : z 7.13 (nul 6.53, max 7.13 ; +2.4 σ) coef (2, 19, 1, 5) d=4 compte 39
+    3 runes, écarts [5, 7, 8], N=388 : z 6.29 (nul 5.63, max 6.29 ; +2.2 σ) coef (16, 26, 12) d=14 compte 36
+    4 runes, écarts [2, 3, 5, 7], N=731 : z 6.85 (nul 6.23, max 6.85 ; +2.0 σ) coef (3, 20, 18, 10) d=5 compte 59
+    4 runes, écarts [1, 2, 5, 8], N=388 : z 7.13 (nul 6.54, max 7.13 ; +2.0 σ) coef (9, 28, 17, 22) d=17 compte 39
+    2 runes, écarts [1, 3], N=4880 : z 4.53 (nul 4.09, max 4.76 ; +2.0 σ) coef (13, 12) d=22 compte 226
+    4 runes, écarts [2, 3, 5, 8], N=388 : z 6.85 (nul 6.45, max 6.85 ; +1.8 σ) coef (8, 25, 12, 6) d=28 compte 38
+    3 runes, écarts [3, 4, 6], N=1290 : z 6.03 (nul 5.41, max 6.34 ; +1.7 σ) coef (10, 28, 3) d=18 compte 84
+    3 runes, écarts [4, 5, 7], N=731 : z 5.84 (nul 5.46, max 5.84 ; +1.7 σ) coef (20, 12, 13) d=25 compte 54
+    4 runes, écarts [3, 4, 5, 7], N=731 : z 6.65 (nul 6.19, max 6.85 ; +1.7 σ) coef (12, 21, 6, 11) d=9 compte 58
+C   les 8 plus au-dessus de leur nul (χ² de toute la loi) :
+    3 runes, écarts [4, 5, 7], N=731 : χ² 81.5 (nul max 73.3 ; +4.6 σ) coef (1, 1, 5)
+    4 runes, écarts [1, 3, 6, 8], N=388 : χ² 93.6 (nul max 87.4 ; +4.4 σ) coef (3, 24, 25, 22)
+    4 runes, écarts [1, 2, 3, 6], N=1290 : χ² 85.5 (nul max 80.7 ; +3.7 σ) coef (19, 3, 26, 21)
+    3 runes, écarts [2, 5, 6], N=1290 : χ² 79.9 (nul max 75.6 ; +3.5 σ) coef (5, 19, 18)
+    3 runes, écarts [2, 3, 4], N=3237 : χ² 82.1 (nul max 79.4 ; +3.5 σ) coef (3, 28, 3)
+    3 runes, écarts [1, 5, 7], N=731 : χ² 78.3 (nul max 73.9 ; +3.5 σ) coef (8, 1, 28)
+    3 runes, écarts [1, 3, 7], N=731 : χ² 75.5 (nul max 73.3 ; +3.3 σ) coef (25, 2, 28)
+    4 runes, écarts [2, 3, 4, 7], N=731 : χ² 86.0 (nul max 85.6 ; +2.7 σ) coef (10, 9, 15, 22)

@@ -1,0 +1,122 @@
+[
+ {
+  "B": 300,
+  "taux": "0",
+  "mode": "section",
+  "trouves": "9/9",
+  "z_vrai": [
+   18.0,
+   16.3,
+   31.7,
+   15.4,
+   17.6,
+   26.7,
+   15.3,
+   18.8,
+   25.6
+  ],
+  "z_fausse_convention": 7.6
+ },
+ {
+  "B": 300,
+  "taux": "0",
+  "mode": "continu",
+  "trouves": "3/3",
+  "z_vrai": [
+   68.3,
+   67.3,
+   66.3
+  ],
+  "z_fausse_convention": 5.8
+ },
+ {
+  "B": 300,
+  "taux": "1/600",
+  "mode": "section",
+  "trouves": "9/9",
+  "z_vrai": [
+   12.6,
+   20.3,
+   20.4,
+   17.1,
+   17.3,
+   29.2,
+   14.3,
+   16.1,
+   17.9
+  ],
+  "z_fausse_convention": 6.1
+ },
+ {
+  "B": 300,
+  "taux": "1/600",
+  "mode": "continu",
+  "trouves": "3/3",
+  "z_vrai": [
+   45.3,
+   52.8,
+   60.4
+  ],
+  "z_fausse_convention": 5.4
+ },
+ {
+  "B": 300,
+  "taux": "1/300",
+  "mode": "section",
+  "trouves": "9/9",
+  "z_vrai": [
+   13.6,
+   12.4,
+   14.4,
+   7.3,
+   15.6,
+   18.9,
+   9.4,
+   8.2,
+   15.0
+  ],
+  "z_fausse_convention": 7.0
+ },
+ {
+  "B": 300,
+  "taux": "1/300",
+  "mode": "continu",
+  "trouves": "3/3",
+  "z_vrai": [
+   37.2,
+   31.4,
+   39.4
+  ],
+  "z_fausse_convention": 5.9
+ },
+ {
+  "B": 300,
+  "taux": "1/150",
+  "mode": "section",
+  "trouves": "5/9",
+  "z_vrai": [
+   5.4,
+   11.5,
+   11.5,
+   9.8,
+   6.2,
+   14.9,
+   5.7,
+   5.4,
+   11.8
+  ],
+  "z_fausse_convention": 6.0
+ },
+ {
+  "B": 300,
+  "taux": "1/150",
+  "mode": "continu",
+  "trouves": "3/3",
+  "z_vrai": [
+   32.4,
+   23.5,
+   28.2
+  ],
+  "z_fausse_convention": 6.0
+ }
+]

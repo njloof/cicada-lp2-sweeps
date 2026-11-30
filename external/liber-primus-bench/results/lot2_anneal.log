@@ -1,0 +1,30 @@
+essai 0 : score de la vraie σ -12032 ; σ au hasard -21362 ± 104 (max -21075)
+    pas 0 : température 40.00, meilleur -21050, médiane -21345
+    pas 500 : température 27.51, meilleur -20603, médiane -20962
+    pas 1000 : température 18.91, meilleur -20515, médiane -20842
+    pas 1500 : température 13.01, meilleur -20515, médiane -20746
+    pas 2000 : température 8.94, meilleur -20259, médiane -20690
+    pas 2500 : température 6.15, meilleur -17907, médiane -20655
+    pas 3000 : température 4.23, meilleur -12032, médiane -20637
+    pas 3500 : température 2.91, meilleur -12032, médiane -20627
+  recuit 1024 chaînes × 4000 pas : meilleur -12032 (vraie -12032) ; runes justes à une affine près : 29 / 29 ; chaînes ≥ 95 % du score vrai : 3 | 35 s
+essai 1 : score de la vraie σ -12370 ; σ au hasard -21646 ± 110 (max -21314)
+    pas 0 : température 40.00, meilleur -21292, médiane -21614
+    pas 500 : température 27.51, meilleur -20840, médiane -21218
+    pas 1000 : température 18.91, meilleur -20815, médiane -21069
+    pas 1500 : température 13.01, meilleur -17681, médiane -20976
+    pas 2000 : température 8.94, meilleur -12370, médiane -20916
+    pas 2500 : température 6.15, meilleur -12370, médiane -20884
+    pas 3000 : température 4.23, meilleur -12370, médiane -20869
+    pas 3500 : température 2.91, meilleur -12370, médiane -20858
+  recuit 1024 chaînes × 4000 pas : meilleur -12370 (vraie -12370) ; runes justes à une affine près : 29 / 29 ; chaînes ≥ 95 % du score vrai : 7 | 26 s
+essai 2 : score de la vraie σ -12141 ; σ au hasard -21663 ± 108 (max -21353)
+    pas 0 : température 40.00, meilleur -21232, médiane -21633
+    pas 500 : température 27.51, meilleur -20892, médiane -21237
+    pas 1000 : température 18.91, meilleur -17521, médiane -21111
+    pas 1500 : température 13.01, meilleur -12141, médiane -21014
+    pas 2000 : température 8.94, meilleur -12141, médiane -20959
+    pas 2500 : température 6.15, meilleur -12141, médiane -20925
+    pas 3000 : température 4.23, meilleur -12141, médiane -20906
+    pas 3500 : température 2.91, meilleur -12141, médiane -20893
+  recuit 1024 chaînes × 4000 pas : meilleur -12141 (vraie -12141) ; runes justes à une affine près : 29 / 29 ; chaînes ≥ 95 % du score vrai : 7 | 27 s

@@ -1,0 +1,16 @@
+2026-11-24 02:11:02 R : part des mots de 3 runes contenant un nul : 20 %
+2026-11-24 02:21:04 R | planté 0     : écart   95 (2e clé : 90) | runes justes 5/29, clé juste False
+2026-11-24 02:29:38 R | planté 1     : écart  234 (2e clé : 138) | runes justes 27/29, clé juste True
+2026-11-24 02:37:22 R | planté 2     : écart   95 (2e clé : 86) | runes justes 5/29, clé juste False
+2026-11-24 02:45:48 R | planté 3     : écart  161 (2e clé : 142) | runes justes 6/29, clé juste False
+2026-11-24 02:53:12 R | hasard 0     : écart  129 (2e clé : 128)
+2026-11-24 02:58:36 R | hasard 1     : écart  124 (2e clé : 121)
+2026-11-24 03:04:02 R | LIBER PRIMUS : écart  127 (2e clé : 126)
+2026-11-24 03:04:11 L : part des mots de 3 runes contenant un nul : 15 %
+2026-11-24 03:07:46 L | planté 0     : écart  536 (2e clé : 299) | runes justes 29/29, clé juste True
+2026-11-24 03:12:01 L | planté 1     : écart  453 (2e clé : 128) | runes justes 29/29, clé juste True
+2026-11-24 03:15:49 L | planté 2     : écart  508 (2e clé : 217) | runes justes 29/29, clé juste True
+2026-11-24 03:20:00 L | planté 3     : écart  529 (2e clé : 137) | runes justes 29/29, clé juste True
+2026-11-24 03:25:17 L | hasard 0     : écart  147 (2e clé : 145)
+2026-11-24 03:30:56 L | hasard 1     : écart  166 (2e clé : 147)
+2026-11-24 03:36:21 L | LIBER PRIMUS : écart  148 (2e clé : 139)
